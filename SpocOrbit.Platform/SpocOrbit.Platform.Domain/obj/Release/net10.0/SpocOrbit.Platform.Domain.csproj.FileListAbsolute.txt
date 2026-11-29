@@ -1,0 +1,32 @@
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\rel\trial\_work\test\SpocOrbit.Platform.Domain.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\rel\trial\_work\test\SpocOrbit.Platform.Domain.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\rel\trial\_work\test\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.AssemblyInfoInputs.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.AssemblyInfo.cs
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.csproj.CoreCompileInputs.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\refint\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\ref\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\bin\Release\net10.0\SpocOrbit.Platform.Domain.deps.json
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\bin\Release\net10.0\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\bin\Release\net10.0\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\releases\preprod-2026-11-28\_work\test\SpocOrbit.Platform.Domain.deps.json
+D:\DevGrowth Platform Foundation\GrowthOrbit\releases\preprod-2026-11-28\_work\test\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\releases\preprod-2026-11-28\_work\test\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\releases\preprod-2026-11-29\_work\test\SpocOrbit.Platform.Domain.deps.json
+D:\DevGrowth Platform Foundation\SpocOrbit\releases\preprod-2026-11-29\_work\test\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\releases\preprod-2026-11-29\_work\test\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.AssemblyInfoInputs.cache
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.AssemblyInfo.cs
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.csproj.CoreCompileInputs.cache
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.sourcelink.json
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\refint\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\obj\Release\net10.0\ref\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\bin\Release\net10.0\SpocOrbit.Platform.Domain.deps.json
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\bin\Release\net10.0\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Domain\bin\Release\net10.0\SpocOrbit.Platform.Domain.pdb

@@ -1,0 +1,1126 @@
+2026-11-29 16:57:21.078 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V001__foundation_baseline.sql
+2026-11-29 16:57:21.218 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V002__seed_plans.sql
+2026-11-29 16:57:21.233 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V003__auth_tokens.sql
+2026-11-29 16:57:21.277 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V004__plan_feature_catalog.sql
+2026-11-29 16:57:21.300 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V005__usage_engine.sql
+2026-11-29 16:57:21.317 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V006__websites.sql
+2026-11-29 16:57:21.331 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V007__website_verification.sql
+2026-11-29 16:57:21.344 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V008__crawler_data_model.sql
+2026-11-29 16:57:21.384 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V009__website_render_mode.sql
+2026-11-29 16:57:21.391 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V010__seo_findings.sql
+2026-11-29 16:57:21.417 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V011__accessibility_findings.sql
+2026-11-29 16:57:21.458 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V012__problem_dashboard.sql
+2026-11-29 16:57:21.485 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V013__fix_center.sql
+2026-11-29 16:57:21.516 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V014__fix_verification.sql
+2026-11-29 16:57:21.539 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V015__crawl_comparison.sql
+2026-11-29 16:57:21.567 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V016__weekly_reports.sql
+2026-11-29 16:57:21.587 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V017__accessibility_scanner.sql
+2026-11-29 16:57:21.650 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V018__problem_dashboard_v2.sql
+2026-11-29 16:57:21.697 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V019__fix_center_v2.sql
+2026-11-29 16:57:21.824 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V020__fix_verification_v2.sql
+2026-11-29 16:57:21.973 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V021__billing_checkout.sql
+2026-11-29 16:57:22.023 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V022__razorpay_billing.sql
+2026-11-29 16:57:22.058 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V023__remove_onpage_seo.sql
+2026-11-29 16:57:22.224 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V024__OnPageSEO_Audit_Crawl_Integration.sql
+2026-11-29 16:57:22.392 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V025__seo_audit_configurations.sql
+2026-11-29 16:57:22.439 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V026__Crawl_Orchestration_Schema_SQL_Server.sql
+2026-11-29 16:57:22.559 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V027__crawl_configuration_extend.sql
+2026-11-29 16:57:22.626 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V028__SEO_PageFacts_SQL_Server.sql
+2026-11-29 16:57:22.697 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V029__page_facts_claim_lease.sql
+2026-11-29 16:57:22.705 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V030__SEO_AuditIssues_Reuse_seo_findings_SQL_Server.sql
+2026-11-29 16:57:22.756 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V031__technical_seo_rules.sql
+2026-11-29 16:57:22.817 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V032__Metadata_Heading_Analysis_Schema.sql
+2026-11-29 16:57:22.933 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V033__metadata_analysis_evaluations.sql
+2026-11-29 16:57:22.973 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V034__SEO_PageContentAnalysis_SQL_Server.sql
+2026-11-29 16:57:23.080 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V035__Links_Images_Schema_SQL_Server.sql
+2026-11-29 16:57:23.186 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V035__content_analysis.sql
+2026-11-29 16:57:23.230 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V036__Sitemap_Analysis_SQL_Server_Schema.sql
+2026-11-29 16:57:23.403 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V036__links_images_analysis.sql
+2026-11-29 16:57:23.437 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V037__sitemap_audit_processing.sql
+2026-11-29 16:57:23.496 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V038__structured_data.sql
+2026-11-29 16:57:23.561 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V039__keyword_mapping_cannibalization.sql
+2026-11-29 16:57:23.674 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V040__PageRecommendations_Schema_Discovery.sql
+2026-11-29 16:57:23.699 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V041__recommendations.sql
+2026-11-29 16:57:23.781 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V042__recommendation_contract_alignment.sql
+2026-11-29 16:57:23.829 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V043__SEO_PagePerformanceMetrics.sql
+2026-11-29 16:57:23.904 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V044__SEO_AuditSnapshots.sql
+2026-11-29 16:57:23.949 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V045__page_performance.sql
+2026-11-29 16:57:24.070 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V046__performance_fix_plans.sql
+2026-11-29 16:57:24.144 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V047__audit_history_lifecycle.sql
+2026-11-29 16:57:24.218 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V048__audit_scheduling_notifications_retention.sql
+2026-11-29 16:57:24.362 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V049__onpage_reports.sql
+2026-11-29 16:57:24.403 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V050__onpage_report_exports.sql
+2026-11-29 16:57:24.458 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V051__cms_integration.sql
+2026-11-29 16:57:24.540 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V052__off_page_feature.sql
+2026-11-29 16:57:24.552 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V053__Provider_Framework_Database_Schema.sql
+2026-11-29 16:57:24.611 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V054__off_page_website_settings.sql
+2026-11-29 16:57:24.648 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V055__off_page_audit_events.sql
+2026-11-29 16:57:24.682 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V056__Internal_Web_Discovery_Database_Schema.sql
+2026-11-29 16:57:24.736 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V057__discovery_run_lease.sql
+2026-11-29 16:57:24.762 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V058__Backlink_Extraction_Verification_Database_Schema.sql
+2026-11-29 16:57:24.826 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V059__backlink_runs_monitoring.sql
+2026-11-29 16:57:24.943 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V060__competitor_intelligence.sql
+2026-11-29 16:57:25.009 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V061__competitor_intelligence_ui_support.sql
+2026-11-29 16:57:25.028 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V062__Backlink_Quality_Scoring_Database_Schema.sql
+2026-11-29 16:57:25.078 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V063__backlink_quality_scoring.sql
+2026-11-29 16:57:25.183 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V064__AI_SEO_Strategy_Database_Schema.sql
+2026-11-29 16:57:25.265 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V065__Backlink_Opportunity_Discovery_Database_Schema.sql
+2026-11-29 16:57:25.327 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V065__strategy_runner_and_decisions.sql
+2026-11-29 16:57:25.425 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V066__Prospect_Outreach_CRM_Database_Schema.sql
+2026-11-29 16:57:25.536 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V067__opportunity_runs_and_dedupe.sql
+2026-11-29 16:57:25.616 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V068__AI_Content_and_Linkable_Assets_Database_Schema.sql
+2026-11-29 16:57:25.753 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V069__prospect_crm_reconcile.sql
+2026-11-29 16:57:25.831 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V070__Campaign_Management_and_Human_Approval_Database_Schema.sql
+2026-11-29 16:57:25.923 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V071__content_assets_reconcile.sql
+2026-11-29 16:57:26.044 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V072__Campaign_Management_and_Human_Approval_Database_Schema.sql
+2026-11-29 16:57:26.109 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V073__Backlink_Monitoring_and_Alerts_Database_Schema.sql
+2026-11-29 16:57:26.159 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V074__SEO_to_Lead_Intelligence_and_ROI_Database_Schema.sql
+2026-11-29 16:57:26.226 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V075__backlink_alerts_reconcile.sql
+2026-11-29 16:57:26.272 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V076__AI_SEO_Growth_Manager_and_Autonomous_Workflows_Database_Schema.sql
+2026-11-29 16:57:26.359 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V076__roi_reconcile.sql
+2026-11-29 16:57:26.450 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V077__campaign_reconcile.sql
+2026-11-29 16:57:26.536 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V078__roi_settings_and_reports.sql
+2026-11-29 16:57:26.555 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V079__prospect_follow_ups.sql
+2026-11-29 16:57:26.575 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V080__outreach_settings.sql
+2026-11-29 16:57:26.581 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V081__email_verification.sql
+2026-11-29 16:57:26.605 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V082__subscription_cancellation.sql
+2026-11-29 16:57:26.623 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V083__free_plan_pages_per_website.sql
+2026-11-29 16:57:26.634 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V084__crawl_metrics_and_page_identity.sql
+2026-11-29 16:57:26.674 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V085__post_crawl_analyses.sql
+2026-11-29 16:57:26.723 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V086__crawl_settings.sql
+2026-11-29 16:57:26.754 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V087__crawl_report_email_preferences.sql
+2026-11-29 16:57:26.758 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V088__free_plan_paid_services.sql
+2026-11-29 16:57:26.778 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V089__audit_issue_run_status.sql
+2026-11-29 16:57:26.795 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V090__onpage_usage_limits.sql
+2026-11-29 16:57:26.809 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V091__crawl_job_lease_and_host_rate.sql
+2026-11-29 16:57:26.819 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V092__seo_rule_ownership.sql
+2026-11-29 16:57:26.839 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V093__gap09_normalize_legacy_schedules.sql
+2026-11-29 16:57:26.855 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V093__unified_issue_status.sql
+2026-11-29 16:57:26.905 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V094__gap08_technical_hreflang_https.sql
+2026-11-29 16:57:26.925 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V095__gap24_issue_run_status_modules.sql
+2026-11-29 16:57:26.947 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V096__gap30_monthly_schedule.sql
+2026-11-29 16:57:26.963 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V097__recommendation_request_idempotency.sql
+2026-11-29 16:57:26.979 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V098__gap32_onpage_limit_values.sql
+2026-11-29 16:57:27.004 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V099__gap34_issue_run_status_content.sql
+2026-11-29 16:57:27.027 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V100__gap35_technical_click_depth.sql
+2026-11-29 16:57:27.035 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V101__sitemap_sources.sql
+2026-11-29 16:57:27.053 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V102__performance_tbt_metric.sql
+2026-11-29 16:57:27.062 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Applying migration V103__remove_offpage_seo.sql
+2026-11-29 16:57:27.646 +05:30 [INF] SpocOrbit.Platform.Infrastructure.PersistentAdapters.SqlServer.Migrations.SqlScriptMigrator Database migrations are up to date.
+2026-11-29 16:57:28.107 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.CrawlSchedulerWorker Crawl scheduler worker started; polling every "00:00:30"
+2026-11-29 16:57:28.108 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.PageFactsExtractionWorker Page-facts extraction worker started (idle poll "00:00:10")
+2026-11-29 16:57:28.107 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.CrawlRunnerWorker Crawl runner worker started (idle poll "00:00:05")
+2026-11-29 16:57:28.151 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.CmsPublishWorker CMS publish worker started; polling every "00:00:10"
+2026-11-29 16:57:28.151 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.OnPageReportWorker On-Page report worker started; polling every "00:00:10"
+2026-11-29 16:57:28.154 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.AuditMaintenanceWorker Audit maintenance worker started; polling every "00:05:00" (cleanup enabled: false)
+2026-11-29 16:57:28.159 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.BillingReconciliationWorker Billing reconciliation worker started; polling every "00:10:00"
+2026-11-29 16:57:28.159 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.VerificationRunnerWorker Verification runner worker started (idle poll "00:00:03")
+2026-11-29 16:57:28.164 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.PostCrawlAnalysisWorker Post-crawl analysis worker started (idle poll "00:00:10")
+2026-11-29 16:57:28.165 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.SitemapAuditWorker Sitemap validation worker started (idle poll "00:00:05")
+2026-11-29 16:57:28.167 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.CannibalizationWorker Cannibalization worker started (idle poll "00:00:05")
+2026-11-29 16:57:28.170 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.PerformanceAuditWorker Performance audit worker started (idle poll "00:00:05")
+2026-11-29 16:57:28.172 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.StructuredDataWorker Structured data analysis worker started (idle poll "00:00:05")
+2026-11-29 16:57:28.174 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.LinksImagesWorker Link and image analysis worker started (idle poll "00:00:05")
+2026-11-29 16:57:28.177 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.ContentAnalysisWorker Content analysis worker started (idle poll "00:00:05")
+2026-11-29 16:57:28.177 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.MetadataAnalysisWorker Metadata analysis worker started (idle poll "00:00:05")
+2026-11-29 16:57:28.821 +05:30 [INF] Microsoft.Hosting.Lifetime Now listening on: https://localhost:7080
+2026-11-29 16:57:28.822 +05:30 [INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5080
+2026-11-29 16:57:28.944 +05:30 [INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+2026-11-29 16:57:28.945 +05:30 [INF] Microsoft.Hosting.Lifetime Hosting environment: Development
+2026-11-29 16:57:28.946 +05:30 [INF] Microsoft.Hosting.Lifetime Content root path: D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.WebApi
+2026-11-29 16:57:29.695 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /swagger/index.html responded 200 in 61.4268 ms
+2026-11-29 16:57:29.715 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /swagger/index.js responded 200 in 1.4682 ms
+2026-11-29 16:57:29.935 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /swagger/v1/swagger.json responded 200 in 116.5588 ms
+2026-11-29 16:59:11.036 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 401 in 1309.7981 ms
+2026-11-29 16:59:11.049 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 401 in 2.8277 ms
+2026-11-29 16:59:11.081 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListPlansRequest
+2026-11-29 16:59:11.081 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSystemStatusQuery
+2026-11-29 16:59:11.090 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSystemStatusQuery in 9ms
+2026-11-29 16:59:11.111 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/system/status responded 200 in 1385.1184 ms
+2026-11-29 16:59:11.137 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListPlansRequest in 55ms
+2026-11-29 16:59:11.164 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans responded 200 in 1437.8444 ms
+2026-11-29 16:59:11.168 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListPlansRequest
+2026-11-29 16:59:11.171 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListPlansRequest in 2ms
+2026-11-29 16:59:11.173 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans responded 200 in 6.2248 ms
+2026-11-29 16:59:19.183 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/auth/login responded 401 in 3004.4585 ms
+2026-11-29 16:59:29.668 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 401 in 0.3803 ms
+2026-11-29 16:59:29.668 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSystemStatusQuery
+2026-11-29 16:59:29.671 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSystemStatusQuery in 2ms
+2026-11-29 16:59:29.673 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/system/status responded 200 in 4.6090 ms
+2026-11-29 16:59:29.674 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 401 in 0.1416 ms
+2026-11-29 17:00:08.275 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuthService Verification email sent to user "2a5f756d-4b3d-4136-8d20-293b1793e91a"
+2026-11-29 17:00:08.357 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/auth/register responded 200 in 4474.6723 ms
+2026-11-29 17:00:23.432 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSystemStatusQuery
+2026-11-29 17:00:23.433 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSystemStatusQuery in 1ms
+2026-11-29 17:00:23.434 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/system/status responded 200 in 59.1384 ms
+2026-11-29 17:00:23.452 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling VerifyEmailRequest
+2026-11-29 17:00:23.456 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 200 in 80.9242 ms
+2026-11-29 17:00:23.463 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 200 in 4.0100 ms
+2026-11-29 17:00:23.513 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuthService Email verified for user "2a5f756d-4b3d-4136-8d20-293b1793e91a"
+2026-11-29 17:00:23.515 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled VerifyEmailRequest in 62ms
+2026-11-29 17:00:23.519 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/auth/verify-email responded 200 in 144.0852 ms
+2026-11-29 17:00:23.533 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 200 in 7.1796 ms
+2026-11-29 17:00:23.561 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 200 in 5.9828 ms
+2026-11-29 17:00:23.572 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 200 in 4.9654 ms
+2026-11-29 17:00:26.213 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCurrentPlanRequest
+2026-11-29 17:00:26.213 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:00:26.214 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListOrganizationsRequest
+2026-11-29 17:00:26.216 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:00:26.217 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:00:26.226 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 9ms
+2026-11-29 17:00:26.231 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListOrganizationsRequest in 16ms
+2026-11-29 17:00:26.232 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 22.9915 ms
+2026-11-29 17:00:26.235 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/organizations responded 200 in 32.2169 ms
+2026-11-29 17:00:26.236 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:00:26.237 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCurrentPlanRequest in 23ms
+2026-11-29 17:00:26.239 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 2ms
+2026-11-29 17:00:26.240 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListOrganizationsRequest
+2026-11-29 17:00:26.240 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 4.9113 ms
+2026-11-29 17:00:26.242 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListOrganizationsRequest in 1ms
+2026-11-29 17:00:26.242 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans/current responded 200 in 38.6134 ms
+2026-11-29 17:00:26.243 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/organizations responded 200 in 3.8827 ms
+2026-11-29 17:00:26.246 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCurrentPlanRequest
+2026-11-29 17:00:26.248 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCurrentPlanRequest in 2ms
+2026-11-29 17:00:26.250 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans/current responded 200 in 4.1847 ms
+2026-11-29 17:00:26.283 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 69ms
+2026-11-29 17:00:26.291 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 88.2247 ms
+2026-11-29 17:00:26.295 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:00:26.298 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 2ms
+2026-11-29 17:00:26.298 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 3.5143 ms
+2026-11-29 17:00:26.378 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 161ms
+2026-11-29 17:00:26.382 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 182.1677 ms
+2026-11-29 17:00:26.386 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:00:26.388 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 1ms
+2026-11-29 17:00:26.389 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 3.2010 ms
+2026-11-29 17:00:26.394 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:00:26.420 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 25ms
+2026-11-29 17:00:26.421 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 28.8776 ms
+2026-11-29 17:00:29.478 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:00:29.483 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 4ms
+2026-11-29 17:00:29.484 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 7.3251 ms
+2026-11-29 17:00:29.488 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:00:29.490 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:00:29.491 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 3.1562 ms
+2026-11-29 17:00:46.494 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:00:46.495 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:00:46.496 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 1ms
+2026-11-29 17:00:46.497 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 3.1942 ms
+2026-11-29 17:00:46.524 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 29ms
+2026-11-29 17:00:46.526 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 32.4152 ms
+2026-11-29 17:00:52.068 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling CreateWebsiteRequest
+2026-11-29 17:00:52.121 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled CreateWebsiteRequest in 53ms
+2026-11-29 17:00:52.123 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/websites responded 200 in 65.0311 ms
+2026-11-29 17:00:57.660 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetVerificationStatusRequest
+2026-11-29 17:00:57.670 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetVerificationStatusRequest in 10ms
+2026-11-29 17:00:57.674 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/verification responded 200 in 20.5851 ms
+2026-11-29 17:00:57.682 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetVerificationStatusRequest
+2026-11-29 17:00:57.683 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetVerificationStatusRequest in 1ms
+2026-11-29 17:00:57.684 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/verification responded 200 in 3.5830 ms
+2026-11-29 17:01:00.765 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling IssueVerificationTokenRequest
+2026-11-29 17:01:00.780 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled IssueVerificationTokenRequest in 14ms
+2026-11-29 17:01:00.782 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/verification/token responded 200 in 26.6471 ms
+2026-11-29 17:01:29.505 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:01:29.505 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:01:29.529 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 23ms
+2026-11-29 17:01:29.530 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 25.5222 ms
+2026-11-29 17:01:29.602 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 97ms
+2026-11-29 17:01:29.603 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 99.1409 ms
+2026-11-29 17:01:31.063 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:01:31.063 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:01:31.065 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 1ms
+2026-11-29 17:01:31.066 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 3.2121 ms
+2026-11-29 17:01:31.066 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 2ms
+2026-11-29 17:01:31.068 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 5.3207 ms
+2026-11-29 17:01:31.476 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSystemStatusQuery
+2026-11-29 17:01:31.477 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSystemStatusQuery in 0ms
+2026-11-29 17:01:31.477 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/system/status responded 200 in 1.2560 ms
+2026-11-29 17:01:31.480 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 200 in 3.8983 ms
+2026-11-29 17:01:31.483 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 200 in 1.0089 ms
+2026-11-29 17:01:31.503 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:01:31.503 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:01:31.503 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:01:31.504 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListOrganizationsRequest
+2026-11-29 17:01:31.504 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 0ms
+2026-11-29 17:01:31.505 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 1ms
+2026-11-29 17:01:31.506 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 3.3951 ms
+2026-11-29 17:01:31.507 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 4.1865 ms
+2026-11-29 17:01:31.510 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListOrganizationsRequest in 5ms
+2026-11-29 17:01:31.507 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 3ms
+2026-11-29 17:01:31.512 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:01:31.512 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:01:31.513 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/organizations responded 200 in 9.7422 ms
+2026-11-29 17:01:31.514 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 2ms
+2026-11-29 17:01:31.519 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 7ms
+2026-11-29 17:01:31.516 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListOrganizationsRequest
+2026-11-29 17:01:31.514 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 10.8154 ms
+2026-11-29 17:01:31.519 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:01:31.522 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 12.2760 ms
+2026-11-29 17:01:31.523 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 11.0696 ms
+2026-11-29 17:01:31.524 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListOrganizationsRequest in 8ms
+2026-11-29 17:01:31.526 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 6ms
+2026-11-29 17:01:31.529 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/organizations responded 200 in 13.8992 ms
+2026-11-29 17:01:31.530 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 11.7119 ms
+2026-11-29 17:01:36.252 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:01:36.253 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:01:36.254 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 2.8027 ms
+2026-11-29 17:01:36.261 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:01:36.263 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:01:36.263 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:01:36.263 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 2.3591 ms
+2026-11-29 17:01:36.264 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:01:36.272 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:01:36.273 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 9ms
+2026-11-29 17:01:36.280 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 16ms
+2026-11-29 17:01:36.281 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 30.2888 ms
+2026-11-29 17:01:36.284 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 12ms
+2026-11-29 17:01:36.285 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 33.6359 ms
+2026-11-29 17:01:36.286 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:01:36.288 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:01:36.288 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 2ms
+2026-11-29 17:01:36.290 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 4.5433 ms
+2026-11-29 17:01:36.290 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 1ms
+2026-11-29 17:01:36.292 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 3.9697 ms
+2026-11-29 17:01:36.298 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 47.0644 ms
+2026-11-29 17:01:36.302 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:01:36.304 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 2ms
+2026-11-29 17:01:36.306 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 3.8315 ms
+2026-11-29 17:01:40.963 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling CreateCrawlJobRequest
+2026-11-29 17:01:41.076 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled CreateCrawlJobRequest in 113ms
+2026-11-29 17:01:41.079 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 202 in 134.0102 ms
+2026-11-29 17:01:41.085 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:01:41.085 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:01:41.095 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 9ms
+2026-11-29 17:01:41.096 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 12.0987 ms
+2026-11-29 17:01:41.107 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 21ms
+2026-11-29 17:01:41.108 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 23.8367 ms
+2026-11-29 17:01:41.126 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:01:41.142 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 16ms
+2026-11-29 17:01:41.145 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/7147220a-4dac-40d8-9210-4b5fd51f31b5/post-runs responded 200 in 28.3118 ms
+2026-11-29 17:01:41.149 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:01:41.150 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 1ms
+2026-11-29 17:01:41.151 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/7147220a-4dac-40d8-9210-4b5fd51f31b5/post-runs responded 200 in 2.5918 ms
+2026-11-29 17:01:44.537 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.CrawlRunnerWorker Crawl runner claimed job "7147220a-4dac-40d8-9210-4b5fd51f31b5" (website "4567d1b2-c426-46c0-9fca-150e323ac401")
+2026-11-29 17:01:44.675 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:01:44.677 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:01:44.866 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 185.6919ms - 200
+2026-11-29 17:01:44.868 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 197.0103ms - 200
+2026-11-29 17:01:44.889 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:01:44.890 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:01:44.936 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 44.8294ms - 200
+2026-11-29 17:01:44.937 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 47.6129ms - 200
+2026-11-29 17:01:44.951 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:01:44.953 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:01:44.993 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 40.4556ms - 200
+2026-11-29 17:01:44.994 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 42.8223ms - 200
+2026-11-29 17:01:45.024 +05:30 [WRN] SpocOrbit.Platform.Application.Services.CrawlExecutionService Crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5": 1 sitemap problem(s) during discovery
+2026-11-29 17:01:45.051 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/
+2026-11-29 17:01:45.052 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/
+2026-11-29 17:01:45.092 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 40.0906ms - 200
+2026-11-29 17:01:45.094 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 42.2277ms - 200
+2026-11-29 17:01:45.231 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/: 6 finding(s) in 62ms
+2026-11-29 17:01:45.238 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "7147220a-4dac-40d8-9210-4b5fd51f31b5" page "5fbba8e2-da9c-4e8e-af68-ca65dd491007": SkippedNotEntitled, 0 automated and 0 review finding(s) in 4ms
+2026-11-29 17:01:45.268 +05:30 [INF] SpocOrbit.Platform.Application.Services.PostCrawlAnalysisService Post-crawl analyses scheduled for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5": TechnicalSeo, Metadata, ContentQuality, LinksImages, Sitemaps, StructuredData, Recommendations
+2026-11-29 17:01:45.273 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditNotificationService Notification emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:01:45.275 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditNotificationService Notification emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:01:45.275 +05:30 [INF] SpocOrbit.Platform.Application.Services.CrawlExecutionService Crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5" completed: 1 page(s) for website "4567d1b2-c426-46c0-9fca-150e323ac401" (stop reason "None")
+2026-11-29 17:01:49.123 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:01:49.129 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 5ms
+2026-11-29 17:01:49.131 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 7.8485 ms
+2026-11-29 17:01:49.143 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:01:49.143 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:01:49.144 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:01:49.144 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 1ms
+2026-11-29 17:01:49.145 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 2.6248 ms
+2026-11-29 17:01:49.178 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 35ms
+2026-11-29 17:01:49.180 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/7147220a-4dac-40d8-9210-4b5fd51f31b5/post-runs responded 200 in 38.1618 ms
+2026-11-29 17:01:49.183 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:01:49.193 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 9ms
+2026-11-29 17:01:49.196 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/7147220a-4dac-40d8-9210-4b5fd51f31b5/post-runs responded 200 in 12.3449 ms
+2026-11-29 17:01:49.321 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-004 v1.0: 0 finding(s) in 1ms for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.324 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-005 v1.0: 1 finding(s) in 1ms for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.326 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-011 v1.0: 0 finding(s) in 1ms for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.327 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-012 v1.0: 0 finding(s) in 0ms for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.329 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-013 v1.0: 0 finding(s) in 0ms for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.333 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-014 v1.0: 0 finding(s) in 3ms for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.348 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 203ms
+2026-11-29 17:01:49.352 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 209.4340 ms
+2026-11-29 17:01:49.386 +05:30 [INF] SpocOrbit.Platform.Application.Services.TechnicalSeoService Technical SEO evaluation for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5": 6 rule(s), 1 page(s), 1 issue(s), 0 failed rule(s)
+2026-11-29 17:01:49.403 +05:30 [INF] SpocOrbit.Platform.Application.Services.MetadataAnalysisService Metadata analysis "6fdec8d4-7e4b-4365-a480-b194cc769c3c" queued for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.424 +05:30 [INF] SpocOrbit.Platform.Application.Services.ContentAnalysisService Content analysis "824578ac-652c-45a8-ae74-5d9cf3995cd0" queued for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.441 +05:30 [INF] SpocOrbit.Platform.Application.Services.LinksImagesService Link and image analysis "b66872c5-9635-475a-b0ca-35c489f39ba5" queued for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.452 +05:30 [INF] SpocOrbit.Platform.Application.Services.SitemapAuditService Sitemap validation "5060a48b-adef-4844-a52e-14d5ad7bd968" queued for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5"
+2026-11-29 17:01:49.473 +05:30 [INF] SpocOrbit.Platform.Application.Services.StructuredDataService Structured data analysis "687487b9-f2d3-4dc9-b4f1-f96de99fba4a" queued for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5" (website "4567d1b2-c426-46c0-9fca-150e323ac401")
+2026-11-29 17:01:49.632 +05:30 [INF] SpocOrbit.Platform.Application.Services.LinksImagesService Link and image analysis "b66872c5-9635-475a-b0ca-35c489f39ba5" for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5": 0 internal link(s), 0 image(s), 0 issue(s), 0 failed rule(s)
+2026-11-29 17:01:54.391 +05:30 [INF] SpocOrbit.Platform.Application.Services.StructuredDataService Structured data analysis "687487b9-f2d3-4dc9-b4f1-f96de99fba4a" for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5" (website "4567d1b2-c426-46c0-9fca-150e323ac401") Completed: 1 page(s), 0 entity(ies), 0 issue(s), 0 failed page(s) in 23 ms (attempt 1)
+2026-11-29 17:01:54.392 +05:30 [INF] SpocOrbit.Platform.Application.Services.MetadataAnalysisService Metadata analysis "6fdec8d4-7e4b-4365-a480-b194cc769c3c" for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5": 1 page(s), 4 metadata and 1 heading issue(s), 0 failed rule(s)
+2026-11-29 17:01:54.439 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:01:54.439 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:01:54.480 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 40.1003ms - 200
+2026-11-29 17:01:54.480 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 41.9192ms - 200
+2026-11-29 17:01:54.484 +05:30 [INF] SpocOrbit.Platform.Application.Services.ContentAnalysisService Content analysis "824578ac-652c-45a8-ae74-5d9cf3995cd0" for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5": 1 page(s), 2 issue(s), 0 failed rule(s)
+2026-11-29 17:01:54.640 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:01:54.641 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:01:54.681 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 38.9374ms - 200
+2026-11-29 17:01:54.682 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 41.2257ms - 200
+2026-11-29 17:01:54.853 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap_index.xml
+2026-11-29 17:01:54.855 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap_index.xml
+2026-11-29 17:01:54.896 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 39.72ms - 200
+2026-11-29 17:01:54.897 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 43.4052ms - 200
+2026-11-29 17:01:54.939 +05:30 [INF] SpocOrbit.Platform.Application.Services.SitemapAuditService Sitemap validation "5060a48b-adef-4844-a52e-14d5ad7bd968" for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5": 0 sitemap file(s), 0 URL(s), 0 issue(s), 0 failed rule(s), 0 persistence failure(s)
+2026-11-29 17:01:57.013 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:01:57.015 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:01:57.016 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 2.6812 ms
+2026-11-29 17:01:57.019 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:01:57.020 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:01:57.021 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 2.1219 ms
+2026-11-29 17:01:58.903 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:01:58.906 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 3ms
+2026-11-29 17:01:58.908 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 4.8140 ms
+2026-11-29 17:01:58.911 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:01:58.913 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 1ms
+2026-11-29 17:01:58.914 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 3.3970 ms
+2026-11-29 17:02:00.540 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling UpdateWebsiteRequest
+2026-11-29 17:02:00.556 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled UpdateWebsiteRequest in 16ms
+2026-11-29 17:02:00.557 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP PATCH /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401 responded 200 in 24.9704 ms
+2026-11-29 17:02:02.309 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling CreateCrawlJobRequest
+2026-11-29 17:02:02.328 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled CreateCrawlJobRequest in 18ms
+2026-11-29 17:02:02.329 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 202 in 20.3755 ms
+2026-11-29 17:02:02.333 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:02:02.335 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:02:02.336 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 3.1487 ms
+2026-11-29 17:02:05.295 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.CrawlRunnerWorker Crawl runner claimed job "69893d20-8590-4331-bda1-4ee9a202020d" (website "4567d1b2-c426-46c0-9fca-150e323ac401")
+2026-11-29 17:02:05.327 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:02:05.328 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:02:05.368 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 39.5482ms - 200
+2026-11-29 17:02:05.369 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 41.9932ms - 200
+2026-11-29 17:02:05.373 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:02:05.374 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:02:05.415 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 40.3129ms - 200
+2026-11-29 17:02:05.415 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 42.1434ms - 200
+2026-11-29 17:02:05.418 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:02:05.418 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:02:05.459 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 40.1023ms - 200
+2026-11-29 17:02:05.460 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 42.6381ms - 200
+2026-11-29 17:02:05.476 +05:30 [WRN] SpocOrbit.Platform.Application.Services.CrawlExecutionService Crawl job "69893d20-8590-4331-bda1-4ee9a202020d": 1 sitemap problem(s) during discovery
+2026-11-29 17:02:06.344 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:02:06.346 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:02:06.347 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 3.3317 ms
+2026-11-29 17:02:10.344 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:02:10.347 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:02:10.348 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 3.5223 ms
+2026-11-29 17:02:12.401 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:02:12.401 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:02:12.401 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:02:12.401 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:02:12.403 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:02:12.404 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 2ms
+2026-11-29 17:02:12.407 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 6.4079 ms
+2026-11-29 17:02:12.408 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 6ms
+2026-11-29 17:02:12.408 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 6ms
+2026-11-29 17:02:12.410 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 9.3497 ms
+2026-11-29 17:02:12.408 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 7.1413 ms
+2026-11-29 17:02:12.411 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 10.1481 ms
+2026-11-29 17:02:12.412 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:02:12.412 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:02:12.417 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:02:12.417 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:02:12.418 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 6ms
+2026-11-29 17:02:12.419 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 6ms
+2026-11-29 17:02:12.421 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 8.7595 ms
+2026-11-29 17:02:12.421 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 4ms
+2026-11-29 17:02:12.421 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 4ms
+2026-11-29 17:02:12.421 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 9.4960 ms
+2026-11-29 17:02:12.424 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 7.4950 ms
+2026-11-29 17:02:12.425 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 9.9692 ms
+2026-11-29 17:02:12.438 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:02:12.440 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 2ms
+2026-11-29 17:02:12.441 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 3.5904 ms
+2026-11-29 17:02:12.445 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:02:12.447 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 1ms
+2026-11-29 17:02:12.448 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 3.2289 ms
+2026-11-29 17:02:13.440 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:02:13.440 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:02:13.440 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:02:13.442 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:02:13.442 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:02:13.442 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:02:13.444 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 3ms
+2026-11-29 17:02:13.444 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 3ms
+2026-11-29 17:02:13.444 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 4.3548 ms
+2026-11-29 17:02:13.445 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 5.3592 ms
+2026-11-29 17:02:13.446 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 6.2142 ms
+2026-11-29 17:02:13.447 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlConfigurationRequest
+2026-11-29 17:02:13.450 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:02:13.452 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:02:13.452 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 2ms
+2026-11-29 17:02:17.148 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:02:17.210 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 3760.2751 ms
+2026-11-29 17:02:17.219 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 3767ms
+2026-11-29 17:02:17.221 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 3768.9317 ms
+2026-11-29 17:02:17.234 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 3792ms
+2026-11-29 17:02:17.234 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 3792ms
+2026-11-29 17:02:17.236 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlConfigurationRequest in 3789ms
+2026-11-29 17:02:17.241 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:02:17.243 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 3809.0060 ms
+2026-11-29 17:02:17.243 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 3803.4727 ms
+2026-11-29 17:02:17.248 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/configurations responded 200 in 3808.2773 ms
+2026-11-29 17:02:17.250 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlJobRequest
+2026-11-29 17:02:17.250 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:02:17.250 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:02:17.254 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlConfigurationRequest
+2026-11-29 17:02:17.257 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlJobRequest in 6ms
+2026-11-29 17:02:17.261 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 19ms
+2026-11-29 17:02:17.262 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 21.0889 ms
+2026-11-29 17:02:17.266 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d responded 200 in 25.1149 ms
+2026-11-29 17:02:17.271 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 20ms
+2026-11-29 17:02:17.272 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 21ms
+2026-11-29 17:02:17.273 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 24.3418 ms
+2026-11-29 17:02:17.274 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 23.7287 ms
+2026-11-29 17:02:17.279 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlConfigurationRequest in 25ms
+2026-11-29 17:02:17.280 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/configurations responded 200 in 26.4747 ms
+2026-11-29 17:02:17.323 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 175ms
+2026-11-29 17:02:17.324 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 176.8013 ms
+2026-11-29 17:02:17.331 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetTechnicalSummaryRequest
+2026-11-29 17:02:17.374 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetTechnicalSummaryRequest in 43ms
+2026-11-29 17:02:17.381 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/audits/7147220a-4dac-40d8-9210-4b5fd51f31b5/technical-seo/summary responded 200 in 61.1760 ms
+2026-11-29 17:02:17.532 +05:30 [INF] SpocOrbit.Platform.Infrastructure.Common.Rendering.PlaywrightBrowserRenderer Playwright Chromium launched
+2026-11-29 17:02:18.161 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:02:18.161 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:02:18.163 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 1ms
+2026-11-29 17:02:18.164 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 3.3222 ms
+2026-11-29 17:02:18.216 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 55ms
+2026-11-29 17:02:18.217 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 56.2154 ms
+2026-11-29 17:02:19.666 +05:30 [INF] SpocOrbit.Platform.Application.Services.RecommendationService Rule recommendations for audit "7147220a-4dac-40d8-9210-4b5fd51f31b5": 4 created, 0 existing, 6 unmapped findings
+2026-11-29 17:02:19.855 +05:30 [INF] SpocOrbit.Platform.Application.Services.RegressionEngineService Comparison for job "7147220a-4dac-40d8-9210-4b5fd51f31b5": baseline=true new=0 resolved=0 unchanged=0 regressed=0
+2026-11-29 17:02:20.021 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditSnapshotService Audit snapshot "57f13892-013f-4127-81de-57b422405b29" created for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5" with 12 issue(s) and 12 lifecycle transition(s)
+2026-11-29 17:02:20.026 +05:30 [INF] SpocOrbit.Platform.Application.Services.PostCrawlAnalysisService Post-crawl run "d0e81c89-94cc-43f7-a54a-f4055cd1cf29" for crawl job "7147220a-4dac-40d8-9210-4b5fd51f31b5" finished: Completed
+2026-11-29 17:02:20.063 +05:30 [INF] SpocOrbit.Platform.Application.Services.ReportingService Report emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:02:20.065 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditNotificationService Notification emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:02:20.066 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditNotificationService Notification emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:02:22.932 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/: 4 finding(s) in 28ms
+2026-11-29 17:02:22.934 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "69893d20-8590-4331-bda1-4ee9a202020d" page "40a6ba28-4100-485a-bfe6-58136218dce7": SkippedNotEntitled, 0 automated and 0 review finding(s) in 0ms
+2026-11-29 17:02:24.197 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/help-center: 4 finding(s) in 8ms
+2026-11-29 17:02:24.199 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "69893d20-8590-4331-bda1-4ee9a202020d" page "7f8c5e80-6243-44df-9b77-a9699889ba4a": SkippedNotEntitled, 0 automated and 0 review finding(s) in 0ms
+2026-11-29 17:02:24.396 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/login: 4 finding(s) in 7ms
+2026-11-29 17:02:24.397 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "69893d20-8590-4331-bda1-4ee9a202020d" page "da62a209-1bd5-4a87-898d-5dfffc92d3ed": SkippedNotEntitled, 0 automated and 0 review finding(s) in 0ms
+2026-11-29 17:02:25.242 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:02:25.242 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlJobRequest
+2026-11-29 17:02:25.262 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 20ms
+2026-11-29 17:02:25.264 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 22.3480 ms
+2026-11-29 17:02:25.266 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlJobRequest in 24ms
+2026-11-29 17:02:25.267 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d responded 200 in 25.4692 ms
+2026-11-29 17:02:25.572 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/contact-us: 4 finding(s) in 8ms
+2026-11-29 17:02:25.573 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "69893d20-8590-4331-bda1-4ee9a202020d" page "5322a2ea-de59-404d-8a97-da5a8f398a7b": SkippedNotEntitled, 0 automated and 0 review finding(s) in 0ms
+2026-11-29 17:02:25.664 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/pricing: 4 finding(s) in 7ms
+2026-11-29 17:02:25.666 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "69893d20-8590-4331-bda1-4ee9a202020d" page "80ff37a3-0671-4b1c-b794-8982144d888d": SkippedNotEntitled, 0 automated and 0 review finding(s) in 0ms
+2026-11-29 17:02:26.871 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/privacy-policy: 4 finding(s) in 10ms
+2026-11-29 17:02:26.872 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "69893d20-8590-4331-bda1-4ee9a202020d" page "e83df0cf-4cdf-4014-96b9-b79020e99303": SkippedNotEntitled, 0 automated and 0 review finding(s) in 0ms
+2026-11-29 17:02:27.078 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/terms-of-service: 4 finding(s) in 7ms
+2026-11-29 17:02:27.079 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "69893d20-8590-4331-bda1-4ee9a202020d" page "5eec2910-5a4d-44c8-b341-afa2728356d8": SkippedNotEntitled, 0 automated and 0 review finding(s) in 0ms
+2026-11-29 17:02:27.978 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/forgot-password: 4 finding(s) in 9ms
+2026-11-29 17:02:27.979 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "69893d20-8590-4331-bda1-4ee9a202020d" page "cee1f7b8-dad2-4db7-ad1e-0ff4204e3790": SkippedNotEntitled, 0 automated and 0 review finding(s) in 0ms
+2026-11-29 17:02:27.984 +05:30 [WRN] SpocOrbit.Platform.Application.Services.CrawlExecutionService Crawl job "69893d20-8590-4331-bda1-4ee9a202020d" reached the plan page limit 8; 1 eligible URL(s) were not fetched
+2026-11-29 17:02:28.013 +05:30 [INF] SpocOrbit.Platform.Application.Services.PostCrawlAnalysisService Post-crawl analyses scheduled for crawl job "69893d20-8590-4331-bda1-4ee9a202020d": TechnicalSeo, Metadata, ContentQuality, LinksImages, Sitemaps, StructuredData, Recommendations
+2026-11-29 17:02:28.015 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditNotificationService Notification emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:02:28.017 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditNotificationService Notification emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:02:28.018 +05:30 [INF] SpocOrbit.Platform.Application.Services.CrawlExecutionService Crawl job "69893d20-8590-4331-bda1-4ee9a202020d" completed: 8 page(s) for website "4567d1b2-c426-46c0-9fca-150e323ac401" (stop reason "None")
+2026-11-29 17:02:30.104 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-004 v1.0: 0 finding(s) in 0ms for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.106 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-005 v1.0: 8 finding(s) in 0ms for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.107 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-011 v1.0: 0 finding(s) in 0ms for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.107 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-012 v1.0: 0 finding(s) in 0ms for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.108 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-013 v1.0: 0 finding(s) in 0ms for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.110 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-014 v1.0: 0 finding(s) in 0ms for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.146 +05:30 [INF] SpocOrbit.Platform.Application.Services.TechnicalSeoService Technical SEO evaluation for crawl job "69893d20-8590-4331-bda1-4ee9a202020d": 6 rule(s), 8 page(s), 8 issue(s), 0 failed rule(s)
+2026-11-29 17:02:30.154 +05:30 [INF] SpocOrbit.Platform.Application.Services.MetadataAnalysisService Metadata analysis "e78baa65-6639-464f-a69c-6353b1d27153" queued for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.167 +05:30 [INF] SpocOrbit.Platform.Application.Services.ContentAnalysisService Content analysis "ea1247c7-e092-4177-88b7-89e13106d24f" queued for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.181 +05:30 [INF] SpocOrbit.Platform.Application.Services.LinksImagesService Link and image analysis "3976d219-946c-4237-89db-bc957acc1f16" queued for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.190 +05:30 [INF] SpocOrbit.Platform.Application.Services.SitemapAuditService Sitemap validation "9dd05b9a-250e-4e36-a080-c79f64425a4e" queued for crawl job "69893d20-8590-4331-bda1-4ee9a202020d"
+2026-11-29 17:02:30.202 +05:30 [INF] SpocOrbit.Platform.Application.Services.StructuredDataService Structured data analysis "e95cc385-2406-4dcd-a872-5156b019ec76" queued for crawl job "69893d20-8590-4331-bda1-4ee9a202020d" (website "4567d1b2-c426-46c0-9fca-150e323ac401")
+2026-11-29 17:02:32.192 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:02:32.193 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:02:32.223 +05:30 [INF] SpocOrbit.Platform.Application.Services.StructuredDataService Structured data analysis "e95cc385-2406-4dcd-a872-5156b019ec76" for crawl job "69893d20-8590-4331-bda1-4ee9a202020d" (website "4567d1b2-c426-46c0-9fca-150e323ac401") Completed: 8 page(s), 0 entity(ies), 0 issue(s), 0 failed page(s) in 13 ms (attempt 1)
+2026-11-29 17:02:32.233 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 39.6812ms - 200
+2026-11-29 17:02:32.234 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 41.9066ms - 200
+2026-11-29 17:02:32.297 +05:30 [INF] SpocOrbit.Platform.Application.Services.ContentAnalysisService Content analysis "ea1247c7-e092-4177-88b7-89e13106d24f" for crawl job "69893d20-8590-4331-bda1-4ee9a202020d": 8 page(s), 1 issue(s), 0 failed rule(s)
+2026-11-29 17:02:32.334 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/register
+2026-11-29 17:02:32.335 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/register
+2026-11-29 17:02:32.349 +05:30 [INF] SpocOrbit.Platform.Application.Services.MetadataAnalysisService Metadata analysis "e78baa65-6639-464f-a69c-6353b1d27153" for crawl job "69893d20-8590-4331-bda1-4ee9a202020d": 8 page(s), 48 metadata and 4 heading issue(s), 0 failed rule(s)
+2026-11-29 17:02:32.369 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET http://spocipdata.com/
+2026-11-29 17:02:32.369 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET http://spocipdata.com/
+2026-11-29 17:02:32.376 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 40.1189ms - 200
+2026-11-29 17:02:32.376 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 42.0229ms - 200
+2026-11-29 17:02:32.404 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:02:32.405 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:02:32.440 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 70.4931ms - 200
+2026-11-29 17:02:32.442 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 73.0895ms - 200
+2026-11-29 17:02:32.451 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 45.7025ms - 200
+2026-11-29 17:02:32.452 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 48.0122ms - 200
+2026-11-29 17:02:32.508 +05:30 [INF] SpocOrbit.Platform.Application.Services.LinksImagesService Link and image analysis "3976d219-946c-4237-89db-bc957acc1f16" for crawl job "69893d20-8590-4331-bda1-4ee9a202020d": 97 internal link(s), 0 image(s), 1 issue(s), 0 failed rule(s)
+2026-11-29 17:02:32.605 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap_index.xml
+2026-11-29 17:02:32.606 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap_index.xml
+2026-11-29 17:02:32.645 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 38.6659ms - 200
+2026-11-29 17:02:32.647 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 41.2884ms - 200
+2026-11-29 17:02:32.703 +05:30 [INF] SpocOrbit.Platform.Application.Services.SitemapAuditService Sitemap validation "9dd05b9a-250e-4e36-a080-c79f64425a4e" for crawl job "69893d20-8590-4331-bda1-4ee9a202020d": 0 sitemap file(s), 0 URL(s), 0 issue(s), 0 failed rule(s), 0 persistence failure(s)
+2026-11-29 17:02:33.243 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:02:33.244 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlJobRequest
+2026-11-29 17:02:33.246 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:02:33.247 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 4.1099 ms
+2026-11-29 17:02:33.247 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlJobRequest in 2ms
+2026-11-29 17:02:33.250 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d responded 200 in 6.3060 ms
+2026-11-29 17:02:33.273 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:02:33.273 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlJobRequest
+2026-11-29 17:02:33.273 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:02:33.273 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:02:33.275 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetTechnicalSummaryRequest
+2026-11-29 17:02:33.278 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlJobRequest in 4ms
+2026-11-29 17:02:33.279 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:02:33.279 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d responded 200 in 6.1093 ms
+2026-11-29 17:02:33.283 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetTechnicalSummaryRequest in 7ms
+2026-11-29 17:02:33.284 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/audits/7147220a-4dac-40d8-9210-4b5fd51f31b5/technical-seo/summary responded 200 in 8.8955 ms
+2026-11-29 17:02:33.287 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 14ms
+2026-11-29 17:02:33.288 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 15.3147 ms
+2026-11-29 17:02:33.290 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 11ms
+2026-11-29 17:02:33.291 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 12.9705 ms
+2026-11-29 17:02:33.294 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 20ms
+2026-11-29 17:02:33.294 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 21.4660 ms
+2026-11-29 17:02:33.317 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetTechnicalSummaryRequest
+2026-11-29 17:02:33.323 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetTechnicalSummaryRequest in 6ms
+2026-11-29 17:02:33.326 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/audits/69893d20-8590-4331-bda1-4ee9a202020d/technical-seo/summary responded 200 in 11.3494 ms
+2026-11-29 17:02:33.370 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 97ms
+2026-11-29 17:02:33.372 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 98.9446 ms
+2026-11-29 17:02:41.322 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:02:41.325 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 2ms
+2026-11-29 17:02:41.326 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 4.0488 ms
+2026-11-29 17:02:49.323 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:02:49.326 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 3ms
+2026-11-29 17:02:49.328 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 4.9008 ms
+2026-11-29 17:02:51.318 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListPlansRequest
+2026-11-29 17:02:51.319 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCurrentPlanRequest
+2026-11-29 17:02:51.321 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCurrentPlanRequest in 2ms
+2026-11-29 17:02:51.322 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans/current responded 200 in 4.4032 ms
+2026-11-29 17:02:51.325 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListPlansRequest in 6ms
+2026-11-29 17:02:51.326 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCurrentPlanRequest
+2026-11-29 17:02:51.326 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans responded 200 in 8.9192 ms
+2026-11-29 17:02:51.327 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetUsageRequest
+2026-11-29 17:02:51.327 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetOnPageUsageRequest
+2026-11-29 17:02:51.328 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCurrentPlanRequest in 2ms
+2026-11-29 17:02:51.330 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListPlansRequest
+2026-11-29 17:02:51.331 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans/current responded 200 in 5.1771 ms
+2026-11-29 17:02:51.332 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListPlansRequest in 2ms
+2026-11-29 17:02:51.334 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans responded 200 in 3.9962 ms
+2026-11-29 17:02:51.341 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetUsageRequest in 14ms
+2026-11-29 17:02:51.343 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetOnPageUsageRequest in 16ms
+2026-11-29 17:02:51.346 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/usage responded 200 in 27.2516 ms
+2026-11-29 17:02:51.348 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/onpage/usage responded 200 in 29.1767 ms
+2026-11-29 17:02:51.350 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetUsageRequest
+2026-11-29 17:02:51.353 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetOnPageUsageRequest
+2026-11-29 17:02:51.355 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetUsageRequest in 4ms
+2026-11-29 17:02:51.356 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/usage responded 200 in 6.1591 ms
+2026-11-29 17:02:51.356 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetOnPageUsageRequest in 3ms
+2026-11-29 17:02:51.358 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/onpage/usage responded 200 in 6.1005 ms
+2026-11-29 17:02:54.798 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling PreviewUpgradeRequest
+2026-11-29 17:02:54.798 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling PreviewUpgradeRequest
+2026-11-29 17:02:54.813 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled PreviewUpgradeRequest in 15ms
+2026-11-29 17:02:54.813 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled PreviewUpgradeRequest in 15ms
+2026-11-29 17:02:54.822 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/billing/upgrade/preview responded 200 in 31.7230 ms
+2026-11-29 17:02:54.822 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/billing/upgrade/preview responded 200 in 32.5479 ms
+2026-11-29 17:02:55.947 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling CreateCheckoutSessionRequest
+2026-11-29 17:02:55.969 +05:30 [INF] System.Net.Http.HttpClient.IBillingProvider.LogicalHandler Start processing HTTP request POST https://api.razorpay.com/v1/orders
+2026-11-29 17:02:55.970 +05:30 [INF] System.Net.Http.HttpClient.IBillingProvider.ClientHandler Sending HTTP request POST https://api.razorpay.com/v1/orders
+2026-11-29 17:02:56.351 +05:30 [INF] System.Net.Http.HttpClient.IBillingProvider.ClientHandler Received HTTP response headers after 380.6714ms - 200
+2026-11-29 17:02:56.351 +05:30 [INF] System.Net.Http.HttpClient.IBillingProvider.LogicalHandler End processing HTTP request after 382.5795ms - 200
+2026-11-29 17:02:56.361 +05:30 [INF] SpocOrbit.Platform.Application.Services.BillingService Billing.Checkout.Created org="71a60a3e-91c3-45a2-af0d-c62774bc94ec" from="Free" to="Starter"
+2026-11-29 17:02:56.363 +05:30 [INF] SpocOrbit.Platform.Application.Services.BillingService Billing.Razorpay.SubscriptionCreated org="71a60a3e-91c3-45a2-af0d-c62774bc94ec" plan=STARTER
+2026-11-29 17:02:56.366 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled CreateCheckoutSessionRequest in 419ms
+2026-11-29 17:02:56.373 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/billing/checkout-sessions responded 201 in 442.5950 ms
+2026-11-29 17:02:57.104 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:02:57.104 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:02:57.142 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 37ms
+2026-11-29 17:02:57.144 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 40.2839 ms
+2026-11-29 17:02:57.303 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 199ms
+2026-11-29 17:02:57.306 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 202.4739 ms
+2026-11-29 17:03:00.279 +05:30 [INF] SpocOrbit.Platform.Application.Services.RecommendationService Rule recommendations for audit "69893d20-8590-4331-bda1-4ee9a202020d": 18 created, 0 existing, 60 unmapped findings
+2026-11-29 17:03:00.428 +05:30 [INF] SpocOrbit.Platform.Application.Services.RegressionEngineService Comparison for job "69893d20-8590-4331-bda1-4ee9a202020d": baseline=false new=78 resolved=4 unchanged=8 regressed=0
+2026-11-29 17:03:00.505 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditSnapshotService Audit snapshot "2bbb2eae-09c6-4a93-89ac-09f65a0e7b59" created for crawl job "69893d20-8590-4331-bda1-4ee9a202020d" with 86 issue(s) and 90 lifecycle transition(s)
+2026-11-29 17:03:00.506 +05:30 [INF] SpocOrbit.Platform.Application.Services.PostCrawlAnalysisService Post-crawl run "60c084b5-fdda-403e-a807-d90976bb9f88" for crawl job "69893d20-8590-4331-bda1-4ee9a202020d" finished: Completed
+2026-11-29 17:03:00.514 +05:30 [INF] SpocOrbit.Platform.Application.Services.ReportingService Report emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:03:00.521 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditNotificationService Notification emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:03:00.523 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditNotificationService Notification emails skipped for organization "71a60a3e-91c3-45a2-af0d-c62774bc94ec": not included in the plan
+2026-11-29 17:03:15.764 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListPlansRequest
+2026-11-29 17:03:15.768 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCurrentPlanRequest
+2026-11-29 17:03:15.768 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetOnPageUsageRequest
+2026-11-29 17:03:15.768 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetUsageRequest
+2026-11-29 17:03:15.768 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListPlansRequest in 3ms
+2026-11-29 17:03:15.770 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCurrentPlanRequest in 2ms
+2026-11-29 17:03:15.772 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans responded 200 in 7.6141 ms
+2026-11-29 17:03:15.773 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans/current responded 200 in 4.9984 ms
+2026-11-29 17:03:15.773 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetOnPageUsageRequest in 4ms
+2026-11-29 17:03:15.774 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetUsageRequest in 5ms
+2026-11-29 17:03:15.776 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/onpage/usage responded 200 in 8.5554 ms
+2026-11-29 17:03:15.777 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/usage responded 200 in 9.4644 ms
+2026-11-29 17:03:35.441 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCurrentPlanRequest
+2026-11-29 17:03:35.441 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListPlansRequest
+2026-11-29 17:03:35.441 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetUsageRequest
+2026-11-29 17:03:35.441 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetOnPageUsageRequest
+2026-11-29 17:03:35.449 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListPlansRequest in 8ms
+2026-11-29 17:03:35.450 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCurrentPlanRequest in 8ms
+2026-11-29 17:03:35.450 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans responded 200 in 9.8538 ms
+2026-11-29 17:03:35.451 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans/current responded 200 in 10.6240 ms
+2026-11-29 17:03:35.456 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetOnPageUsageRequest in 14ms
+2026-11-29 17:03:35.456 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetUsageRequest in 14ms
+2026-11-29 17:03:35.457 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/onpage/usage responded 200 in 15.7098 ms
+2026-11-29 17:03:35.458 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/usage responded 200 in 16.9097 ms
+2026-11-29 17:04:01.486 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling VerifyCheckoutPaymentRequest
+2026-11-29 17:04:01.507 +05:30 [INF] SpocOrbit.Platform.Application.Services.BillingService Billing.Razorpay.PaymentVerified org="71a60a3e-91c3-45a2-af0d-c62774bc94ec"
+2026-11-29 17:04:01.508 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled VerifyCheckoutPaymentRequest in 22ms
+2026-11-29 17:04:01.511 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be/verify responded 200 in 34.9084 ms
+2026-11-29 17:04:01.525 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:04:01.525 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:04:01.534 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:01.539 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 4ms
+2026-11-29 17:04:01.540 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 15.4972 ms
+2026-11-29 17:04:01.543 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:01.545 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:01.546 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 2.8462 ms
+2026-11-29 17:04:01.565 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 40ms
+2026-11-29 17:04:01.566 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 41.6596 ms
+2026-11-29 17:04:01.724 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 199ms
+2026-11-29 17:04:01.725 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 200.5091 ms
+2026-11-29 17:04:03.566 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:03.568 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:03.569 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 4.2220 ms
+2026-11-29 17:04:05.587 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:05.588 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:05.589 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 2.4977 ms
+2026-11-29 17:04:07.603 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:07.604 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:07.604 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 1.7109 ms
+2026-11-29 17:04:09.613 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:09.615 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:09.615 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 2.4836 ms
+2026-11-29 17:04:11.632 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:11.633 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:11.634 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 2.3794 ms
+2026-11-29 17:04:13.653 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:13.655 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:13.655 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 2.4601 ms
+2026-11-29 17:04:15.669 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:15.671 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:15.672 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 3.3684 ms
+2026-11-29 17:04:17.681 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:17.683 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:17.683 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 2.2297 ms
+2026-11-29 17:04:19.704 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:19.705 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:19.706 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 2.0446 ms
+2026-11-29 17:04:21.727 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:21.728 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:21.728 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 2.2142 ms
+2026-11-29 17:04:23.742 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:23.745 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 3ms
+2026-11-29 17:04:23.746 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 5.0197 ms
+2026-11-29 17:04:25.767 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:25.768 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 1ms
+2026-11-29 17:04:25.769 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 2.2426 ms
+2026-11-29 17:04:27.791 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:27.794 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 3ms
+2026-11-29 17:04:27.795 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 4.4031 ms
+2026-11-29 17:04:29.812 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:29.816 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 4ms
+2026-11-29 17:04:29.817 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 5.0519 ms
+2026-11-29 17:04:31.826 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCheckoutSessionRequest
+2026-11-29 17:04:31.831 +05:30 [INF] System.Net.Http.HttpClient.IBillingProvider.LogicalHandler Start processing HTTP request GET https://api.razorpay.com/v1/orders/order_U5yYtMnKou2eA9
+2026-11-29 17:04:31.832 +05:30 [INF] System.Net.Http.HttpClient.IBillingProvider.ClientHandler Sending HTTP request GET https://api.razorpay.com/v1/orders/order_U5yYtMnKou2eA9
+2026-11-29 17:04:32.358 +05:30 [INF] System.Net.Http.HttpClient.IBillingProvider.ClientHandler Received HTTP response headers after 526.0288ms - 200
+2026-11-29 17:04:32.359 +05:30 [INF] System.Net.Http.HttpClient.IBillingProvider.LogicalHandler End processing HTTP request after 528.1546ms - 200
+2026-11-29 17:04:32.386 +05:30 [INF] SpocOrbit.Platform.Application.Services.BillingService Billing.Subscription.Changed org="71a60a3e-91c3-45a2-af0d-c62774bc94ec" from=FREE to=STARTER
+2026-11-29 17:04:32.393 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCheckoutSessionRequest in 567ms
+2026-11-29 17:04:32.394 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/billing/checkout-sessions/50373eb1-d2bb-4efa-84d6-5fe5f193e1be responded 200 in 568.3852 ms
+2026-11-29 17:04:32.404 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListPlansRequest
+2026-11-29 17:04:32.404 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCurrentPlanRequest
+2026-11-29 17:04:32.405 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetUsageRequest
+2026-11-29 17:04:32.405 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetOnPageUsageRequest
+2026-11-29 17:04:32.409 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListPlansRequest in 5ms
+2026-11-29 17:04:32.410 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCurrentPlanRequest in 5ms
+2026-11-29 17:04:32.413 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans responded 200 in 8.9028 ms
+2026-11-29 17:04:32.414 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/plans/current responded 200 in 9.9971 ms
+2026-11-29 17:04:32.418 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetOnPageUsageRequest in 13ms
+2026-11-29 17:04:32.418 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetUsageRequest in 13ms
+2026-11-29 17:04:32.420 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/onpage/usage responded 200 in 14.8563 ms
+2026-11-29 17:04:32.421 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/usage responded 200 in 16.1001 ms
+2026-11-29 17:04:35.726 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:04:35.726 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:04:35.728 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 1ms
+2026-11-29 17:04:35.729 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 3.1006 ms
+2026-11-29 17:04:35.768 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 41ms
+2026-11-29 17:04:35.769 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 42.9803 ms
+2026-11-29 17:04:41.142 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:04:41.147 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 4ms
+2026-11-29 17:04:41.148 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 5.5649 ms
+2026-11-29 17:04:41.150 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:04:41.151 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:04:41.152 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 2.4863 ms
+2026-11-29 17:04:43.802 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:04:43.812 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 9ms
+2026-11-29 17:04:43.813 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 10.8515 ms
+2026-11-29 17:04:43.815 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:04:43.817 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 1ms
+2026-11-29 17:04:43.818 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 2.7499 ms
+2026-11-29 17:04:46.262 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:04:46.262 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:04:46.262 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:04:46.262 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:04:46.263 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:04:46.264 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:04:46.265 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 4.0185 ms
+2026-11-29 17:04:46.266 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 4.4460 ms
+2026-11-29 17:04:46.267 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 5ms
+2026-11-29 17:04:46.268 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:04:46.270 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:04:46.270 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 7.9777 ms
+2026-11-29 17:04:46.271 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 2ms
+2026-11-29 17:04:46.272 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 1ms
+2026-11-29 17:04:46.272 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:04:46.273 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 4.8853 ms
+2026-11-29 17:04:46.274 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 4.1495 ms
+2026-11-29 17:04:46.275 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 2ms
+2026-11-29 17:04:46.278 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 6.3422 ms
+2026-11-29 17:04:46.285 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:04:46.315 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 30ms
+2026-11-29 17:04:46.317 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 32.0679 ms
+2026-11-29 17:04:46.320 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:04:46.323 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 2ms
+2026-11-29 17:04:46.324 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 4.5415 ms
+2026-11-29 17:04:46.368 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 106ms
+2026-11-29 17:04:46.369 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 107.9885 ms
+2026-11-29 17:04:46.373 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:04:46.378 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 5ms
+2026-11-29 17:04:46.379 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 6.5424 ms
+2026-11-29 17:04:48.179 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:04:48.179 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:04:48.179 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:04:48.179 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:04:48.180 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:04:48.201 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlConfigurationRequest
+2026-11-29 17:04:48.202 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 22ms
+2026-11-29 17:04:48.204 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 24ms
+2026-11-29 17:04:48.205 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 26.4382 ms
+2026-11-29 17:04:48.206 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 27.3848 ms
+2026-11-29 17:04:48.209 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 28ms
+2026-11-29 17:04:48.210 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 31.0520 ms
+2026-11-29 17:04:48.212 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:04:48.213 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:04:48.213 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:04:48.214 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 34ms
+2026-11-29 17:04:48.215 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 3.2573 ms
+2026-11-29 17:04:48.214 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 35ms
+2026-11-29 17:04:48.215 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlConfigurationRequest in 13ms
+2026-11-29 17:04:48.244 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:04:48.245 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 65.9761 ms
+2026-11-29 17:04:48.249 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 69.5630 ms
+2026-11-29 17:04:48.250 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/configurations responded 200 in 69.7330 ms
+2026-11-29 17:04:48.245 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 31ms
+2026-11-29 17:04:48.272 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:04:48.277 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 33ms
+2026-11-29 17:04:48.278 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlConfigurationRequest
+2026-11-29 17:04:48.278 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:04:48.278 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 64.7882 ms
+2026-11-29 17:04:48.279 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 63.9416 ms
+2026-11-29 17:04:48.280 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 7ms
+2026-11-29 17:04:48.281 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 3ms
+2026-11-29 17:04:48.284 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 33.9609 ms
+2026-11-29 17:04:48.286 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 8.2214 ms
+2026-11-29 17:04:48.287 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlConfigurationRequest in 8ms
+2026-11-29 17:04:48.289 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/configurations responded 200 in 11.6996 ms
+2026-11-29 17:04:48.293 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlJobRequest
+2026-11-29 17:04:48.293 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:04:48.295 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlJobRequest in 1ms
+2026-11-29 17:04:48.296 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d responded 200 in 3.0576 ms
+2026-11-29 17:04:48.296 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 2ms
+2026-11-29 17:04:48.298 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 5.2409 ms
+2026-11-29 17:04:48.303 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetTechnicalSummaryRequest
+2026-11-29 17:04:48.317 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetTechnicalSummaryRequest in 13ms
+2026-11-29 17:04:48.319 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/audits/69893d20-8590-4331-bda1-4ee9a202020d/technical-seo/summary responded 200 in 15.4554 ms
+2026-11-29 17:04:52.112 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSystemStatusQuery
+2026-11-29 17:04:52.113 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSystemStatusQuery in 1ms
+2026-11-29 17:04:52.115 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/system/status responded 200 in 2.9163 ms
+2026-11-29 17:04:52.115 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 200 in 3.3471 ms
+2026-11-29 17:04:52.120 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/auth/me responded 200 in 1.4222 ms
+2026-11-29 17:04:52.164 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:04:52.164 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:04:52.165 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListOrganizationsRequest
+2026-11-29 17:04:52.165 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:04:52.167 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 2ms
+2026-11-29 17:04:52.168 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 3ms
+2026-11-29 17:04:52.168 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 3ms
+2026-11-29 17:04:52.169 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 5.0867 ms
+2026-11-29 17:04:52.170 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListOrganizationsRequest in 4ms
+2026-11-29 17:04:52.170 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 6.1906 ms
+2026-11-29 17:04:52.172 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 6.7561 ms
+2026-11-29 17:04:52.174 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:04:52.175 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/organizations responded 200 in 9.9558 ms
+2026-11-29 17:04:52.176 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:04:52.178 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:04:52.179 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 4ms
+2026-11-29 17:04:52.183 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 4ms
+2026-11-29 17:04:52.184 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 9.7465 ms
+2026-11-29 17:04:52.184 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListOrganizationsRequest
+2026-11-29 17:04:52.185 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 6.6826 ms
+2026-11-29 17:04:52.185 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 9ms
+2026-11-29 17:04:52.188 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListOrganizationsRequest in 4ms
+2026-11-29 17:04:52.190 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 14.9931 ms
+2026-11-29 17:04:52.191 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/organizations responded 200 in 8.1192 ms
+2026-11-29 17:04:52.204 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:04:52.204 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:04:52.204 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:04:52.204 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlConfigurationRequest
+2026-11-29 17:04:52.204 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:04:52.206 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:04:52.207 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 3ms
+2026-11-29 17:04:52.208 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 4ms
+2026-11-29 17:04:52.209 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 5.7894 ms
+2026-11-29 17:04:52.210 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 7.0734 ms
+2026-11-29 17:04:52.212 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 7.9989 ms
+2026-11-29 17:04:52.213 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 8ms
+2026-11-29 17:04:52.213 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlConfigurationRequest in 8ms
+2026-11-29 17:04:52.215 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:04:52.218 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 13.7583 ms
+2026-11-29 17:04:52.219 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/configurations responded 200 in 14.7671 ms
+2026-11-29 17:04:52.221 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 6ms
+2026-11-29 17:04:52.224 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 9.4654 ms
+2026-11-29 17:04:52.299 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlJobRequest
+2026-11-29 17:04:52.299 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:04:52.299 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetTechnicalSummaryRequest
+2026-11-29 17:04:52.300 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlJobRequest in 1ms
+2026-11-29 17:04:52.302 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d responded 200 in 3.2084 ms
+2026-11-29 17:04:52.302 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 3ms
+2026-11-29 17:04:52.303 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetTechnicalSummaryRequest in 4ms
+2026-11-29 17:04:52.304 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/69893d20-8590-4331-bda1-4ee9a202020d/post-runs responded 200 in 5.3416 ms
+2026-11-29 17:04:52.305 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/audits/69893d20-8590-4331-bda1-4ee9a202020d/technical-seo/summary responded 200 in 6.0297 ms
+2026-11-29 17:05:19.269 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:05:19.271 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:05:19.272 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 2.9413 ms
+2026-11-29 17:05:19.275 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:05:19.277 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:05:19.278 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 2.9676 ms
+2026-11-29 17:05:21.581 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:21.582 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 1ms
+2026-11-29 17:05:21.583 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 2.8278 ms
+2026-11-29 17:05:21.586 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:21.587 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 1ms
+2026-11-29 17:05:21.588 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 2.3114 ms
+2026-11-29 17:05:23.578 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling CreateCrawlJobRequest
+2026-11-29 17:05:23.603 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled CreateCrawlJobRequest in 25ms
+2026-11-29 17:05:23.604 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 202 in 27.5985 ms
+2026-11-29 17:05:23.608 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:23.610 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:05:23.611 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 2.8857 ms
+2026-11-29 17:05:27.620 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:27.621 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 1ms
+2026-11-29 17:05:27.622 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 2.5723 ms
+2026-11-29 17:05:28.295 +05:30 [INF] SpocOrbit.Platform.WebApi.Workers.CrawlRunnerWorker Crawl runner claimed job "229ae72c-04e2-4a56-8ee7-b56e1297c222" (website "4567d1b2-c426-46c0-9fca-150e323ac401")
+2026-11-29 17:05:28.368 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:05:28.368 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:05:28.492 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 123.77ms - 200
+2026-11-29 17:05:28.494 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 126.1516ms - 200
+2026-11-29 17:05:28.506 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:05:28.507 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:05:28.547 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 40.1315ms - 200
+2026-11-29 17:05:28.549 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 43.1737ms - 200
+2026-11-29 17:05:28.551 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:05:28.552 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:05:28.591 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 39.3375ms - 200
+2026-11-29 17:05:28.592 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 40.8761ms - 200
+2026-11-29 17:05:28.609 +05:30 [WRN] SpocOrbit.Platform.Application.Services.CrawlExecutionService Crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222": 1 sitemap problem(s) during discovery
+2026-11-29 17:05:31.620 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:31.623 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:05:31.623 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 3.1447 ms
+2026-11-29 17:05:35.619 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:35.637 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 17ms
+2026-11-29 17:05:35.638 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 18.3138 ms
+2026-11-29 17:05:39.620 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:39.634 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 14ms
+2026-11-29 17:05:39.636 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 15.8704 ms
+2026-11-29 17:05:43.578 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/: 4 finding(s) in 33ms
+2026-11-29 17:05:43.619 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:43.622 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:05:43.623 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 4.5230 ms
+2026-11-29 17:05:45.329 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "229ae72c-04e2-4a56-8ee7-b56e1297c222" page "a95821fe-c8e9-4e51-94e7-37803a8b20a1": Scanned, 5 automated and 1 review finding(s) in 1750ms
+2026-11-29 17:05:47.240 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/login: 4 finding(s) in 8ms
+2026-11-29 17:05:47.360 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/contact-us: 4 finding(s) in 7ms
+2026-11-29 17:05:47.620 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:47.624 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 4ms
+2026-11-29 17:05:47.625 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 5.7414 ms
+2026-11-29 17:05:48.492 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/help-center: 4 finding(s) in 7ms
+2026-11-29 17:05:49.221 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/pricing: 4 finding(s) in 6ms
+2026-11-29 17:05:50.037 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "229ae72c-04e2-4a56-8ee7-b56e1297c222" page "2683db49-5c69-40c6-9681-a63c641a6b9b": Scanned, 4 automated and 1 review finding(s) in 2795ms
+2026-11-29 17:05:50.802 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "229ae72c-04e2-4a56-8ee7-b56e1297c222" page "7185ea45-648a-4517-b568-608c16023615": Scanned, 3 automated and 1 review finding(s) in 3440ms
+2026-11-29 17:05:51.620 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:51.622 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:05:51.624 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 4.0077 ms
+2026-11-29 17:05:51.650 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:05:51.650 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:05:51.732 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 81ms
+2026-11-29 17:05:51.734 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 83.5774 ms
+2026-11-29 17:05:51.936 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 285ms
+2026-11-29 17:05:51.937 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 287.1208 ms
+2026-11-29 17:05:52.271 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "229ae72c-04e2-4a56-8ee7-b56e1297c222" page "5f5c8826-273a-491b-aaf1-7d1584c75509": Scanned, 0 automated and 1 review finding(s) in 3777ms
+2026-11-29 17:05:52.506 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "229ae72c-04e2-4a56-8ee7-b56e1297c222" page "cf111c89-f405-4020-b42a-4b2cb23f72bb": Scanned, 4 automated and 1 review finding(s) in 3283ms
+2026-11-29 17:05:53.937 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/register: 4 finding(s) in 6ms
+2026-11-29 17:05:54.010 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:05:54.010 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:05:54.012 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 1ms
+2026-11-29 17:05:54.013 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 3.0902 ms
+2026-11-29 17:05:54.014 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 4ms
+2026-11-29 17:05:54.015 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 5.5336 ms
+2026-11-29 17:05:55.586 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/forgot-password: 4 finding(s) in 8ms
+2026-11-29 17:05:55.619 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:55.622 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:05:55.623 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 4.0789 ms
+2026-11-29 17:05:58.839 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/privacy-policy: 4 finding(s) in 7ms
+2026-11-29 17:05:58.991 +05:30 [INF] SpocOrbit.Platform.Application.Services.SeoScanner SEO scan of https://www.spocipdata.com/terms-of-service: 4 finding(s) in 8ms
+2026-11-29 17:05:59.620 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:05:59.622 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 1ms
+2026-11-29 17:05:59.622 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 2.6758 ms
+2026-11-29 17:06:00.186 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "229ae72c-04e2-4a56-8ee7-b56e1297c222" page "79aa7283-e56a-4387-bb02-5637f8362f58": Scanned, 4 automated and 1 review finding(s) in 6247ms
+2026-11-29 17:06:00.322 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "229ae72c-04e2-4a56-8ee7-b56e1297c222" page "458a8001-11c3-4c74-811e-b74a59609c20": Scanned, 4 automated and 1 review finding(s) in 4735ms
+2026-11-29 17:06:01.300 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:06:01.300 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:06:01.303 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 2ms
+2026-11-29 17:06:01.304 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 3.7505 ms
+2026-11-29 17:06:01.306 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 5ms
+2026-11-29 17:06:01.307 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 6.8821 ms
+2026-11-29 17:06:01.574 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "229ae72c-04e2-4a56-8ee7-b56e1297c222" page "4e290061-f005-4fb1-91da-3c8ac5b6f4d4": Scanned, 2 automated and 1 review finding(s) in 2732ms
+2026-11-29 17:06:01.679 +05:30 [INF] SpocOrbit.Platform.Application.Services.AccessibilityScanner A11yScanCompleted for website "4567d1b2-c426-46c0-9fca-150e323ac401" job "229ae72c-04e2-4a56-8ee7-b56e1297c222" page "b2ceff76-8ebd-4702-8cbb-bc469b5af0ef": Scanned, 0 automated and 1 review finding(s) in 2685ms
+2026-11-29 17:06:01.707 +05:30 [INF] SpocOrbit.Platform.Application.Services.PostCrawlAnalysisService Post-crawl analyses scheduled for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222": TechnicalSeo, Metadata, ContentQuality, LinksImages, Sitemaps, StructuredData, Recommendations
+2026-11-29 17:06:01.715 +05:30 [INF] SpocOrbit.Platform.Application.Services.CrawlExecutionService Crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222" completed: 9 page(s) for website "4567d1b2-c426-46c0-9fca-150e323ac401" (stop reason "None")
+2026-11-29 17:06:03.620 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:06:03.622 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:06:03.623 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 3.3972 ms
+2026-11-29 17:06:05.739 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetFixCenterSummaryRequest
+2026-11-29 17:06:05.739 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetProblemSummaryRequest
+2026-11-29 17:06:05.741 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetProblemSummaryRequest in 1ms
+2026-11-29 17:06:05.741 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/problems/summary responded 200 in 2.4018 ms
+2026-11-29 17:06:05.743 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetFixCenterSummaryRequest in 3ms
+2026-11-29 17:06:05.744 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/fix-center/summary responded 200 in 5.3067 ms
+2026-11-29 17:06:10.649 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-004 v1.0: 0 finding(s) in 0ms for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.650 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-005 v1.0: 9 finding(s) in 0ms for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.650 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-011 v1.0: 0 finding(s) in 0ms for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.651 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-012 v1.0: 0 finding(s) in 0ms for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.652 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-013 v1.0: 0 finding(s) in 0ms for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.652 +05:30 [INF] SpocOrbit.Platform.Application.Seo.Technical.TechnicalRuleEngine Technical rule TECH-014 v1.0: 0 finding(s) in 0ms for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.691 +05:30 [INF] SpocOrbit.Platform.Application.Services.TechnicalSeoService Technical SEO evaluation for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222": 6 rule(s), 9 page(s), 9 issue(s), 0 failed rule(s)
+2026-11-29 17:06:10.700 +05:30 [INF] SpocOrbit.Platform.Application.Services.MetadataAnalysisService Metadata analysis "264c3588-24b4-4cc2-9fce-b4f6c95ee68f" queued for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.714 +05:30 [INF] SpocOrbit.Platform.Application.Services.ContentAnalysisService Content analysis "7c63721b-42e6-4e2b-b676-e59172df1ce6" queued for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.726 +05:30 [INF] SpocOrbit.Platform.Application.Services.LinksImagesService Link and image analysis "46c07e4d-f15c-4291-9421-e0f2b1f1dbe9" queued for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.733 +05:30 [INF] SpocOrbit.Platform.Application.Services.SitemapAuditService Sitemap validation "5595cdfe-8c7a-4f0f-83f0-339bafcdc056" queued for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222"
+2026-11-29 17:06:10.746 +05:30 [INF] SpocOrbit.Platform.Application.Services.StructuredDataService Structured data analysis "a4ca5422-28ca-4058-ada1-e40a27af1ea8" queued for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222" (website "4567d1b2-c426-46c0-9fca-150e323ac401")
+2026-11-29 17:06:11.523 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:06:11.523 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:06:11.523 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:06:11.523 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:06:11.526 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:06:11.527 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 4.3229 ms
+2026-11-29 17:06:11.527 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 4ms
+2026-11-29 17:06:11.528 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 5ms
+2026-11-29 17:06:11.529 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 6.8167 ms
+2026-11-29 17:06:11.530 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 7.7266 ms
+2026-11-29 17:06:11.531 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:06:11.532 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:06:11.534 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlJobsRequest
+2026-11-29 17:06:11.535 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 2ms
+2026-11-29 17:06:11.535 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 4ms
+2026-11-29 17:06:11.536 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlJobsRequest in 1ms
+2026-11-29 17:06:11.536 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 4.1734 ms
+2026-11-29 17:06:11.537 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 6.2937 ms
+2026-11-29 17:06:11.538 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 3.4584 ms
+2026-11-29 17:06:11.548 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:06:11.566 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 18ms
+2026-11-29 17:06:11.567 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/229ae72c-04e2-4a56-8ee7-b56e1297c222/post-runs responded 200 in 19.8857 ms
+2026-11-29 17:06:11.570 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:06:11.574 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 3ms
+2026-11-29 17:06:11.575 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/229ae72c-04e2-4a56-8ee7-b56e1297c222/post-runs responded 200 in 4.6462 ms
+2026-11-29 17:06:11.625 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 102ms
+2026-11-29 17:06:11.626 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 103.2221 ms
+2026-11-29 17:06:11.629 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:06:11.635 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 5ms
+2026-11-29 17:06:11.635 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 7.0042 ms
+2026-11-29 17:06:12.566 +05:30 [INF] SpocOrbit.Platform.Application.Services.StructuredDataService Structured data analysis "a4ca5422-28ca-4058-ada1-e40a27af1ea8" for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222" (website "4567d1b2-c426-46c0-9fca-150e323ac401") Completed: 9 page(s), 0 entity(ies), 0 issue(s), 0 failed page(s) in 15 ms (attempt 1)
+2026-11-29 17:06:12.636 +05:30 [INF] SpocOrbit.Platform.Application.Services.ContentAnalysisService Content analysis "7c63721b-42e6-4e2b-b676-e59172df1ce6" for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222": 9 page(s), 1 issue(s), 0 failed rule(s)
+2026-11-29 17:06:12.764 +05:30 [INF] SpocOrbit.Platform.Application.Services.MetadataAnalysisService Metadata analysis "264c3588-24b4-4cc2-9fce-b4f6c95ee68f" for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222": 9 page(s), 54 metadata and 5 heading issue(s), 0 failed rule(s)
+2026-11-29 17:06:12.908 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET http://spocipdata.com/
+2026-11-29 17:06:12.909 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET http://spocipdata.com/
+2026-11-29 17:06:12.993 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 83.678ms - 200
+2026-11-29 17:06:12.995 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 86.7224ms - 200
+2026-11-29 17:06:13.035 +05:30 [INF] SpocOrbit.Platform.Application.Services.LinksImagesService Link and image analysis "46c07e4d-f15c-4291-9421-e0f2b1f1dbe9" for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222": 108 internal link(s), 0 image(s), 1 issue(s), 0 failed rule(s)
+2026-11-29 17:06:13.060 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:06:13.061 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/robots.txt
+2026-11-29 17:06:13.189 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:06:13.191 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:06:13.192 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:06:13.193 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 1ms
+2026-11-29 17:06:13.194 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 2ms
+2026-11-29 17:06:13.194 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 3.1498 ms
+2026-11-29 17:06:13.195 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:06:13.198 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 6.1687 ms
+2026-11-29 17:06:13.195 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlConfigurationRequest
+2026-11-29 17:06:13.194 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 132.624ms - 200
+2026-11-29 17:06:13.203 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 14ms
+2026-11-29 17:06:13.204 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 8ms
+2026-11-29 17:06:13.207 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 145.4633ms - 200
+2026-11-29 17:06:13.195 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:06:13.205 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListWebsitesRequest
+2026-11-29 17:06:13.208 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlStatusRequest
+2026-11-29 17:06:13.208 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 20.0128 ms
+2026-11-29 17:06:13.209 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 14.7593 ms
+2026-11-29 17:06:13.211 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListWebsitesRequest in 6ms
+2026-11-29 17:06:13.213 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlStatusRequest in 5ms
+2026-11-29 17:06:13.216 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 20ms
+2026-11-29 17:06:13.216 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites responded 200 in 11.4473 ms
+2026-11-29 17:06:13.217 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/status responded 200 in 9.3927 ms
+2026-11-29 17:06:13.217 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:06:13.218 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 23.0446 ms
+2026-11-29 17:06:13.218 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlConfigurationRequest in 23ms
+2026-11-29 17:06:13.219 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling ListCrawlHistoryRequest
+2026-11-29 17:06:13.223 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetSeoOverviewRequest
+2026-11-29 17:06:13.223 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 6ms
+2026-11-29 17:06:13.224 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/configurations responded 200 in 29.4882 ms
+2026-11-29 17:06:13.226 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled ListCrawlHistoryRequest in 7ms
+2026-11-29 17:06:13.227 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 9.9653 ms
+2026-11-29 17:06:13.228 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlConfigurationRequest
+2026-11-29 17:06:13.229 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs responded 200 in 10.5007 ms
+2026-11-29 17:06:13.231 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetSeoOverviewRequest in 8ms
+2026-11-29 17:06:13.233 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/seo/overview responded 200 in 10.7287 ms
+2026-11-29 17:06:13.236 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlConfigurationRequest in 8ms
+2026-11-29 17:06:13.236 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlJobRequest
+2026-11-29 17:06:13.236 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:06:13.237 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/configurations responded 200 in 9.4037 ms
+2026-11-29 17:06:13.239 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlJobRequest in 2ms
+2026-11-29 17:06:13.240 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 3ms
+2026-11-29 17:06:13.241 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/229ae72c-04e2-4a56-8ee7-b56e1297c222 responded 200 in 5.1008 ms
+2026-11-29 17:06:13.242 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/229ae72c-04e2-4a56-8ee7-b56e1297c222/post-runs responded 200 in 5.9004 ms
+2026-11-29 17:06:13.259 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetTechnicalSummaryRequest
+2026-11-29 17:06:13.261 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:06:13.262 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap.xml
+2026-11-29 17:06:13.266 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetTechnicalSummaryRequest in 6ms
+2026-11-29 17:06:13.267 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/audits/229ae72c-04e2-4a56-8ee7-b56e1297c222/technical-seo/summary responded 200 in 8.1244 ms
+2026-11-29 17:06:13.306 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 43.4822ms - 200
+2026-11-29 17:06:13.307 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 45.775ms - 200
+2026-11-29 17:06:13.463 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler Start processing HTTP request GET https://www.spocipdata.com/sitemap_index.xml
+2026-11-29 17:06:13.464 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Sending HTTP request GET https://www.spocipdata.com/sitemap_index.xml
+2026-11-29 17:06:13.509 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.ClientHandler Received HTTP response headers after 44.4969ms - 200
+2026-11-29 17:06:13.509 +05:30 [INF] System.Net.Http.HttpClient.SafeHttpPageFetcher.LogicalHandler End processing HTTP request after 46.1758ms - 200
+2026-11-29 17:06:13.541 +05:30 [INF] SpocOrbit.Platform.Application.Services.SitemapAuditService Sitemap validation "5595cdfe-8c7a-4f0f-83f0-339bafcdc056" for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222": 0 sitemap file(s), 0 URL(s), 0 issue(s), 0 failed rule(s), 0 persistence failure(s)
+2026-11-29 17:06:21.266 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:06:21.268 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 2ms
+2026-11-29 17:06:21.268 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/229ae72c-04e2-4a56-8ee7-b56e1297c222/post-runs responded 200 in 2.8034 ms
+2026-11-29 17:06:29.279 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:06:29.283 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 3ms
+2026-11-29 17:06:29.284 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/229ae72c-04e2-4a56-8ee7-b56e1297c222/post-runs responded 200 in 4.4471 ms
+2026-11-29 17:06:37.270 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handling GetCrawlPostRunsRequest
+2026-11-29 17:06:37.273 +05:30 [INF] SpocOrbit.Platform.Application.Behaviours.LoggingBehaviour Handled GetCrawlPostRunsRequest in 3ms
+2026-11-29 17:06:37.274 +05:30 [INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/v1/websites/4567d1b2-c426-46c0-9fca-150e323ac401/crawl/jobs/229ae72c-04e2-4a56-8ee7-b56e1297c222/post-runs responded 200 in 4.2569 ms
+2026-11-29 17:06:40.848 +05:30 [INF] SpocOrbit.Platform.Application.Services.RecommendationService Rule recommendations for audit "229ae72c-04e2-4a56-8ee7-b56e1297c222": 20 created, 0 existing, 68 unmapped findings
+2026-11-29 17:06:41.027 +05:30 [INF] SpocOrbit.Platform.Application.Services.RegressionEngineService Comparison for job "229ae72c-04e2-4a56-8ee7-b56e1297c222": baseline=false new=46 resolved=0 unchanged=86 regressed=0
+2026-11-29 17:06:41.227 +05:30 [INF] SpocOrbit.Platform.Application.Services.AuditSnapshotService Audit snapshot "8a50027a-7346-4fdc-9c6a-1f500e6db4f6" created for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222" with 97 issue(s) and 89 lifecycle transition(s)
+2026-11-29 17:06:41.232 +05:30 [INF] SpocOrbit.Platform.Application.Services.PostCrawlAnalysisService Post-crawl run "d54bfb89-7a9e-4718-90e3-6bbe1891d864" for crawl job "229ae72c-04e2-4a56-8ee7-b56e1297c222" finished: Completed

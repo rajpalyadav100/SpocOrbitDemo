@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "dgSpecHash": "rJES1DY9HTI=",
+  "success": true,
+  "projectFilePath": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Application\\SpocOrbit.Platform.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rajpa\\.nuget\\packages\\automapper\\14.0.0\\automapper.14.0.0.nupkg.sha512",
+    "C:\\Users\\rajpa\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",
+    "C:\\Users\\rajpa\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.0.0\\fluentvalidation.dependencyinjectionextensions.12.0.0.nupkg.sha512",
+    "C:\\Users\\rajpa\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\rajpa\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\rajpa\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\rajpa\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\rajpa\\.nuget\\packages\\microsoft.extensions.options\\8.0.0\\microsoft.extensions.options.8.0.0.nupkg.sha512",
+    "C:\\Users\\rajpa\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
+      "projectPath": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Application\\SpocOrbit.Platform.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Application\\SpocOrbit.Platform.Application.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-gpwp-5797-mjff",
+      "projectPath": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Application\\SpocOrbit.Platform.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Application\\SpocOrbit.Platform.Application.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
+      "projectPath": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Application\\SpocOrbit.Platform.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Application\\SpocOrbit.Platform.Application.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

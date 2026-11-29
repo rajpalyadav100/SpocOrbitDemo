@@ -1,0 +1,40 @@
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\rel\trial\_work\test\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\rel\trial\_work\test\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\rel\trial\_work\test\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.csproj.AssemblyReference.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.AssemblyInfoInputs.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.AssemblyInfo.cs
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.csproj.CoreCompileInputs.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbi.1FA466EB.Up2Date
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\refint\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\ref\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Application.deps.json
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\releases\preprod-2026-11-28\_work\test\SpocOrbit.Platform.Application.deps.json
+D:\DevGrowth Platform Foundation\GrowthOrbit\releases\preprod-2026-11-28\_work\test\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\releases\preprod-2026-11-28\_work\test\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\releases\preprod-2026-11-29\_work\test\SpocOrbit.Platform.Application.deps.json
+D:\DevGrowth Platform Foundation\SpocOrbit\releases\preprod-2026-11-29\_work\test\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\releases\preprod-2026-11-29\_work\test\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.csproj.AssemblyReference.cache
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.AssemblyInfoInputs.cache
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.AssemblyInfo.cs
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.csproj.CoreCompileInputs.cache
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.sourcelink.json
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbi.1FA466EB.Up2Date
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\refint\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Release\net10.0\ref\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Application.deps.json
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Release\net10.0\SpocOrbit.Platform.Domain.pdb

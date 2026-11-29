@@ -1,0 +1,259 @@
+{
+  "fix.a11y.image_alt": {
+    "impact": "Screen-reader users hear only 'image' or a file name, so they miss what the image communicates. Search engines can't understand the image either.",
+    "steps": [
+      "Decide whether each image is informative (it carries meaning) or decorative (it is only for looks).",
+      "For informative images, add an alt attribute that says what the image shows or does, in a short phrase.",
+      "For decorative images, add an empty alt attribute (alt=\"\") so screen readers skip them.",
+      "For images inside links or buttons, describe the destination or action, not the picture."
+    ],
+    "references": [
+      { "title": "Deque University: image-alt", "url": "https://dequeuniversity.com/rules/axe/4.13/image-alt" },
+      { "title": "W3C: Images tutorial", "url": "https://www.w3.org/WAI/tutorials/images/" }
+    ]
+  },
+  "fix.a11y.form_label": {
+    "impact": "Screen-reader users can't tell what a field is for, and people can't click the label to focus the field.",
+    "steps": [
+      "Add a label element for every input, select and textarea.",
+      "Connect the label to the field with a matching for and id.",
+      "Use visible text that says what to enter, not just a placeholder."
+    ],
+    "references": [
+      { "title": "Deque University: label", "url": "https://dequeuniversity.com/rules/axe/4.13/label" },
+      { "title": "W3C: Labeling controls", "url": "https://www.w3.org/WAI/tutorials/forms/labels/" }
+    ]
+  },
+  "fix.a11y.button_name": {
+    "impact": "A button with no name is announced as just 'button', so screen-reader users can't tell what it does.",
+    "steps": [
+      "Give each button visible text that says what it does.",
+      "For icon-only buttons, add an aria-label with the action, for example 'Close'.",
+      "Avoid names that only describe the icon, such as 'X'."
+    ],
+    "references": [
+      { "title": "Deque University: button-name", "url": "https://dequeuniversity.com/rules/axe/4.13/button-name" }
+    ]
+  },
+  "fix.a11y.link_name": {
+    "impact": "A link with no readable name is announced as just 'link', so people using screen readers can't tell where it goes.",
+    "steps": [
+      "Give each link text that describes where it goes.",
+      "For icon or image links, add an aria-label or put alt text on the image.",
+      "Avoid 'click here' and 'read more' without context."
+    ],
+    "references": [
+      { "title": "Deque University: link-name", "url": "https://dequeuniversity.com/rules/axe/4.13/link-name" }
+    ]
+  },
+  "fix.a11y.html_lang": {
+    "impact": "Without a valid page language, screen readers may read the page with the wrong pronunciation.",
+    "steps": [
+      "Add a lang attribute to the html element with the page's main language, for example en or fr.",
+      "Use a valid language code (BCP 47).",
+      "For pages in several languages, set lang per page."
+    ],
+    "references": [
+      { "title": "Deque University: html-has-lang", "url": "https://dequeuniversity.com/rules/axe/4.13/html-has-lang" },
+      { "title": "W3C: Language of page", "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html" }
+    ]
+  },
+  "fix.a11y.color_contrast": {
+    "impact": "People with low vision, or anyone reading on a screen in bright light, may not be able to read text with low contrast.",
+    "steps": [
+      "Compare the text colour with its background using a contrast checker.",
+      "Darken or lighten the text until the ratio is at least 4.5:1 (3:1 for large text).",
+      "Change the colour in your stylesheet or design tokens so every use is updated.",
+      "Check with your designer that the new colour fits your brand."
+    ],
+    "references": [
+      { "title": "Deque University: color-contrast", "url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast" },
+      { "title": "W3C: Contrast (Minimum)", "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" }
+    ]
+  },
+  "fix.a11y.meta_viewport": {
+    "impact": "Blocking zoom stops people with low vision from enlarging the page.",
+    "steps": [
+      "Remove user-scalable=no from the viewport meta tag.",
+      "Remove any maximum-scale value below 2.",
+      "Test the page by zooming on a phone."
+    ],
+    "references": [
+      { "title": "Deque University: meta-viewport", "url": "https://dequeuniversity.com/rules/axe/4.13/meta-viewport" }
+    ]
+  },
+  "fix.a11y.frame_title": {
+    "impact": "Frames without a title are announced with no purpose, so screen-reader users can't decide whether to enter them.",
+    "steps": [
+      "Add a title attribute to each iframe that says what it contains.",
+      "Keep it short and specific, for example 'Store locator map'."
+    ],
+    "references": [
+      { "title": "Deque University: frame-title", "url": "https://dequeuniversity.com/rules/axe/4.13/frame-title" }
+    ]
+  },
+  "fix.a11y.aria_attrs": {
+    "impact": "Missing or invalid ARIA attributes make assistive technology announce a control incorrectly, or not at all.",
+    "steps": [
+      "Check which ARIA attributes the role requires.",
+      "Add the missing attributes with valid values, or use a native HTML element that needs none.",
+      "Test with a screen reader."
+    ],
+    "references": [
+      { "title": "Deque University: aria-required-attr", "url": "https://dequeuniversity.com/rules/axe/4.13/aria-required-attr" },
+      { "title": "W3C: WAI-ARIA Authoring Practices", "url": "https://www.w3.org/WAI/ARIA/apg/" }
+    ]
+  },
+  "fix.a11y.generic": {
+    "impact": "This accessibility issue can stop some people from using this part of the page.",
+    "steps": [
+      "Open the affected elements listed for this problem.",
+      "Follow the linked guidance for this rule to see what is expected.",
+      "Ask a person who uses assistive technology to check the result."
+    ],
+    "references": [
+      { "title": "W3C: Web Accessibility Initiative", "url": "https://www.w3.org/WAI/" }
+    ]
+  },
+  "A11Y_HEADING_ORDER": {
+    "impact": "Skipped heading levels make the page outline confusing for screen-reader users who navigate by headings.",
+    "steps": [
+      "Make heading levels go up one at a time (h1, then h2, then h3).",
+      "Choose the level by structure, not by how big the text looks.",
+      "Style headings with CSS instead of changing their level."
+    ],
+    "references": [
+      { "title": "Deque University: heading-order", "url": "https://dequeuniversity.com/rules/axe/4.13/heading-order" }
+    ]
+  },
+  "A11Y_LANDMARK_MAIN_MISSING": {
+    "impact": "Without a main landmark, keyboard and screen-reader users can't jump straight to the page content.",
+    "steps": [
+      "Wrap the main content of the page in a single main element.",
+      "Keep navigation, header and footer outside it."
+    ],
+    "references": [
+      { "title": "Deque University: landmark-one-main", "url": "https://dequeuniversity.com/rules/axe/4.13/landmark-one-main" }
+    ]
+  },
+  "A11Y_REGION": {
+    "impact": "Content outside landmark regions is harder to reach for people who navigate by region.",
+    "steps": [
+      "Place page content inside landmarks such as header, nav, main and footer.",
+      "Use a label on landmarks that appear more than once."
+    ],
+    "references": [
+      { "title": "Deque University: region", "url": "https://dequeuniversity.com/rules/axe/4.13/region" }
+    ]
+  },
+  "A11Y_LIST_STRUCTURE": {
+    "impact": "Broken list markup is announced incorrectly, so people lose the sense of how many items there are.",
+    "steps": [
+      "Make ul and ol elements contain only li elements.",
+      "Make sure every li sits inside a ul or ol."
+    ],
+    "references": [
+      { "title": "Deque University: list", "url": "https://dequeuniversity.com/rules/axe/4.13/list" }
+    ]
+  },
+  "A11Y_DUPLICATE_ID": {
+    "impact": "Repeated ids break labels and ARIA references, so assistive technology may announce the wrong element.",
+    "steps": [
+      "Find the elements that share the same id.",
+      "Give each one a unique id and update anything that points at it."
+    ],
+    "references": [
+      { "title": "Deque University: duplicate-id", "url": "https://dequeuniversity.com/rules/axe/4.13/duplicate-id" }
+    ]
+  },
+  "A11Y_PAGE_HEADING_ONE": {
+    "impact": "Without a main heading, people using screen readers have no clear starting point on the page.",
+    "steps": [
+      "Add one h1 that names the page.",
+      "Keep other headings below it in order."
+    ],
+    "references": [
+      { "title": "Deque University: page-has-heading-one", "url": "https://dequeuniversity.com/rules/axe/4.13/page-has-heading-one" }
+    ]
+  },
+  "A11Y_EMPTY_HEADING": {
+    "impact": "Empty headings are announced as blank, which confuses people who navigate by headings.",
+    "steps": [
+      "Add text to the heading, or remove the element if it isn't needed.",
+      "Don't use heading elements only for spacing."
+    ],
+    "references": [
+      { "title": "Deque University: empty-heading", "url": "https://dequeuniversity.com/rules/axe/4.13/empty-heading" }
+    ]
+  },
+  "A11Y_ARIA_ALLOWED_ATTR": {
+    "impact": "An ARIA attribute that the role doesn't support is ignored or announced wrongly.",
+    "steps": ["Check which attributes the role allows.", "Remove unsupported attributes or choose a role that supports them."],
+    "references": [{ "title": "Deque University: aria-allowed-attr", "url": "https://dequeuniversity.com/rules/axe/4.13/aria-allowed-attr" }]
+  },
+  "A11Y_ARIA_ATTR_INVALID": {
+    "impact": "A misspelled or unknown ARIA attribute does nothing, so the control isn't described as intended.",
+    "steps": ["Check the attribute name against the ARIA specification.", "Correct the spelling or remove the attribute."],
+    "references": [{ "title": "Deque University: aria-valid-attr", "url": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr" }]
+  },
+  "A11Y_ARIA_FIELD_NAME": {
+    "impact": "Custom inputs and toggles without a name are announced with no purpose.",
+    "steps": ["Give the control an accessible name with a visible label or aria-label.", "Prefer a native input element where possible."],
+    "references": [{ "title": "Deque University: aria-input-field-name", "url": "https://dequeuniversity.com/rules/axe/4.13/aria-input-field-name" }]
+  },
+  "A11Y_ARIA_HIDDEN_FOCUSABLE": {
+    "impact": "Hidden content that can still receive focus leaves keyboard users on an element nobody announces.",
+    "steps": ["Remove focusable elements from content hidden with aria-hidden.", "Or stop hiding the content from assistive technology."],
+    "references": [{ "title": "Deque University: aria-hidden-focus", "url": "https://dequeuniversity.com/rules/axe/4.13/aria-hidden-focus" }]
+  },
+  "A11Y_ARIA_ROLE_INVALID": {
+    "impact": "An invalid role is ignored, so assistive technology can't tell what the element is.",
+    "steps": ["Check the role name against the ARIA specification.", "Use a native HTML element instead when one exists."],
+    "references": [{ "title": "Deque University: aria-roles", "url": "https://dequeuniversity.com/rules/axe/4.13/aria-roles" }]
+  },
+  "A11Y_AUTOCOMPLETE_VALID": {
+    "impact": "Invalid autocomplete values stop browsers from filling in personal details, which helps many people.",
+    "steps": ["Use a valid autocomplete token such as email or given-name.", "Match the token to the field's purpose."],
+    "references": [{ "title": "Deque University: autocomplete-valid", "url": "https://dequeuniversity.com/rules/axe/4.13/autocomplete-valid" }]
+  },
+  "A11Y_BYPASS": {
+    "impact": "Keyboard users have to tab through repeated navigation on every page.",
+    "steps": ["Add a skip link as the first focusable element that jumps to the main content.", "Or provide landmarks and headings to navigate by."],
+    "references": [{ "title": "Deque University: bypass", "url": "https://dequeuniversity.com/rules/axe/4.13/bypass" }]
+  },
+  "A11Y_FORM_FIELD_MULTIPLE_LABELS": {
+    "impact": "A field with several labels may be announced inconsistently.",
+    "steps": ["Keep one label per field.", "Move extra text into a description linked with aria-describedby."],
+    "references": [{ "title": "Deque University: form-field-multiple-labels", "url": "https://dequeuniversity.com/rules/axe/4.13/form-field-multiple-labels" }]
+  },
+  "A11Y_LINK_IN_TEXT_BLOCK": {
+    "impact": "Links that differ from the text only by colour can't be told apart by people who can't see colour differences.",
+    "steps": ["Add an underline or another non-colour cue to links inside text.", "Keep enough contrast between the link and the text."],
+    "references": [{ "title": "Deque University: link-in-text-block", "url": "https://dequeuniversity.com/rules/axe/4.13/link-in-text-block" }]
+  },
+  "A11Y_NESTED_INTERACTIVE": {
+    "impact": "Interactive controls inside other controls may not be announced or reachable.",
+    "steps": ["Remove the inner control or restructure so controls sit side by side.", "Test with the keyboard."],
+    "references": [{ "title": "Deque University: nested-interactive", "url": "https://dequeuniversity.com/rules/axe/4.13/nested-interactive" }]
+  },
+  "A11Y_SCROLLABLE_REGION_FOCUSABLE": {
+    "impact": "Keyboard users can't scroll a region that can't receive focus.",
+    "steps": ["Make the scrollable region focusable with tabindex=0 and give it a name.", "Or make sure it contains a focusable element."],
+    "references": [{ "title": "Deque University: scrollable-region-focusable", "url": "https://dequeuniversity.com/rules/axe/4.13/scrollable-region-focusable" }]
+  },
+  "A11Y_TABINDEX_POSITIVE": {
+    "impact": "Positive tabindex values override the natural keyboard order and make it unpredictable.",
+    "steps": ["Remove tabindex values above 0.", "Order the markup in the order people should tab through it."],
+    "references": [{ "title": "Deque University: tabindex", "url": "https://dequeuniversity.com/rules/axe/4.13/tabindex" }]
+  },
+  "A11Y_VALID_LANG": {
+    "impact": "A wrong language code on part of the page makes screen readers mispronounce it.",
+    "steps": ["Use a valid language code in the lang attribute.", "Only set lang on parts that really are in another language."],
+    "references": [{ "title": "Deque University: valid-lang", "url": "https://dequeuniversity.com/rules/axe/4.13/valid-lang" }]
+  },
+  "A11Y_VIDEO_CAPTION_MISSING": {
+    "impact": "Videos without captions are unusable for people who can't hear them.",
+    "steps": ["Add a captions track to the video.", "Make sure the captions include speech and important sounds."],
+    "references": [{ "title": "Deque University: video-caption", "url": "https://dequeuniversity.com/rules/axe/4.13/video-caption" }]
+  }
+}

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="14.0.0" />
+    <PackageReference Include="FluentValidation" Version="12.0.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.0.0" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- BE-FIX-001: reviewed fix guidance (impact, steps, references), embedded so it can't change at runtime. -->
+    <EmbeddedResource Include="Fixes\Content\*.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SpocOrbit.Platform.Domain\SpocOrbit.Platform.Domain.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,82 @@
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Application.deps.json
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.csproj.AssemblyReference.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.AssemblyInfoInputs.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.AssemblyInfo.cs
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.csproj.CoreCompileInputs.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbi.1FA466EB.Up2Date
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\refint\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\DevGrowth.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\ref\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Application.deps.json
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.csproj.AssemblyReference.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.AssemblyInfoInputs.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.AssemblyInfo.cs
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.csproj.CoreCompileInputs.cache
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbi.1FA466EB.Up2Date
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\refint\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\GrowthOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\ref\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\b9cf89ce-e675-46da-a48e-0e8106769424\scratchpad\out\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\b9cf89ce-e675-46da-a48e-0e8106769424\scratchpad\out\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\b9cf89ce-e675-46da-a48e-0e8106769424\scratchpad\out\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\900ab741-8b6b-4592-95ac-c0d8ea1f1431\scratchpad\out\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\900ab741-8b6b-4592-95ac-c0d8ea1f1431\scratchpad\out\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\900ab741-8b6b-4592-95ac-c0d8ea1f1431\scratchpad\out\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\9136db05-3bac-4e88-86fc-9f6b27b111f5\scratchpad\out\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\9136db05-3bac-4e88-86fc-9f6b27b111f5\scratchpad\out\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\9136db05-3bac-4e88-86fc-9f6b27b111f5\scratchpad\out\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\1932e007-0523-45bd-a13c-ec7d7a1af775\scratchpad\betest\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\1932e007-0523-45bd-a13c-ec7d7a1af775\scratchpad\betest\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\1932e007-0523-45bd-a13c-ec7d7a1af775\scratchpad\betest\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\betest\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\betest\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\betest\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\betest2\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\betest2\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\betest2\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\betest3\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\betest3\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\f8d1fd1a-8814-49c6-b6f0-7662c8086895\scratchpad\betest3\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\inpbuild\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\inpbuild\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\inpbuild\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\a88e82b5-2c3f-4709-ad56-1bedf41c98e5\scratchpad\testbuild\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\a88e82b5-2c3f-4709-ad56-1bedf41c98e5\scratchpad\testbuild\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\a086e96eb5a99f7a\a88e82b5-2c3f-4709-ad56-1bedf41c98e5\scratchpad\testbuild\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\4efccc29-d7c8-4290-bcfc-a1b184a53366\scratchpad\bld\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\4efccc29-d7c8-4290-bcfc-a1b184a53366\scratchpad\bld\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\4efccc29-d7c8-4290-bcfc-a1b184a53366\scratchpad\bld\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\4efccc29-d7c8-4290-bcfc-a1b184a53366\scratchpad\bldapi\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\4efccc29-d7c8-4290-bcfc-a1b184a53366\scratchpad\bldapi\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\claude\5d82dfb5cb7e8737\4efccc29-d7c8-4290-bcfc-a1b184a53366\scratchpad\bldapi\SpocOrbit.Platform.Application.pdb
+C:\Users\rajpa\AppData\Local\Temp\so-webapi-check\SpocOrbit.Platform.Application.deps.json
+C:\Users\rajpa\AppData\Local\Temp\so-webapi-check\SpocOrbit.Platform.Application.dll
+C:\Users\rajpa\AppData\Local\Temp\so-webapi-check\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Application.deps.json
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Domain.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\bin\Debug\net10.0\SpocOrbit.Platform.Domain.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.csproj.AssemblyReference.cache
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.AssemblyInfoInputs.cache
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.AssemblyInfo.cs
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.csproj.CoreCompileInputs.cache
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.sourcelink.json
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbi.1FA466EB.Up2Date
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\refint\SpocOrbit.Platform.Application.dll
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\SpocOrbit.Platform.Application.pdb
+D:\DevGrowth Platform Foundation\SpocOrbit\SpocOrbit.Platform\SpocOrbit.Platform.Application\obj\Debug\net10.0\ref\SpocOrbit.Platform.Application.dll

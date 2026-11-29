@@ -1,0 +1,22 @@
+using MediatR;
+using SpocOrbit.Platform.Application.Core;
+using SpocOrbit.Platform.Application.Models.BaseResponse;
+using SpocOrbit.Platform.Application.Models.Content;
+
+namespace SpocOrbit.Platform.Application.Queries.ListContentIssues;
+
+/// <summary>DG-ON-006: one row per CONTENT rule of an audit snapshot with its affected-page count; search, filters, sorting and paging are server-side.</summary>
+public class ListContentIssuesRequest : IRequest<ApiResponse<PagedResult<ContentIssueDto>>>
+{
+    public Guid WebsiteId { get; set; }
+    public Guid AuditId { get; set; }
+    public string? Search { get; set; }
+    public string? Severity { get; set; }
+    public string? Status { get; set; }
+    public string? Category { get; set; }
+    public string? RuleCode { get; set; }
+    public string? SortBy { get; set; }
+    public string? SortDirection { get; set; }
+    public int Page { get; set; } = 1;
+    public int PageSize { get; set; } = 10;
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SpocOrbit.Platform.Domain/1.0.0": {
+        "runtime": {
+          "SpocOrbit.Platform.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SpocOrbit.Platform.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "SpocOrbit.Platform.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Application",
+  "SpocOrbit.Platform.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Domain",
+  "SpocOrbit.Platform.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.Infrastructure",
+  "SpocOrbit.Platform.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\DevGrowth Platform Foundation\\SpocOrbit\\SpocOrbit.Platform\\SpocOrbit.Platform.WebApi"
+}

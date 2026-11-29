@@ -1,0 +1,315 @@
+{
+  "fix.seo.title_missing": {
+    "impact": "Search engines may show a generic title, or one they choose themselves, for this page, and people can't tell the page apart in tabs and results.",
+    "steps": [
+      "Write a title that describes this page's main topic in about 30-60 characters.",
+      "Put the most important words first and add your site name at the end.",
+      "Add it as a title element inside the head section of the page template.",
+      "Make sure every page type has its own title, not one shared title."
+    ],
+    "references": [
+      { "title": "Google: Influencing your title links", "url": "https://developers.google.com/search/docs/appearance/title-link" }
+    ]
+  },
+  "fix.seo.title_length": {
+    "impact": "Titles that are too short say little, and titles that are too long get cut off in search results.",
+    "steps": [
+      "Rewrite the title so it is about 30-60 characters long.",
+      "Keep the main topic at the front so it survives any cut-off.",
+      "Update the template or CMS field that outputs the title."
+    ],
+    "references": [
+      { "title": "Google: Influencing your title links", "url": "https://developers.google.com/search/docs/appearance/title-link" }
+    ]
+  },
+  "fix.seo.meta_description": {
+    "impact": "Without a good meta description, search engines pick their own snippet, which may not describe the page well.",
+    "steps": [
+      "Write a short summary of the page in about 70-160 characters.",
+      "Make it specific to this page and avoid repeating it on other pages.",
+      "Add it as a meta description tag inside the head section."
+    ],
+    "references": [
+      { "title": "Google: Control your snippets in search results", "url": "https://developers.google.com/search/docs/appearance/snippet" }
+    ]
+  },
+  "fix.seo.h1": {
+    "impact": "The main heading tells people and search engines what the page is about. Missing or repeated main headings blur that.",
+    "steps": [
+      "Use exactly one h1 element that names the main topic of the page.",
+      "If there are several h1 elements, keep the most important one and change the others to h2.",
+      "Make the h1 match what the page actually covers."
+    ],
+    "references": [
+      { "title": "MDN: The HTML section heading elements", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements" }
+    ]
+  },
+  "fix.seo.canonical_missing": {
+    "impact": "Without a canonical link, search engines may treat URL variants of this page as separate pages and split their ranking signals.",
+    "steps": [
+      "Add a canonical link tag inside the head section of this page.",
+      "Point it at the preferred, full address of the page.",
+      "Use the same canonical address on every variant of the page (with tracking parameters, for example)."
+    ],
+    "references": [
+      { "title": "Google: Consolidate duplicate URLs", "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" }
+    ]
+  },
+  "fix.seo.canonical_invalid": {
+    "impact": "A canonical link that points somewhere else tells search engines to rank another page instead of this one.",
+    "steps": [
+      "Check whether pointing to the other page is intended, for example for a print version or a duplicate.",
+      "If this page should rank on its own, change the canonical link to this page's own address.",
+      "Keep the canonical address absolute and on your own domain."
+    ],
+    "references": [
+      { "title": "Google: Consolidate duplicate URLs", "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" }
+    ]
+  },
+  "fix.seo.indexability": {
+    "impact": "A noindex setting keeps this page out of search results. That is right for private pages and wrong for pages you want found.",
+    "steps": [
+      "Decide whether this page should appear in search results.",
+      "If it should, remove the noindex value from the meta robots tag.",
+      "Also check the X-Robots-Tag response header and your robots.txt file for the same block.",
+      "Leave it in place if the page is meant to stay out of search."
+    ],
+    "references": [
+      { "title": "Google: Block indexing with noindex", "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing" }
+    ]
+  },
+  "fix.seo.redirects": {
+    "impact": "Redirect chains slow pages down and can lose ranking signals at every hop.",
+    "steps": [
+      "Point the first address straight at the final address with a single permanent redirect.",
+      "Update internal links to use the final address directly.",
+      "Choose the example that matches your server and adapt the paths."
+    ],
+    "references": [
+      { "title": "Google: Redirects and Google Search", "url": "https://developers.google.com/search/docs/crawling-indexing/301-redirects" }
+    ]
+  },
+  "fix.seo.https": {
+    "impact": "Pages served over plain HTTP, or loading insecure resources, show browser warnings and are treated as less trustworthy.",
+    "steps": [
+      "Redirect all HTTP requests to HTTPS with a permanent redirect.",
+      "Update links, images, scripts and stylesheets to load over HTTPS.",
+      "Re-scan to confirm no insecure resources remain."
+    ],
+    "references": [
+      { "title": "Google: Secure your site with HTTPS", "url": "https://developers.google.com/search/docs/crawling-indexing/https" }
+    ]
+  },
+  "fix.seo.image_alt": {
+    "impact": "Images without alternative text are invisible to search engines and to people using screen readers.",
+    "steps": [
+      "Find each image that has no alt attribute.",
+      "Describe what the image shows in a short phrase.",
+      "Use an empty alt attribute for images that are purely decorative."
+    ],
+    "references": [
+      { "title": "W3C: Images tutorial", "url": "https://www.w3.org/WAI/tutorials/images/" }
+    ]
+  },
+  "fix.seo.structured_data": {
+    "impact": "Missing or invalid structured data means search engines can't show rich results for this page.",
+    "steps": [
+      "Pick the schema.org type that fits the page, such as Organization, Product or Article.",
+      "Add a JSON-LD script block with that type and its required properties.",
+      "Validate it with a structured data testing tool before publishing."
+    ],
+    "references": [
+      { "title": "Google: Intro to structured data", "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" },
+      { "title": "schema.org", "url": "https://schema.org/" }
+    ]
+  },
+  "fix.seo.internal_links": {
+    "impact": "Pages with few internal links are harder for search engines and people to discover.",
+    "steps": [
+      "Link to this page from related pages using descriptive link text.",
+      "Add it to your main navigation or a relevant listing if it is important.",
+      "Check that the links are normal anchor elements with an href."
+    ],
+    "references": [
+      { "title": "Google: Link best practices", "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable" }
+    ]
+  },
+  "fix.seo.broken_link": {
+    "impact": "Pages that return an error frustrate visitors and waste search engines' crawling time.",
+    "steps": [
+      "Check why the address returns an error (removed page, typo, server problem).",
+      "Restore the page, or redirect the old address to the closest working page.",
+      "Update internal links that still point at the broken address."
+    ],
+    "references": [
+      { "title": "Google: HTTP status codes", "url": "https://developers.google.com/search/docs/crawling-indexing/http-network-errors" }
+    ]
+  },
+  "fix.seo.technical": {
+    "impact": "Technical problems such as missing titles, noindex tags, redirect chains or broken internal links can stop search engines from finding, understanding or showing this page.",
+    "steps": [
+      "Open the issue and read the recommendation and evidence recorded for this rule.",
+      "Make the change in the page template, CMS setting or server configuration that produces the problem.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: SEO Starter Guide", "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" }
+    ]
+  },
+  "fix.seo.hreflang": {
+    "impact": "Broken hreflang annotations stop search engines from showing visitors the right language or regional version of this page.",
+    "steps": [
+      "Use valid codes: an ISO 639-1 language, optionally followed by an ISO 3166-1 region (for example en-GB, not en-UK), or x-default.",
+      "List the page itself in its own hreflang set, and make every alternate page link back to this one.",
+      "Point each alternate at a page that returns 200, does not redirect and is not set to noindex, then re-run the audit."
+    ],
+    "references": [
+      { "title": "Google: Tell Google about localized versions of your page", "url": "https://developers.google.com/search/docs/specialty/international/localized-versions" }
+    ]
+  },
+  "fix.seo.metadata": {
+    "impact": "Missing or unclear titles, descriptions and headings make it harder for search engines and visitors to understand what the page is about.",
+    "steps": [
+      "Open the issue and read the recommendation recorded for this rule.",
+      "Make the change in the page template or CMS field that outputs this element.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Meta tags that Google supports", "url": "https://developers.google.com/search/docs/crawling-indexing/special-tags" }
+    ]
+  },
+  "fix.seo.content": {
+    "impact": "Thin, duplicated or off-topic content may not answer what visitors came for, which makes the page less useful in search.",
+    "steps": [
+      "Open the issue and read the recommendation and evidence recorded for this rule.",
+      "Make the change in the page's main content or its CMS entry.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Creating helpful, reliable, people-first content", "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" }
+    ]
+  },
+  "fix.seo.links": {
+    "impact": "Broken, redirecting or missing internal links waste crawling time and make pages harder for visitors and search engines to reach.",
+    "steps": [
+      "Open the issue and check the source pages and target addresses listed for this rule.",
+      "Make the change in the page template, menu or content block that contains the link.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Link best practices", "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable" }
+    ]
+  },
+  "fix.seo.images": {
+    "impact": "Images without alt text, or that are heavy or unsized, are harder to understand in search and slow down or shift the page while it loads.",
+    "steps": [
+      "Open the issue and check the images listed for this rule.",
+      "Make the change in the image file or in the markup that displays it.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Image SEO best practices", "url": "https://developers.google.com/search/docs/appearance/google-images" }
+    ]
+  },
+  "fix.seo.img_alt": {
+    "impact": "Images without descriptive alt text are harder for search engines and screen-reader users to understand.",
+    "steps": [
+      "Find the image listed in the issue in the page template or CMS entry.",
+      "Add a short alt text that describes what the image shows, or alt=\"\" if the image is only decorative.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Image SEO best practices", "url": "https://developers.google.com/search/docs/appearance/google-images" }
+    ]
+  },
+  "fix.seo.img_dimensions": {
+    "impact": "Images without width and height attributes can make the page shift while it loads.",
+    "steps": [
+      "Find the image listed in the issue in the page template or CMS entry.",
+      "Add width and height attributes that match the size the image is displayed at.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Image SEO best practices", "url": "https://developers.google.com/search/docs/appearance/google-images" }
+    ]
+  },
+  "fix.seo.link_target": {
+    "impact": "Internal links to broken, redirecting or non-canonical addresses waste crawling time and send visitors the long way round.",
+    "steps": [
+      "Find the link listed in the issue in the page template, menu or content block.",
+      "Change its href to the address shown in the suggested fix and keep the link text.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Link best practices", "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable" }
+    ]
+  },
+  "fix.seo.sitemap": {
+    "impact": "A sitemap with errors, or with addresses that redirect, fail or are blocked, gives search engines a misleading list of the pages you want found.",
+    "steps": [
+      "Open the issue and check the sitemap and addresses listed for this rule.",
+      "Make the change in the sitemap file, the tool that generates it, or robots.txt.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Build and submit a sitemap", "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" }
+    ]
+  },
+  "fix.seo.cannibalization": {
+    "impact": "Several pages that target the same keyword with the same intent can compete with each other, so search engines may not show the page you prefer.",
+    "steps": [
+      "Open the cannibalization issue and review the competing pages and the evidence recorded for the keyword.",
+      "Choose one primary page for the keyword and intent.",
+      "Differentiate the other pages so they serve a different intent, or consolidate them into the primary page.",
+      "Point internal links for this keyword at the primary page.",
+      "Re-run the analysis and check that the keyword is no longer flagged."
+    ],
+    "references": [
+      { "title": "Google: Consolidate duplicate URLs", "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" }
+    ]
+  },
+  "CONTENT-002": {
+    "impact": "Pages with highly similar main content are candidates for review. Similar content is not a penalty by itself.",
+    "steps": [
+      "Review the similar pages and decide whether to consolidate, differentiate them, or use a canonical URL.",
+      "Make the change in the page's main content or its CMS entry.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Consolidate duplicate URLs", "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" }
+    ]
+  },
+  "SD-008": {
+    "impact": "Informational result of checking documented rich-result requirements. Search engines decide whether a rich result is shown.",
+    "steps": [
+      "Review the listed requirements. Meeting them makes the page eligible, but search engines decide whether to show a rich result.",
+      "Make the change in the JSON-LD or microdata that the page outputs.",
+      "Re-run the audit and check the result again."
+    ],
+    "references": [
+      { "title": "Google: Introduction to structured data", "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" }
+    ]
+  },
+  "META-005": {
+    "impact": "The title is shorter or longer than the configured guidance range. This is guidance, not a ranking penalty.",
+    "steps": [
+      "Keep titles within the configured length range so they are likely to display fully.",
+      "Make the change in the page template or CMS field that outputs this element.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Influencing your title links", "url": "https://developers.google.com/search/docs/appearance/title-link" }
+    ]
+  },
+  "META-006": {
+    "impact": "The meta description is shorter or longer than the configured guidance range. This is guidance, not a ranking penalty.",
+    "steps": [
+      "Keep descriptions within the configured length range so they are likely to display fully.",
+      "Make the change in the page template or CMS field that outputs this element.",
+      "Re-run the audit and check that the issue no longer appears."
+    ],
+    "references": [
+      { "title": "Google: Meta tags that Google supports", "url": "https://developers.google.com/search/docs/crawling-indexing/special-tags" }
+    ]
+  }
+}
