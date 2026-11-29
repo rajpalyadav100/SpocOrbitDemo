@@ -1,0 +1,1664 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-MKT-001: public On-Page SEO feature page (/features/on-page-seo).
+// Builds on the FE-HOME-001 public styles (home.scss): .so-home-hero, .so-home-btn, .so-home-heading,
+// .so-home-step, .so-home-cta. Only the differences from the homepage live here.
+// Desktop values follow the approved reference; breakpoints: <1200 compact, <992 tablet, <768 mobile, <576 small.
+// =============================================================
+
+$so-mkt-severity-high: #f97316;
+$so-mkt-severity-low:  #3b82f6;
+$so-mkt-card-shadow:   0 6px 18px rgba(34, 9, 79, 0.07);
+
+.so-mkt-tick { color: $so-home-accent; flex-shrink: 0; }
+
+// ---------- Score ring (shared by the preview and the illustration) ----------
+.so-mkt-ring {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+
+  svg { display: block; }
+  &__track { fill: none; stroke: #e3f5ea; stroke-width: 8; }
+  &__arc { fill: none; stroke: $so-home-tick; stroke-width: 8; stroke-linecap: round; }
+  &__text { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+  &__score {
+    font-family: var(--so-font-display);
+    font-weight: 700;
+    font-size: 1.6em;
+    line-height: 1;
+    color: $so-home-ink;
+    small { font-size: 0.45em; font-weight: 600; }
+  }
+  &__label { font-size: 0.62em; color: $so-home-ink; margin-top: 0.3em; font-weight: 500; }
+}
+
+// ---------- Breadcrumb (public look of components/Breadcrumbs) ----------
+.so-mkt-crumbs {
+  margin-bottom: 1.1rem;
+  .so-breadcrumbs { margin: 0; font-size: 0.85rem; }
+  .so-breadcrumbs__item > a { color: $so-home-ink; font-weight: 500; }
+  .so-breadcrumbs__item > span[aria-current='page'] { color: $so-home-ink; font-weight: 500; }
+  .so-breadcrumbs__item + .so-breadcrumbs__item::before { border-color: $so-home-ink; opacity: 1; margin: 0 0.5rem 0 0.25rem; }
+}
+
+// ---------- Hero ----------
+.so-mkt-hero {
+  padding: 28px 0 44px;
+
+  &__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 0.98fr); gap: 48px; }
+
+  &__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.4rem 1.1rem 0.4rem 0.45rem;
+    margin: 0 0 1.1rem;
+    border-radius: 999px;
+    background: #fff;
+    box-shadow: 0 4px 14px rgba(34, 9, 79, 0.08);
+    font-family: var(--so-font-display);
+    font-size: 1rem;
+    font-weight: 600;
+    color: $so-home-ink;
+  }
+  &__label-icon {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: $so-home-chip;
+    color: $so-home-accent;
+  }
+
+  &__title { font-size: 2.75rem; line-height: 1.15; margin-bottom: 1.1rem; }
+  &__line { display: block; }
+  &__description { font-size: 1.02rem; max-width: 560px; margin-bottom: 1.6rem; }
+
+  @media (max-width: 1199.98px) { &__title { font-size: 2.45rem; } }
+  @media (max-width: 991.98px) { &__inner { grid-template-columns: 1fr; } }
+  @media (max-width: 767.98px) {
+    padding: 20px 0 36px;
+    &__title { font-size: 2rem; }
+    &__line { display: inline; }
+  }
+}
+
+// ---------- Hero dashboard preview (decorative) ----------
+.so-mkt-preview {
+  margin: 0;
+
+  &__frame {
+    display: grid;
+    grid-template-columns: 136px 1fr;
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid $so-border-2;
+    box-shadow: 0 24px 60px rgba(34, 9, 79, 0.14);
+    overflow: hidden;
+    font-size: 0.72rem;
+    color: $so-home-ink;
+  }
+
+  &__side { padding: 14px 10px; border-right: 1px solid $so-border-2; background: #fff; }
+  &__logo { display: block; width: 96px; height: auto; margin: 0 auto 18px; }
+  &__menu { list-style: none; margin: 0; padding: 0; }
+  &__menu-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 9px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    color: $so-home-ink;
+    font-weight: 500;
+    &.is-active { background: $so-home-accent; color: #fff; font-weight: 600; }
+  }
+
+  &__body { padding: 16px 16px 18px; background: #fbf9ff; }
+  &__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+  &__title { font-family: var(--so-font-display); font-weight: 700; font-size: 1.02rem; margin: 0; }
+  &__site { margin: 2px 0 0; color: $so-home-body; font-size: 0.66rem; }
+  &__run {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: $so-home-accent;
+    color: #fff;
+    font-size: 0.6rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: default;
+  }
+
+  &__top { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+  &__card { border: 1px solid $so-border-2; border-radius: 10px; padding: 12px; background: #fff; box-shadow: $so-shadow-sm; }
+  &__score { display: grid; place-items: center; }
+
+  &__severity ul { list-style: none; margin: 0; padding: 0; }
+  &__severity-title { font-weight: 700; font-size: 0.68rem; margin: 0 0 8px; }
+  &__severity-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    border-top: 1px solid $so-border-2;
+    font-size: 0.64rem;
+  }
+  &__severity-label { flex: 1; color: $so-home-ink; }
+  &__severity-count { font-weight: 700; }
+  &__dot {
+    width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0;
+    &--critical { background: $so-danger; }
+    &--high { background: $so-mkt-severity-high; }
+    &--medium { background: $so-home-gold; }
+    &--low { background: $so-mkt-severity-low; }
+  }
+
+  &__stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  &__stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 10px 4px;
+    background: #fff;
+    border: 1px solid $so-border-2;
+    border-radius: 8px;
+    box-shadow: $so-shadow-sm;
+    text-align: center;
+    &--accent .so-mkt-preview__stat-icon { color: $so-home-accent; }
+    &--danger .so-mkt-preview__stat-icon { color: $so-danger; }
+    &--gold .so-mkt-preview__stat-icon { color: $so-home-gold; }
+    &--success .so-mkt-preview__stat-icon { color: $so-home-tick; }
+  }
+  &__stat-value { font-family: var(--so-font-display); font-weight: 700; font-size: 1.05rem; line-height: 1.2; }
+  &__stat-label { font-size: 0.56rem; color: $so-home-body; }
+
+  @media (max-width: 575.98px) {
+    &__frame { grid-template-columns: 1fr; }
+    &__side { display: none; }
+    &__stats { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 399.98px) {
+    &__top { grid-template-columns: 1fr; }
+  }
+}
+
+// ---------- Complete On-Page SEO Analysis ----------
+.so-mkt-analysis {
+  padding-top: 44px;
+  padding-bottom: 32px;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  @media (max-width: 991.98px) { &__grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 575.98px) { &__grid { grid-template-columns: 1fr; } }
+}
+
+.so-mkt-card {
+  height: 100%;
+  padding: 20px 20px 22px;
+  background: linear-gradient(180deg, #ffffff 0%, #fcfaff 100%);
+  border: 1px solid $so-border;
+  border-radius: 12px;
+  box-shadow: $so-mkt-card-shadow;
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    margin-bottom: 0.9rem;
+    border-radius: 10px;
+    background: $so-home-chip;
+    border: 1px solid rgba(116, 16, 251, 0.12);
+    color: $so-home-accent;
+  }
+  &__title { font-family: var(--so-font-display); font-size: 1.15rem; font-weight: 700; color: $so-home-ink; margin: 0 0 0.35rem; }
+  &__description { font-size: 0.92rem; line-height: 1.45; color: $so-home-body; margin: 0; }
+}
+
+// ---------- Why Use SpocOrbit On-Page SEO ----------
+.so-mkt-why {
+  padding-top: 32px;
+  padding-bottom: 32px;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1fr);
+    gap: 56px;
+    align-items: center;
+  }
+
+  &__title {
+    font-family: var(--so-font-display);
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: $so-home-ink;
+    margin: 0 0 1.4rem;
+  }
+  &__accent { display: block; }
+
+  &__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    li { display: flex; align-items: flex-start; gap: 0.85rem; font-size: 1.02rem; line-height: 1.45; color: $so-home-ink; }
+    li + li { margin-top: 0.95rem; }
+  }
+  &__tick {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: $so-home-accent;
+    color: #fff;
+  }
+
+  @media (max-width: 1199.98px) { &__inner { gap: 36px; } }
+  @media (max-width: 991.98px) {
+    &__inner { grid-template-columns: 1fr; }
+    &__visual { max-width: 600px; width: 100%; margin: 0 auto; }
+  }
+  @media (max-width: 767.98px) {
+    &__title { font-size: 1.7rem; }
+    &__list li { font-size: 0.98rem; }
+  }
+}
+
+.so-mkt-why-art {
+  margin: 0;
+  padding: 28px 30px;
+  border-radius: 20px;
+  background:
+    radial-gradient(70% 70% at 10% 0%, rgba(138, 47, 248, 0.14), transparent 70%),
+    linear-gradient(180deg, $so-home-hero-bg 0%, $so-home-hero-bg-2 100%);
+  box-shadow: 0 10px 30px rgba(34, 9, 79, 0.06);
+
+  &__window {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid $so-border;
+    box-shadow: 0 16px 40px rgba(34, 9, 79, 0.12);
+    overflow: hidden;
+  }
+  &__bar {
+    display: flex;
+    gap: 6px;
+    padding: 10px 14px;
+    background: linear-gradient(90deg, #e4d6fd 0%, #d3bcfc 100%);
+    span { width: 9px; height: 9px; border-radius: 50%; background: $so-home-accent; opacity: 0.85; }
+  }
+  &__body {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 14px;
+    padding: 14px;
+    background: #fbf9ff;
+  }
+  &__checklist {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 9px;
+      background: #fff;
+      border: 1px solid $so-border-2;
+      border-radius: 6px;
+      box-shadow: $so-shadow-sm;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: $so-home-ink;
+    }
+    li + li { margin-top: 6px; }
+  }
+  &__check {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: $so-home-tick;
+    color: #fff;
+  }
+  &__panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 10px 8px;
+    background: #fff;
+    border: 1px solid $so-border-2;
+    border-radius: 10px;
+    box-shadow: $so-shadow-sm;
+  }
+  &__chart { display: block; width: 100%; max-width: 160px; height: auto; }
+  &__chart-bar { fill: #dccafe; }
+  &__chart-line { fill: none; stroke: $so-home-accent; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+  &__chart-head { fill: $so-home-accent; }
+
+  @media (max-width: 575.98px) {
+    padding: 16px;
+    &__body { grid-template-columns: 1fr; }
+  }
+}
+
+// ---------- How It Works ----------
+.so-mkt-how {
+  padding-top: 32px;
+  padding-bottom: 36px;
+
+  &__list {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 12px 0 0;
+  }
+  &__step { flex: 0 1 260px; max-width: 260px; }
+  &__step .so-home-step__icon { width: 80px; height: 80px; }
+  &__arrow { align-self: flex-start; margin-top: 28px; color: $so-home-accent; }
+
+  @media (max-width: 991.98px) { &__list { gap: 20px; } }
+  @media (max-width: 767.98px) {
+    &__list { flex-direction: column; align-items: center; gap: 14px; }
+    &__step { flex: none; }
+    &__arrow { margin: 0; align-self: center; transform: rotate(90deg); }
+  }
+}
+
+// ---------- Final CTA ----------
+.so-mkt-cta {
+  gap: 1.5rem;
+  padding: 26px 36px;
+  border-radius: 16px;
+
+  &__icon { display: grid; place-items: center; flex-shrink: 0; color: #fff; }
+  .so-home-btn--light { min-width: 200px; }
+
+  @media (max-width: 991.98px) { padding-right: 28px; }
+  @media (max-width: 767.98px) {
+    align-items: center;
+    text-align: center;
+    padding: 24px 20px;
+    .so-home-cta__copy { width: 100%; }
+  }
+}
+
+// =============================================================
+// FE-MKT-002: public Off-Page SEO feature page (/features/off-page-seo).
+// Reuses every FE-MKT-001 section; only Off-Page-specific visuals and card variants live here.
+// =============================================================
+
+$so-mkt-info: #2f6fed;  // Referring Domains stat icon
+
+// ---------- Hero preview: range pill, stats, Referring Domains Growth chart ----------
+.so-mkt-preview__range {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 9px;
+  border: 1px solid $so-border-2;
+  border-radius: 6px;
+  background: #fff;
+  color: $so-home-ink;
+  font-size: 0.6rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.so-mkt-preview__stat--info .so-mkt-preview__stat-icon { color: $so-mkt-info; }
+
+.so-mkt-preview__stats--offpage {
+  margin-bottom: 10px;
+  .so-mkt-preview__stat { padding: 12px 4px 10px; gap: 3px; }
+  .so-mkt-preview__stat-value { font-size: 1.15rem; }
+}
+
+.so-mkt-preview__growth { padding: 12px 12px 6px; }
+.so-mkt-preview__growth-title { font-weight: 700; font-size: 0.68rem; margin: 0 0 4px; }
+.so-mkt-preview__chart { display: block; width: 100%; height: auto; }
+.so-mkt-preview__chart-grid { stroke: #eee9f7; stroke-width: 1; }
+.so-mkt-preview__chart-axis { font-size: 8px; fill: $so-home-body; }
+.so-mkt-preview__chart-line { fill: none; stroke: $so-home-accent; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+.so-mkt-preview__chart-dot { fill: $so-home-accent; stroke: #fff; stroke-width: 1.2; }
+
+// ---------- Feature card variants (toolkit and Ideal For) ----------
+.so-mkt-card--plain .so-mkt-card__icon {
+  display: inline-flex;
+  width: auto;
+  height: auto;
+  margin-bottom: 0.75rem;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
+.so-mkt-card--compact {
+  padding: 16px 22px 18px;
+  .so-mkt-card__icon { margin-bottom: 0.45rem; }
+  .so-mkt-card__title { font-size: 1.08rem; margin-bottom: 0.25rem; }
+  .so-mkt-card__description { font-size: 0.9rem; }
+}
+
+// ---------- Why Focus on Off-Page SEO ----------
+.so-mkt-why--inline {
+  .so-mkt-why__inner { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); }
+  .so-mkt-why__title { font-size: 2rem; }
+  @media (max-width: 991.98px) { .so-mkt-why__inner { grid-template-columns: 1fr; } }
+  @media (max-width: 767.98px) { .so-mkt-why__title { font-size: 1.6rem; } }
+}
+
+.so-mkt-net {
+  margin: 0;
+  padding: 20px 0;
+  background: radial-gradient(60% 70% at 50% 50%, rgba(138, 47, 248, 0.16), transparent 72%);
+
+  &__stage { position: relative; max-width: 460px; margin: 0 auto; aspect-ratio: 440 / 230; }
+
+  &__window {
+    position: absolute;
+    left: 22%;
+    right: 10%;
+    top: 6%;
+    bottom: 8%;
+    background: #fff;
+    border: 1px solid $so-border;
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(34, 9, 79, 0.12);
+    overflow: hidden;
+  }
+  &__bar {
+    display: flex;
+    gap: 6px;
+    padding: 9px 12px;
+    background: $so-home-accent;
+    span { width: 8px; height: 8px; border-radius: 50%; background: #fff; opacity: 0.85; }
+  }
+  &__lines {
+    display: grid;
+    gap: 12px;
+    padding: 12% 10% 0;
+    span { display: block; height: 8px; border-radius: 4px; background: #efeaf8; }
+    span:nth-child(2) { width: 72%; }
+    span:nth-child(3) { width: 86%; }
+    span:nth-child(4) { width: 60%; }
+  }
+  &__hub {
+    position: absolute;
+    left: 50%;
+    top: 56%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    place-items: center;
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(116, 16, 251, 0.22);
+    color: $so-home-accent;
+    svg { width: 50%; height: 50%; }
+  }
+
+  &__chips { list-style: none; margin: 0; padding: 0; }
+  &__chip {
+    position: absolute;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px 7px 8px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(34, 9, 79, 0.12);
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: $so-home-ink;
+    white-space: nowrap;
+
+    &--left-1 { left: 6%; top: 12%; }
+    &--left-2 { left: 0; top: 44%; }
+    &--left-3 { left: 6%; top: 76%; }
+    &--right-1 { right: 2%; top: 12%; }
+    &--right-2 { right: 4%; top: 44%; }
+    &--right-3 { right: 6%; top: 76%; }
+  }
+  &__check {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: $so-home-tick;
+    color: #fff;
+  }
+
+  @media (max-width: 575.98px) {
+    &__hub { width: 64px; height: 64px; }
+    &__chip { gap: 4px; padding: 5px 8px 5px 6px; font-size: 0.62rem; }
+    &__check { width: 13px; height: 13px; svg { width: 9px; height: 9px; } }
+  }
+}
+
+// ---------- Ideal For ----------
+.so-mkt-audience {
+  padding-top: 24px;
+  padding-bottom: 32px;
+
+  .so-home-heading { margin-bottom: 1.5rem; }
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  @media (max-width: 991.98px) { &__grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 575.98px) { &__grid { grid-template-columns: 1fr; } }
+}
+
+// ---------- Final CTA with growth art ----------
+.so-mkt-cta--art {
+  padding-right: 180px;
+
+  .so-mkt-cta__art {
+    position: absolute;
+    right: 22px;
+    bottom: 0;
+    width: 130px;
+    height: auto;
+    pointer-events: none;
+    rect { fill: rgba(255, 255, 255, 0.28); }
+  }
+  .so-mkt-cta__art-line { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.9; }
+  .so-mkt-cta__art-head { fill: #fff; }
+
+  @media (max-width: 991.98px) {
+    padding-right: 28px;
+    .so-mkt-cta__art { opacity: 0.3; }
+  }
+  @media (max-width: 767.98px) {
+    padding: 24px 20px;
+    .so-mkt-cta__art { display: none; }
+  }
+}
+
+// =============================================================
+// FE-MKT-003: public AI Growth Manager feature page (/features/ai-growth-manager).
+// Reuses every FE-MKT-001/002 section; only the assistant preview and the laptop illustration live here.
+// =============================================================
+
+$so-mkt-ai-visor: #1c0c45;  // robot visor
+$so-mkt-ai-eye:   #4fd8ff;  // robot eyes / smile
+
+// ---------- Hero preview: GPT Powered pill and assistant chat ----------
+.so-mkt-preview__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border: 1px solid rgba(116, 16, 251, 0.25);
+  border-radius: 999px;
+  background: #fff;
+  color: $so-home-accent;
+  font-size: 0.6rem;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 4px 10px rgba(116, 16, 251, 0.12);
+}
+
+.so-mkt-ai-chat {
+  padding: 12px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #f5effe 0%, #fbf9ff 100%);
+
+  &__greeting { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  &__robot { flex-shrink: 0; width: 78px; height: auto; }
+  &__bubble {
+    flex: 1;
+    margin: 0 0 18px;
+    padding: 12px 14px;
+    border-radius: 12px 12px 12px 4px;
+    background: #fff;
+    box-shadow: 0 6px 16px rgba(34, 9, 79, 0.08);
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: $so-home-ink;
+  }
+
+  &__actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+  }
+  &__action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 4px;
+    border: 1px solid $so-border-2;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: $so-shadow-sm;
+    font-size: 0.6rem;
+    font-weight: 500;
+    line-height: 1.25;
+    text-align: center;
+    color: $so-home-ink;
+  }
+  &__action-icon { color: $so-home-accent; }
+
+  &__input {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 6px 6px 6px 12px;
+    border: 1px solid $so-border;
+    border-radius: 10px;
+    background: #fff;
+  }
+  &__placeholder { color: $so-home-body; opacity: 0.8; font-size: 0.62rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  &__send {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    background: $so-home-accent;
+    color: #fff;
+  }
+
+  @media (max-width: 575.98px) {
+    &__robot { width: 60px; }
+    &__actions { grid-template-columns: repeat(2, 1fr); }
+  }
+}
+
+// Robot parts (inline SVG).
+.so-mkt-ai-bot {
+  &__shell { fill: #fff; stroke: $so-home-accent; stroke-width: 2.5; }
+  &__accent { fill: $so-home-accent; }
+  &__band, &__line, &__arm { fill: none; stroke: $so-home-accent; stroke-width: 3; stroke-linecap: round; }
+  &__arm { stroke-width: 5; }
+  &__visor { fill: $so-mkt-ai-visor; }
+  &__eye { fill: $so-mkt-ai-eye; }
+  &__smile { fill: none; stroke: $so-mkt-ai-eye; stroke-width: 2.5; stroke-linecap: round; }
+  &__badge { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+}
+
+// ---------- Why Use the AI Growth Manager: laptop + action cards ----------
+.so-mkt-ai-why {
+  margin: 0;
+  padding: 20px 0;
+  background: radial-gradient(60% 70% at 50% 50%, rgba(138, 47, 248, 0.14), transparent 72%);
+
+  &__stage { position: relative; max-width: 520px; margin: 0 auto; aspect-ratio: 480 / 250; }
+
+  &__laptop { position: absolute; left: 25%; right: 25%; top: 2%; bottom: 4%; display: flex; flex-direction: column; }
+  &__screen {
+    position: relative;
+    flex: 1;
+    padding: 8% 8% 6%;
+    background: #fff;
+    border: 7px solid $so-home-accent;
+    border-radius: 12px 12px 4px 4px;
+    box-shadow: 0 16px 40px rgba(116, 16, 251, 0.2);
+    overflow: hidden;
+  }
+  &__dots {
+    display: flex;
+    gap: 5px;
+    span { width: 7px; height: 7px; border-radius: 50%; background: $so-home-accent; opacity: 0.55; }
+  }
+  &__lines {
+    display: grid;
+    gap: 6px;
+    width: 34%;
+    margin-top: 8px;
+    span { display: block; height: 5px; border-radius: 3px; background: #efeaf8; }
+    span:nth-child(2) { width: 70%; }
+  }
+  &__badge {
+    position: absolute;
+    left: 50%;
+    top: 12%;
+    transform: translateX(-50%);
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(116, 16, 251, 0.22);
+    img { width: 64%; height: auto; }
+  }
+  &__chart {
+    position: absolute;
+    left: 6%;
+    right: 6%;
+    bottom: 4%;
+    width: 88%;
+    height: auto;
+    rect { fill: #c9b0fd; }
+    rect:nth-of-type(n + 4) { fill: #a678fb; }
+  }
+  &__chart-line { fill: none; stroke: $so-home-accent; stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
+  &__chart-head { fill: $so-home-accent; }
+  &__base {
+    height: 10px;
+    margin: 0 -12%;
+    border-radius: 0 0 14px 14px;
+    background: linear-gradient(180deg, #e4d6fd 0%, #cdb6fb 100%);
+  }
+
+  &__chips { list-style: none; margin: 0; padding: 0; }
+  &__chip {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 27%;
+    min-width: 0;
+    padding: 9px 10px;
+    background: #fff;
+    border: 1px solid $so-border-2;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(34, 9, 79, 0.12);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: $so-home-ink;
+    white-space: nowrap;
+
+    &--left-1 { left: 0; top: 4%; }
+    &--left-2 { left: 0; top: 38%; }
+    &--left-3 { left: 0; top: 72%; }
+    &--right-1 { right: 0; top: 4%; }
+    &--right-2 { right: 0; top: 38%; }
+    &--right-3 { right: 0; top: 72%; }
+  }
+  &__chip-icon { flex-shrink: 0; color: $so-home-accent; }
+
+  @media (max-width: 575.98px) {
+    &__badge { width: 36px; height: 36px; }
+    &__screen { border-width: 4px; }
+    &__chip { gap: 4px; padding: 5px 6px; font-size: 0.56rem; svg { width: 12px; height: 12px; } }
+  }
+}
+
+// ---------- Page-level tweaks (reference keeps the accent line and the active menu label on one line) ----------
+.so-mkt--ai {
+  .so-mkt-hero__title { font-size: 2.6rem; }
+  .so-mkt-preview__menu-item { white-space: nowrap; font-size: 0.66rem; }
+  @media (max-width: 1199.98px) { .so-mkt-hero__title { font-size: 2.3rem; } }
+  @media (max-width: 767.98px) { .so-mkt-hero__title { font-size: 2rem; } }
+}
+
+// =============================================================
+// FE-MKT-004: public Platform Features page (/features).
+// Reuses the FE-MKT-001..003 sections and the FE-PRICE-001 laptop (.so-pricing-laptop); only new visuals live here.
+// =============================================================
+
+// ---------- Hero illustration: plant + laptop ----------
+.so-mkt-platform-art {
+  position: relative;
+  padding-left: 72px;
+
+  &__plant { position: absolute; left: 0; bottom: 6px; z-index: 1; width: 112px; height: auto; }
+  &__laptop { position: relative; }
+  &__stats { margin-bottom: 10px; }
+  &__chart { padding: 8px 8px 4px; }
+
+  @media (max-width: 991.98px) { max-width: 620px; margin: 0 auto; padding-left: 56px; }
+  @media (max-width: 575.98px) {
+    padding-left: 0;
+    &__plant { display: none; }
+  }
+}
+
+.so-mkt--platform {
+  // Reference: narrower copy column, wider laptop; small lavender label chip.
+  .so-mkt-hero__inner { grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); gap: 32px; }
+  .so-mkt-hero__label {
+    font-size: 0.9rem;
+    padding: 0.3rem 0.95rem 0.3rem 0.35rem;
+    background: $so-home-chip;
+    box-shadow: none;
+  }
+  .so-mkt-hero__label-icon { width: 26px; height: 26px; background: #fff; }
+
+  // Laptop screens: compact sidebar so the four stat tiles fit.
+  .so-mkt-preview__frame { grid-template-columns: 104px minmax(0, 1fr); }
+  .so-mkt-preview__side { padding: 12px 8px; }
+  .so-mkt-preview__logo { width: 82px; margin-bottom: 14px; }
+  .so-mkt-preview__menu-item { gap: 6px; padding: 6px 7px; font-size: 0.62rem; white-space: nowrap; }
+  .so-mkt-preview__body { padding: 14px 12px 14px; }
+  .so-mkt-preview__stats { gap: 6px; }
+  .so-mkt-preview__stat { padding: 8px 2px; min-width: 0; }
+  .so-mkt-preview__stat-value { font-size: 0.95rem; white-space: nowrap; }
+  .so-mkt-preview__stat-value small { font-size: 0.6em; font-weight: 600; }
+  .so-mkt-preview__stat-label { white-space: nowrap; }
+
+  .so-mkt-card--plain .so-mkt-card__icon svg { width: 40px; height: 40px; }
+
+  .so-home-cta__title { font-size: 1.65rem; }
+
+  @media (max-width: 1199.98px) { .so-home-cta__title { font-size: 1.4rem; } }
+  @media (max-width: 991.98px) { .so-mkt-hero__inner { grid-template-columns: 1fr; } }
+  @media (max-width: 767.98px) { .so-home-cta__title { font-size: 1.4rem; } }
+}
+.so-mkt-preview__stat--high .so-mkt-preview__stat-icon { color: $so-mkt-severity-high; }
+
+// ---------- Feature cards: Learn More ----------
+.so-mkt-card--link { display: flex; flex-direction: column; }
+.so-mkt-card__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 1.1rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: $so-home-accent;
+  text-decoration: none;
+
+  &:focus-visible { outline: none; box-shadow: $so-focus; border-radius: 4px; }
+  &.is-static { cursor: default; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  a.so-mkt-card__more svg { transition: transform 0.15s ease; }
+  a.so-mkt-card__more:hover svg { transform: translateX(3px); }
+}
+
+// ---------- Why Choose SpocOrbit: Website Health laptop ----------
+.so-mkt-platform-health {
+  max-width: 600px;
+  margin: 0 auto;
+
+  &__top { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; margin-bottom: 10px; }
+  &__chart { display: flex; align-items: center; padding: 8px; }
+
+  @media (max-width: 991.98px) { margin: 0 auto; }
+  @media (max-width: 399.98px) { &__top { grid-template-columns: 1fr; } }
+}
+
+// ---------- Seamless Integrations ----------
+.so-mkt-int {
+  padding-top: 40px;
+  padding-bottom: 36px;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  @media (max-width: 991.98px) { &__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  @media (max-width: 575.98px) { &__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+}
+
+.so-mkt-int-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 100%;
+  min-height: 104px;
+  padding: 16px 8px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid $so-border;
+  border-radius: 12px;
+  box-shadow: $so-mkt-card-shadow;
+
+  &__logo { display: block; width: 40px; height: 40px; object-fit: contain; }
+  &__name { font-size: 0.82rem; font-weight: 600; line-height: 1.25; color: $so-home-ink; }
+  &__plus {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: $so-home-chip;
+    color: $so-home-accent;
+  }
+
+  &--more {
+    text-decoration: none;
+    &:hover { border-color: rgba(116, 16, 251, 0.35); }
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+  }
+}
+
+// =============================================================
+// FE-MKT-005: public SEO Reporting feature page (/features/seo-reporting).
+// Reuses the FE-MKT-001..004 sections (hero, cards, Why, CTA), the FE-HOME-001 stats strip and the FE-MKT-004
+// plant + laptop; only the reporting-specific visuals and layouts live here.
+// Desktop sizes are measured from the approved 1024 px reference (compact, ~1540 px tall page body).
+// =============================================================
+
+.so-mkt--reporting {
+  // Reference gutter: content runs ~48–990 px at 1024 px.
+  @media (min-width: 992px) { .so-public-container { padding: 0 44px; } }
+
+  // ---------- Hero ----------
+  .so-mkt-hero { padding: 20px 0 18px; }
+  .so-mkt-hero__inner { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); gap: 24px; }
+  .so-mkt-hero__label {
+    gap: 0.45rem;
+    margin-bottom: 0.6rem;
+    padding: 0.2rem 0.7rem 0.2rem 0.3rem;
+    border-radius: 6px;
+    font-size: 0.84rem;
+    background: $so-home-chip;
+    box-shadow: none;
+  }
+  .so-mkt-hero__label-icon { width: 22px; height: 22px; border-radius: 5px; background: transparent; }
+  .so-mkt-hero__title { font-size: 2.3rem; line-height: 1.16; letter-spacing: -0.03em; margin-bottom: 0.8rem; }
+  .so-mkt-hero__description { font-size: 0.97rem; line-height: 1.5; max-width: 440px; margin-bottom: 1.2rem; }
+  .so-home-hero__ctas { gap: 0.8rem; margin-bottom: 0; }
+  .so-home-hero__ctas .so-home-btn--lg { flex-shrink: 0; gap: 0.5rem; min-width: 0; min-height: 42px; padding: 0 1rem; font-size: 0.86rem; }
+  .so-home-btn svg { flex-shrink: 0; }
+
+  // Laptop screens: compact sidebar, lavender active item (reference).
+  .so-mkt-preview__frame { grid-template-columns: 96px minmax(0, 1fr); font-size: 0.66rem; }
+  .so-mkt-preview__side { padding: 10px 7px; }
+  .so-mkt-preview__logo { width: 74px; margin-bottom: 12px; }
+  .so-mkt-preview__menu-item {
+    gap: 6px;
+    padding: 5px 6px;
+    margin-bottom: 4px;
+    font-size: 0.6rem;
+    white-space: nowrap;
+    svg { color: $so-home-accent; }
+    &.is-active { background: $so-home-chip; color: $so-home-ink; font-weight: 600; }
+  }
+  .so-mkt-preview__body { padding: 12px 10px; }
+  .so-mkt-preview__head { margin-bottom: 8px; }
+  .so-mkt-preview__title { font-size: 0.9rem; }
+  .so-mkt-preview__stat { padding: 7px 2px; min-width: 0; }
+  .so-mkt-preview__stat-value { font-size: 0.92rem; white-space: nowrap; }
+  .so-mkt-preview__stat-value small { font-size: 0.6em; font-weight: 600; }
+  .so-mkt-preview__stat-label { white-space: nowrap; }
+
+  // ---------- Why: lavender panel, divider between image and copy ----------
+  .so-mkt-why { padding: 4px 0 18px; }
+  .so-mkt-why__inner {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1fr);
+    gap: 0;
+    align-items: stretch;
+    padding: 0 32px 0 16px;
+    border-radius: 22px;
+    background:
+      radial-gradient(55% 90% at 8% 60%, rgba(138, 47, 248, 0.14), transparent 70%),
+      linear-gradient(90deg, $so-home-hero-bg 0%, $so-home-tint 60%, #fbf9ff 100%);
+  }
+  .so-mkt-why__inner { width: calc(100% - 48px); }
+  .so-mkt-why__visual { display: flex; align-items: flex-end; justify-content: center; padding-bottom: 12px; }
+  .so-mkt-why__copy { align-self: center; margin: 16px 0; padding: 4px 0 4px 30px; border-left: 1px solid rgba(116, 16, 251, 0.14); }
+  .so-mkt-why__title { font-size: 1.62rem; margin-bottom: 0.85rem; white-space: nowrap; }
+  .so-mkt-why__list li { gap: 0.7rem; font-size: 0.93rem; }
+  .so-mkt-why__list li + li { margin-top: 0.4rem; }
+  .so-mkt-why__tick { width: 18px; height: 18px; margin-top: 1px; svg { width: 11px; height: 11px; } }
+
+  // ---------- Final CTA ----------
+  .so-home-section--tight { padding: 2px 0 18px; }
+  .so-mkt-cta { gap: 1.1rem; padding: 12px 150px 12px 30px; border-radius: 12px; }
+  .so-mkt-cta__icon svg { width: 50px; height: 50px; }
+  .so-home-cta__title { font-size: 1.4rem; font-weight: 600; margin-bottom: 0.15rem; }
+  .so-home-cta__description { font-size: 0.86rem; }
+  .so-mkt-cta .so-home-btn--lg { min-width: 165px; min-height: 40px; padding: 0 1.2rem; font-size: 0.9rem; }
+  .so-mkt-cta__art { width: 104px; right: 18px; }
+
+  // Wide panels (Why, CTA) run 16 px past the content gutter, as in the reference. The Why panel is itself the
+  // centred container, so it is narrowed to the CTA's width instead of using negative margins (keeps margin: auto).
+  @media (min-width: 992px) {
+    .so-mkt-cta { margin-left: -16px; margin-right: -16px; }
+    .so-mkt-why__inner { width: calc(100% - 56px); max-width: calc(#{$so-home-container} - 56px); }
+  }
+  @media (max-width: 767.98px) { .so-mkt-why__inner { width: calc(100% - 32px); } }
+
+  @media (max-width: 1199.98px) { .so-mkt-hero__title { font-size: 2.3rem; } }
+  @media (max-width: 991.98px) {
+    .so-mkt-hero__inner { grid-template-columns: 1fr; gap: 28px; }
+    .so-mkt-hero__description { max-width: 560px; }
+    .so-mkt-why__inner { grid-template-columns: 1fr; padding: 20px 24px 0; }
+    .so-mkt-why__visual { order: 2; justify-content: center; }
+    .so-mkt-why__copy { margin: 0; padding: 0; border-left: 0; }
+    .so-mkt-why__title { white-space: normal; }
+  }
+  @media (max-width: 767.98px) {
+    .so-mkt-hero__title { font-size: 2rem; }
+    .so-mkt-cta { padding: 22px 20px; }
+  }
+  @media (max-width: 575.98px) {
+    // Keep the shared mobile preview (no sidebar) that the page-level sidebar width above would otherwise override.
+    .so-mkt-preview__frame { grid-template-columns: 1fr; }
+    .so-mkt-preview__stat-value { font-size: 0.8rem; }
+    .so-mkt-why__inner { padding: 18px 16px 0; }
+    .so-mkt-why__title { font-size: 1.45rem; }
+  }
+}
+
+// ---------- Hero illustration: plant, laptop, three growth tiles, PDF file ----------
+.so-mkt-report-art {
+  max-width: 500px;
+  margin-left: auto;
+  padding-left: 48px;
+
+  .so-mkt-platform-art__plant { width: 96px; bottom: 10px; z-index: 2; }
+  .so-pricing-laptop { max-width: none; }
+  .so-pricing-laptop__screen { padding: 7px 7px 9px; border-radius: 14px 14px 4px 4px; }
+  .so-pricing-laptop__base { height: 11px; margin: 0 -22px; background: linear-gradient(180deg, #ece3fd 0%, #c6b1f5 100%); }
+
+  &__stats { grid-template-columns: repeat(3, 1fr); margin-bottom: 8px; }
+  .so-mkt-preview__stat { flex-direction: row; flex-wrap: wrap; justify-content: center; column-gap: 4px; }
+  .so-mkt-preview__stat-label { flex-basis: 100%; }
+  &__chart { padding: 6px 6px 2px; }
+  .so-mkt-preview__chart-axis { font-size: 6px; fill: #a99cc4; }
+
+  &__pdf {
+    position: absolute;
+    right: -16px;
+    bottom: -12px;
+    z-index: 2;
+    width: 74px;
+    height: auto;
+    filter: drop-shadow(0 12px 18px rgba(34, 9, 79, 0.18));
+  }
+  &__pdf-page { fill: #fff; stroke: #ece3fd; stroke-width: 1.5; }
+  &__pdf-fold { fill: #ece3fd; stroke: #ddd0f8; stroke-width: 1.5; }
+  &__pdf-tag { fill: #e5383b; }
+  &__pdf-text { fill: #fff; font: 700 11px var(--so-font-display); letter-spacing: 0.04em; }
+  &__pdf-arrow { fill: none; stroke: $so-home-accent; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+
+  @media (max-width: 991.98px) { margin: 0 auto; &__pdf { right: 0; } }
+  @media (max-width: 575.98px) {
+    padding-left: 0;
+    .so-pricing-laptop__base { margin: 0 -6px; }
+    &__pdf { width: 54px; bottom: -6px; }
+  }
+}
+
+// ---------- Reporting benefits strip (four items, vertical separators) ----------
+.so-mkt-benefits.so-home-section--tight { padding: 2px 0 0; }
+.so-mkt-benefits {
+  .so-home-stats {
+    gap: 0;
+    padding: 14px 0 16px;
+    background: #fff;
+    box-shadow: none;
+    border-radius: 0;
+    border-bottom: 1px solid $so-border-2;
+  }
+  .so-home-stat {
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 4px 10px;
+    &:first-child { padding-left: 0; }
+    & + .so-home-stat { border-left: 1px solid $so-border-2; }
+  }
+  .so-home-stat__icon { display: grid; svg { width: 36px; height: 36px; stroke-width: 2.1; } }
+  .so-home-stat__value { font-size: 0.86rem; letter-spacing: -0.01em; white-space: nowrap; font-weight: 600; line-height: 1.3; }
+  .so-home-stat__label { font-size: 0.66rem; line-height: 1.45; letter-spacing: -0.01em; }
+
+  @media (max-width: 991.98px) {
+    .so-home-stats { row-gap: 18px; }
+    .so-home-stat:nth-child(odd) { padding-left: 0; border-left: 0; }
+  }
+  @media (max-width: 575.98px) {
+    .so-home-stat { padding: 0; & + .so-home-stat { border-left: 0; } }
+  }
+}
+
+// ---------- Comprehensive SEO Reporting + Sample SEO Report ----------
+.so-mkt-overview {
+  padding-top: 28px;
+  padding-bottom: 12px;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+  }
+  &__title, &__sample-title {
+    font-family: var(--so-font-display);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: $so-home-ink;
+  }
+  &__title { font-size: 1.75rem; line-height: 1.15; margin: 0 0 0.35rem; }
+  &__subtitle { font-size: 0.95rem; color: $so-home-body; margin: 0 0 1.2rem; }
+  &__sample { align-self: stretch; padding-left: 22px; border-left: 1px solid $so-border-2; }
+  &__sample-title { font-size: 1.3rem; margin: 0.35rem 0 0.9rem; }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px 13px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    .so-mkt-card { min-height: 133px; padding: 12px 10px 12px 12px; border-color: $so-border-2; }
+    .so-mkt-card__icon { justify-content: start; width: auto; height: 40px; margin-bottom: 0.55rem; border: 0; background: none; svg { width: 38px; height: 38px; stroke-width: 1.9; } }
+    .so-mkt-card__title { font-size: 0.9rem; margin-bottom: 0.3rem; letter-spacing: -0.02em; white-space: nowrap; }
+    .so-mkt-card__description { font-size: 0.69rem; line-height: 1.45; letter-spacing: -0.015em; }
+  }
+
+  @media (max-width: 991.98px) {
+    &__inner { grid-template-columns: 1fr; gap: 28px; }
+    &__sample { padding-left: 0; border-left: 0; max-width: 560px; }
+  }
+  @media (max-width: 767.98px) { &__title { font-size: 1.55rem; } &__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 479.98px) { &__grid { grid-template-columns: 1fr; } }
+}
+
+.so-mkt-sample {
+  margin: 0;
+
+  &__card {
+    padding: 12px 12px 10px;
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid $so-border-2;
+    box-shadow: 0 14px 34px rgba(34, 9, 79, 0.08);
+    color: $so-home-ink;
+  }
+  &__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+  &__logo { display: block; width: 92px; height: auto; }
+  &__title { margin: 3px 0 0 18px; font-size: 0.66rem; font-weight: 600; }
+  &__meta { text-align: right; }
+  &__frequency { margin: 0; font-size: 0.64rem; font-weight: 700; }
+  &__period { margin: 4px 0 0; font-size: 0.6rem; color: $so-home-body; }
+  &__stats { gap: 6px; margin-bottom: 10px; }
+  .so-mkt-preview__stat { padding: 9px 2px 8px; min-width: 0; gap: 3px; }
+  .so-mkt-preview__stat-value { font-size: 0.95rem; white-space: nowrap; }
+  .so-mkt-preview__stat-value small { font-size: 0.6em; font-weight: 600; }
+  .so-mkt-preview__stat-label { font-size: 0.6rem; }
+  .so-mkt-preview__chart-axis { font-size: 9px; }
+  &__chart { padding: 10px 8px 4px; }
+  &__chart-title { margin: 0 0 4px; font-size: 0.74rem; font-weight: 700; }
+
+  @media (max-width: 399.98px) { .so-mkt-preview__stats { grid-template-columns: repeat(2, 1fr); } }
+}
+
+// ---------- Report Templates | Automate & Share ----------
+.so-mkt-split {
+  padding-top: 4px;
+  padding-bottom: 20px;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 0.97fr) minmax(0, 1fr);
+  }
+  &__col { padding: 24px 20px 0 0; border-top: 1px solid $so-border-2; }
+  &__col--automate { padding: 24px 0 0 22px; border-left: 1px solid $so-border-2; }
+  &__title {
+    font-family: var(--so-font-display);
+    font-size: 1.62rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: $so-home-ink;
+    margin: 0 0 0.3rem;
+  }
+  &__subtitle { font-size: 0.9rem; color: $so-home-body; margin: 0 0 1rem; }
+  &__templates {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  @media (max-width: 991.98px) {
+    &__inner { grid-template-columns: 1fr; row-gap: 28px; }
+    &__col { padding-right: 0; }
+    &__col--automate { padding-left: 0; border-left: 0; border-top: 0; padding-top: 0; }
+  }
+  @media (max-width: 767.98px) { &__title { font-size: 1.5rem; } }
+  @media (max-width: 479.98px) { &__templates { grid-template-columns: 1fr; } }
+}
+
+.so-mkt-template {
+  height: 100%;
+  padding: 8px 8px 10px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid $so-border-2;
+  box-shadow: $so-mkt-card-shadow;
+  text-align: center;
+
+  &__preview { padding: 6px 4px; margin-bottom: 6px; }
+  &__thumb { display: block; width: 100%; height: auto; }
+  &__name { margin: 0; font-size: 0.76rem; font-weight: 700; line-height: 1.3; color: $so-home-ink; }
+  &__qualifier { display: block; font-weight: 500; white-space: nowrap; }
+
+  &__bar { fill: #ece6f8; }
+  &__bar-strong { fill: #b794f6; }
+  &__fill { fill: rgba(116, 16, 251, 0.14); }
+  &__line { fill: none; stroke: $so-home-accent; stroke-width: 2; stroke-linejoin: round; }
+  &__dot { fill: $so-home-accent; }
+  &__ring { fill: none; stroke: #c9a8fb; stroke-width: 8; }
+  &__col { fill: #9a5cf9; }
+
+  @media (max-width: 479.98px) { max-width: 220px; margin: 0 auto; }
+}
+
+.so-mkt-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &__step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    min-height: 116px;
+    padding: 12px 6px;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid $so-border-2;
+    box-shadow: $so-mkt-card-shadow;
+    text-align: center;
+  }
+  &__icon { display: grid; color: $so-home-accent; margin-bottom: 6px; }
+  &__title { margin: 0 0 3px; font-size: 0.78rem; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; color: $so-home-ink; }
+  &__description { margin: 0; font-size: 0.72rem; line-height: 1.4; color: $so-home-body; }
+  &__arrow { display: grid; color: $so-home-accent; }
+
+  @media (max-width: 575.98px) {
+    grid-template-columns: 1fr;
+    &__arrow { justify-self: center; transform: rotate(90deg); }
+  }
+}
+
+// ---------- Why Use SpocOrbit Reports: delivery illustration ----------
+.so-mkt-delivery {
+  margin: 0;
+  width: 100%;
+
+  &__scene { position: relative; max-width: 420px; padding: 14px 0 0 68px; }
+  &__plant { position: absolute; left: 6px; bottom: 6px; z-index: 2; width: 86px; height: auto; }
+  &__scene &__laptop { position: relative; z-index: 1; width: 290px; max-width: 100%; margin: 0; }
+  &__laptop .so-pricing-laptop__screen { padding: 7px 7px 9px; border-radius: 14px 14px 4px 4px; }
+  &__laptop .so-pricing-laptop__base { height: 10px; margin: 0 -24px; background: linear-gradient(180deg, #ece3fd 0%, #c6b1f5 100%); }
+  &__screen {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 2.1 / 1;
+    border-radius: 6px;
+    background: linear-gradient(160deg, #fff 0%, $so-home-hero-bg 60%, $so-home-hero-bg-2 100%);
+    img { width: 62%; height: auto; }
+  }
+  &__envelope { position: absolute; left: 290px; bottom: 20px; z-index: 2; width: 80px; height: auto; filter: drop-shadow(0 10px 16px rgba(116, 16, 251, 0.22)); }
+  &__env-body { fill: #c9a8fb; }
+  &__env-flap { fill: none; stroke: #f4eefe; stroke-width: 3; stroke-linejoin: round; }
+  &__env-paper { fill: #fff; stroke: #e5dcf8; }
+  &__badge {
+    position: absolute;
+    left: 348px;
+    bottom: 70px;
+    z-index: 3;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: $so-home-tick;
+    color: #fff;
+    border: 3px solid #fff;
+    box-shadow: 0 6px 14px rgba(34, 179, 87, 0.3);
+  }
+
+  @media (max-width: 991.98px) { &__scene { margin: 0 auto; } }
+  @media (max-width: 479.98px) {
+    &__scene { padding-left: 0; }
+    &__plant { display: none; }
+    &__scene &__laptop { width: 78%; }
+    &__envelope { left: auto; right: 4%; width: 64px; }
+    &__badge { left: auto; right: 0; bottom: 62px; }
+  }
+}
+
+// =============================================================
+// FE-INT-001: public Integrations page (/integrations).
+// Reuses FeatureHero (.so-mkt-hero), the FE-MKT-005 benefits strip (.so-mkt-benefits), the FE-PRICE-001 laptop
+// (.so-pricing-laptop) and the final CTA (.so-mkt-cta); only the integrations-specific pieces live here.
+// Breakpoints: <1200 compact, <992 tablet, <768 mobile, <576 small.
+// =============================================================
+
+$so-int-connected-bg: #e3f6ea;
+$so-int-connected-fg: #17803d;   // ~4.9:1 on $so-int-connected-bg
+$so-int-dots:         rgba(116, 16, 251, 0.55);
+
+.so-int {
+  // Hero (reference @1024): compact band, ~410px copy column, one-line title rows, CTAs side by side.
+  .so-mkt-hero { padding: 22px 0 18px; }
+  .so-mkt-hero__inner { grid-template-columns: minmax(0, 0.93fr) minmax(0, 1fr); gap: 20px; align-items: center; }
+  .so-mkt-hero__label {
+    gap: 0.45rem;
+    margin-bottom: 0.7rem;
+    padding: 0.22rem 0.75rem 0.22rem 0.35rem;
+    border-radius: 6px;
+    font-size: 0.84rem;
+    background: $so-home-chip;
+    box-shadow: none;
+  }
+  .so-mkt-hero__label-icon { width: 22px; height: 22px; background: transparent; }
+  .so-mkt-hero__title { font-size: 2.2rem; line-height: 1.14; letter-spacing: -0.03em; margin-bottom: 0.9rem; }
+  .so-mkt-hero__line { white-space: nowrap; }
+  .so-mkt-hero__description { font-size: 0.92rem; line-height: 1.5; max-width: 420px; margin-bottom: 1.3rem; color: $so-home-ink; }
+  .so-home-hero__ctas { flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0; }
+  .so-home-hero__ctas .so-home-btn--lg { min-width: 0; min-height: 44px; padding: 0 1.15rem; font-size: 0.88rem; svg { flex-shrink: 0; } }
+  .so-home-hero__ctas .so-home-btn--outline {
+    color: $so-home-ink;
+    border-color: rgba(116, 16, 251, 0.5);
+    svg { color: $so-home-ink; }
+    &:hover { color: $so-home-ink; }
+  }
+
+  .so-home-cta__title { font-size: 1.65rem; }
+
+  @media (max-width: 1199.98px) { .so-home-cta__title { font-size: 1.4rem; } }
+  @media (max-width: 991.98px) {
+    .so-mkt-hero__inner { grid-template-columns: 1fr; }
+    .so-mkt-hero__description { max-width: 560px; }
+  }
+  @media (max-width: 575.98px) {
+    .so-mkt-hero__title { font-size: 1.75rem; }
+    .so-mkt-hero__line { white-space: normal; }
+    .so-home-hero__ctas { flex-wrap: wrap; }
+  }
+}
+
+// Section headings are left-aligned in this reference.
+.so-int-heading { text-align: left; }
+.so-int-subheading { text-align: left; margin-bottom: 1.4rem; }
+.so-int-benefits .so-home-heading { text-align: left; margin-bottom: 1.2rem; }
+
+// Highlights strip sits right under the hero; the benefits strip has no bottom rule.
+.so-int-highlights { padding-top: 8px; padding-bottom: 8px; }
+.so-int-benefits .so-home-stats { border-bottom: 0; }
+
+// ---------- Shared art tiles ----------
+.so-int-tile {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(34, 9, 79, 0.12);
+
+  img { display: block; width: 44px; height: 44px; object-fit: contain; }
+}
+.so-int-hub {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, $so-home-cta-to 0%, $so-home-cta-from 100%);
+  box-shadow: 0 14px 30px rgba(116, 16, 251, 0.35);
+
+  // The official icon is a purple S on transparent: render it white on the purple tile (reference).
+  img { width: 68%; height: auto; filter: brightness(0) invert(1); }
+}
+
+// ---------- Hero illustration: laptop, hub, logo arc, dotted connectors ----------
+// One stage of 505 x 262 reference units; everything is placed in % so the art scales as a unit.
+.so-int-hero-art {
+  margin: 0;
+
+  &__stage { position: relative; aspect-ratio: 505 / 262; }
+
+  // Beats .so-pricing-laptop's margin-left: auto / max-width (pricing.scss loads later).
+  .so-int-hero-art__laptop {
+    position: absolute;
+    left: 22.8%;
+    top: 7%;
+    width: 49.9%;
+    max-width: none;
+    margin: 0;
+    z-index: 0;
+    filter: drop-shadow(0 18px 30px rgba(116, 16, 251, 0.18));
+  }
+  .so-pricing-laptop__screen { padding: 2.2% 2.2% 2.6%; border-radius: 12px 12px 4px 4px; background: #2b2540; box-shadow: none; }
+  .so-pricing-laptop__base { height: 12px; margin: 0 -13%; background: linear-gradient(180deg, #f1ebfd 0%, #c9b6f5 100%); }
+  &__screen {
+    position: relative;
+    aspect-ratio: 232 / 160;
+    border-radius: 4px;
+    overflow: hidden;
+    background: radial-gradient(70% 70% at 50% 60%, #f1e9fe 0%, #fff 75%);
+  }
+  &__brand { position: absolute; left: 7%; top: 9%; width: 34%; height: auto; }
+
+  &__lines {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    line { stroke: $so-int-dots; stroke-width: 1.6; stroke-dasharray: 3 4; }
+    circle { fill: $so-home-accent; }
+  }
+
+  &__hub, &__tile { position: absolute; z-index: 2; transform: translate(-50%, -50%); }
+  &__hub { width: 14%; height: auto; aspect-ratio: 1; border-radius: 22%; box-shadow: 0 0 0 6px rgba(116, 16, 251, 0.12), 0 14px 30px rgba(116, 16, 251, 0.35); }
+  &__tile { width: 12.7%; height: auto; aspect-ratio: 1; border-radius: 22%; img { width: 58%; height: auto; } }
+
+  @media (max-width: 991.98px) { max-width: 620px; margin: 0 auto; }
+  @media (max-width: 575.98px) {
+    .so-pricing-laptop__base { height: 8px; }
+    &__lines circle { r: 2.4; }
+  }
+}
+
+// ---------- Popular Integrations ----------
+.so-int-popular {
+  padding-top: 36px;
+  padding-bottom: 32px;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    > li { display: flex; }
+  }
+  @media (max-width: 991.98px) { &__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 767.98px) { &__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 399.98px) { &__grid { grid-template-columns: 1fr; } }
+}
+
+.so-int-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 18px 12px 16px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid $so-border;
+  border-radius: 12px;
+  box-shadow: $so-mkt-card-shadow;
+
+  &__logo-wrap { display: grid; place-items: center; height: 44px; margin-bottom: 8px; }
+  &__logo { display: block; width: 40px; height: 40px; object-fit: contain; }
+  &__plus {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    border: 1px solid rgba(116, 16, 251, 0.25);
+    background: $so-home-chip;
+    color: $so-home-accent;
+  }
+  &__name { margin: 0 0 0.3rem; font-family: var(--so-font-display); font-size: 0.98rem; font-weight: 700; line-height: 1.25; color: $so-home-ink; }
+  &__description { margin: 0 0 0.9rem; font-size: 0.8rem; line-height: 1.4; color: $so-home-body; }
+
+  // The action sits on the card's bottom edge whatever the description length.
+  .so-int-pill, &__more { margin-top: auto; }
+  &__more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.6rem;
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: $so-home-accent;
+    text-decoration: none;
+    border-radius: 6px;
+    &:hover { text-decoration: underline; }
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+  }
+}
+
+.so-int-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+
+  &--connect {
+    background: $so-home-chip;
+    color: $so-home-accent;
+    &:hover { background: rgba(116, 16, 251, 0.14); color: $so-cyan-deep; }
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+  }
+  &--connected { background: $so-int-connected-bg; color: $so-int-connected-fg; }
+}
+
+// ---------- How Integrations Work? ----------
+.so-int-how {
+  padding-top: 28px;
+  padding-bottom: 28px;
+  scroll-margin-top: 80px;
+  &:focus { outline: none; }
+
+  &__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr); gap: 40px; align-items: center; }
+  &__copy .so-int-heading { margin-bottom: 1.2rem; }
+
+  @media (max-width: 991.98px) { &__inner { grid-template-columns: 1fr; gap: 28px; } }
+}
+
+.so-int-orbit {
+  margin: 0;
+  border-radius: 24px;
+  background:
+    radial-gradient(55% 60% at 50% 60%, rgba(138, 47, 248, 0.16), transparent 72%),
+    linear-gradient(160deg, $so-home-hero-bg 0%, $so-home-hero-bg-2 100%);
+
+  &__stage { position: relative; aspect-ratio: 488 / 272; }
+  &__ring {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    ellipse { fill: none; stroke: rgba(116, 16, 251, 0.35); stroke-width: 1.5; stroke-dasharray: 5 6; vector-effect: non-scaling-stroke; }
+  }
+  &__podium {
+    position: absolute;
+    left: 50%;
+    top: 74%;
+    width: 30%;
+    aspect-ratio: 4 / 1;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: linear-gradient(180deg, #fff 0%, #dccbfb 100%);
+    box-shadow: 0 12px 26px rgba(116, 16, 251, 0.22), inset 0 -6px 0 rgba(116, 16, 251, 0.12);
+  }
+  &__hub { position: absolute; left: 50%; top: 52%; width: 22%; height: auto; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 22px; }
+  &__tile { position: absolute; width: 12%; height: auto; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 14px; img { width: 58%; height: auto; } }
+
+  @media (max-width: 991.98px) { max-width: 560px; width: 100%; margin: 0 auto; }
+  @media (max-width: 575.98px) { &__tile { border-radius: 10px; } &__hub { border-radius: 14px; } }
+}
+
+.so-int-steps { list-style: none; margin: 0; padding: 0; }
+.so-int-step {
+  display: grid;
+  grid-template-columns: 34px 40px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  & + & { border-top: 1px solid $so-border-2; }
+
+  &__num {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: $so-home-chip;
+    color: $so-home-accent;
+    font-weight: 700;
+  }
+  &__icon { color: $so-home-accent; display: grid; place-items: center; }
+  &__title { margin: 0; font-family: var(--so-font-display); font-size: 1.02rem; font-weight: 700; color: $so-home-ink; }
+  &__description { margin: 0.15rem 0 0; font-size: 0.86rem; line-height: 1.4; color: $so-home-body; }
+
+  @media (max-width: 575.98px) {
+    grid-template-columns: 30px 28px minmax(0, 1fr);
+    gap: 10px;
+    &__num { width: 30px; height: 30px; }
+  }
+}
+
+// ---------- FE-MNT-001: final CTA shown but unavailable (FeatureFinalCta `unavailableNote`) ----------
+.so-mkt-cta__note { margin: 0.4rem 0 0; font-size: 0.9rem; font-weight: 600; color: rgba(255, 255, 255, 0.9); }
+.so-mkt-cta__btn--unavailable,
+.so-mkt-cta__btn--unavailable:hover { cursor: not-allowed; opacity: 0.72; transform: none; color: $so-home-ink; }

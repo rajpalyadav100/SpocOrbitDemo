@@ -1,0 +1,341 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-CONTACT-001: public Contact Us page (/contact).
+// Builds on the FE-HOME-001 / FE-MKT-* / FE-PRICE-001 / FE-ABOUT-001 public styles (.so-home-hero, .so-home-btn,
+// .so-home-cta.so-mkt-cta, .so-pricing-faq__*, .so-about-img). Only Contact-specific pieces live here.
+// Desktop sizes follow the approved reference scaled to the 1200px container.
+// Breakpoints: <1200 compact, <992 tablet, <768 mobile, <576 small.
+// =============================================================
+
+$so-contact-card-shadow: 0 6px 18px rgba(34, 9, 79, 0.07);
+$so-contact-icon-bg: linear-gradient(160deg, #f4edff 0%, #e6d8fe 100%);
+$so-contact-hero-bg: #f8f4fe;                  // left-edge colour of the hero illustration
+$so-contact-hero-visual-w: min(56vw, 820px);   // illustration width (reference: 56% of the page, capped for sharpness)
+$so-contact-hero-ratio: 2.252;                 // illustration aspect ratio (635 × 282)
+$so-contact-form-bg: linear-gradient(180deg, #fbf9ff 0%, #f5f0fe 100%);
+$so-contact-map-label: #2a0b6b;
+
+// Compact vertical rhythm of the reference.
+.so-contact .so-contact-section { padding: 32px 0; }
+.so-contact .so-contact-cta { padding: 16px 0 40px; }
+
+// ---------- Shared headings / two-column rows ----------
+.so-contact-title {
+  font-family: var(--so-font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: $so-home-ink;
+  margin: 0 0 0.4rem;
+  &--sm { font-size: 1.8rem; }
+}
+.so-contact-subtitle { color: $so-home-body; font-size: 1rem; margin: 0 0 1.25rem; }
+
+.so-contact-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  gap: 36px;
+  align-items: center;
+  &--top { align-items: start; }
+}
+
+// ---------- Hero ----------
+// Reference layout: copy on the left; the illustration (with its own lavender backdrop, chat bubble and typing
+// indicator) spans ~56% of the page width, flush with the right edge and the bottom of the hero. The section colour
+// is the illustration's left-edge colour so the two meet without a seam.
+.so-contact-hero {
+  position: relative;
+  overflow: hidden;
+  background: $so-contact-hero-bg;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    min-height: calc(#{$so-contact-hero-visual-w} / #{$so-contact-hero-ratio});
+  }
+  &__copy { position: relative; z-index: 1; max-width: 46%; padding: 18px 0 22px; }
+  &__label { margin-bottom: 0.8rem; }
+  &__title { font-size: 3rem; margin-bottom: 0.9rem; }
+  &__accent { display: block; }
+  &__description { max-width: 360px; margin-bottom: 1.3rem; }
+
+  &__trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.6rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    li { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; font-weight: 600; color: $so-home-ink; }
+  }
+
+  &__visual {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: $so-contact-hero-visual-w;
+    .so-about-img { width: 100%; }
+    .so-about-img--pending { border-radius: 0; }
+  }
+
+  @media (max-width: 1199.98px) { &__title { font-size: 2.6rem; } }
+  @media (max-width: 991.98px) {
+    &__inner { min-height: 0; }
+    &__copy { max-width: none; padding: 28px 0 20px; }
+    &__visual { position: static; width: 100%; }
+  }
+  @media (max-width: 767.98px) { &__title { font-size: 2.05rem; } }
+}
+
+.so-contact-tick {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: $so-home-accent;
+  color: #fff;
+}
+
+// ---------- Let's Connect cards ----------
+.so-contact-connect__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+
+.so-contact-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 18px 56px 18px 18px;
+  background: #fff;
+  border: 1px solid $so-border;
+  border-radius: 14px;
+  box-shadow: $so-contact-card-shadow;
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
+    background: $so-contact-icon-bg;
+    color: $so-home-accent;
+  }
+  &__body { min-width: 0; }
+  &__title { font-family: var(--so-font-display); font-size: 1.05rem; font-weight: 700; color: $so-home-ink; margin: 0 0 0.2rem; }
+  &__description { font-size: 0.85rem; color: $so-home-body; margin: 0 0 0.45rem; }
+  &__value {
+    font-family: var(--so-font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: $so-home-accent;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    &:hover { text-decoration: underline; }
+    &:focus-visible { outline: none; border-radius: 4px; box-shadow: $so-focus; }
+  }
+  &__demo { min-height: 40px; padding: 0 1.2rem; font-size: 0.95rem; }
+  &__demo:disabled { opacity: 0.6; cursor: not-allowed; }
+  &__note { font-size: 0.8rem; color: $so-home-body; margin: 0.5rem 0 0; }
+
+  &__copy {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: $so-home-accent;
+    cursor: pointer;
+    &:hover { background: $so-home-chip; }
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+  }
+
+  @media (max-width: 575.98px) {
+    gap: 14px;
+    padding: 16px 48px 16px 14px;
+    &__icon { width: 52px; height: 52px; }
+    &__copy { right: 8px; bottom: 8px; width: 40px; height: 40px; }
+  }
+}
+
+// ---------- Send Us a Message ----------
+.so-contact-form {
+  padding: 24px;
+  border: 1px solid $so-border;
+  border-radius: 18px;
+  background: $so-contact-form-bg;
+  box-shadow: $so-contact-card-shadow;
+  scroll-margin-top: 96px;
+
+  &__head { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 1.25rem; }
+  &__icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    background: $so-contact-icon-bg;
+    color: $so-home-accent;
+  }
+  &__title { font-family: var(--so-font-display); font-size: 1.7rem; font-weight: 700; color: $so-home-ink; margin: 0 0 0.25rem; }
+  &__description { font-size: 0.95rem; color: $so-home-body; margin: 0; }
+
+  &__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
+  &__cell--full { grid-column: 1 / -1; }
+  &__cell--required .so-label::after { content: ' *'; color: $so-danger; }
+
+  .so-label { color: $so-home-ink; }
+  .so-field { background: #fff; min-height: 44px; }
+
+  &__select {
+    position: relative;
+    select { appearance: none; padding-right: 2.5rem; cursor: pointer; }
+    select.is-placeholder { color: $so-text-muted; }
+  }
+  &__chevron { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: $so-home-ink; pointer-events: none; }
+  &__textarea { min-height: 120px; resize: vertical; }
+  &__submit { min-height: 50px; font-size: 1rem; }
+  &__submit:disabled { opacity: 0.7; cursor: progress; transform: none; }
+  .so-alert { margin-bottom: 1rem; }
+
+  @media (max-width: 575.98px) {
+    padding: 18px;
+    &__grid { grid-template-columns: 1fr; }
+    &__title { font-size: 1.4rem; }
+    &__icon { width: 48px; height: 48px; }
+  }
+}
+
+// ---------- Office ----------
+.so-contact-office {
+  &__photo {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: $so-contact-card-shadow;
+    .so-about-img { width: 100%; }
+  }
+  &__info { padding-left: 24px; border-left: 1px solid $so-border; }
+  &__title {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-family: var(--so-font-display);
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: $so-home-ink;
+    margin: 0 0 1rem;
+  }
+  &__pin {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: $so-home-chip;
+    color: $so-home-accent;
+  }
+  &__company { font-family: var(--so-font-display); font-size: 1.4rem; font-weight: 700; color: $so-home-ink; margin: 0 0 0.35rem; }
+  &__address { font-style: normal; font-size: 1.05rem; line-height: 1.5; color: $so-home-ink; margin: 0 0 1.4rem; }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 2.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0 0 1rem;
+    border-bottom: 1px solid $so-border;
+  }
+  &__action {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 44px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: $so-home-ink;
+    text-decoration: none;
+    &:hover { color: $so-home-accent; }
+    &:focus-visible { outline: none; border-radius: 8px; box-shadow: $so-focus; }
+  }
+  &__action-icon {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: $so-home-chip;
+    color: $so-home-accent;
+  }
+
+  @media (max-width: 991.98px) { &__info { padding-left: 0; border-left: 0; } }
+  @media (max-width: 575.98px) { &__actions { gap: 0.25rem 1.25rem; } &__title { font-size: 1.5rem; } }
+}
+
+// ---------- Map ----------
+.so-contact-map {
+  position: relative;
+  display: block;
+  border: 1px solid $so-border;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: $so-contact-card-shadow;
+  .so-about-img { width: 100%; border-radius: 0; }
+  &:focus-visible { outline: none; box-shadow: $so-focus; }
+
+  &__marker {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transform: translate(-22px, -50%);
+  }
+  &__pin {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    background: $so-home-accent;
+    color: #fff;
+    box-shadow: 0 6px 14px rgba(116, 16, 251, 0.35);
+    svg { transform: rotate(45deg); }
+  }
+  &__label {
+    display: grid;
+    gap: 2px;
+    padding: 0.55rem 0.85rem;
+    border-radius: 8px;
+    background: $so-contact-map-label;
+    color: #fff;
+    font-size: 0.72rem;
+    line-height: 1.3;
+    white-space: nowrap;
+    box-shadow: 0 6px 14px rgba(34, 9, 79, 0.3);
+    strong { font-family: var(--so-font-display); font-size: 0.85rem; }
+  }
+
+  @media (max-width: 575.98px) {
+    &__marker { left: 12px; transform: translateY(-50%); }
+  }
+}
+
+// ---------- Stacked layout (tablet and below) ----------
+@media (max-width: 991.98px) {
+  .so-contact-row { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (max-width: 767.98px) {
+  .so-contact-title { font-size: 1.6rem; &--sm { font-size: 1.5rem; } }
+}

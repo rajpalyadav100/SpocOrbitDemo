@@ -1,0 +1,304 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-SEC-001: public Security & Trust page (/security), revised reference.
+// Reuses FeatureHero (.so-mkt-hero), the FE-MKT-001 card grid (.so-mkt-analysis / .so-mkt-card), the FE-PRICE-001
+// laptop (.so-pricing-laptop) and the final CTA (.so-mkt-cta). Only the security-specific pieces live here.
+// Desktop sizes are measured from the 1024 px reference. Breakpoints: <1200 compact, <992 tablet, <768 mobile, <576 small.
+// =============================================================
+
+$so-sec-card-shadow: 0 6px 18px rgba(34, 9, 79, 0.07);
+$so-sec-panel-bg:    linear-gradient(100deg, #f1e9ff 0%, #f6f1ff 45%, #f9f6ff 100%);
+$so-sec-rule:        rgba(116, 16, 251, 0.14);
+// Neutral compliance emblems in the reference colours (never official marks).
+$so-sec-iso-blue:    #1c3f94;
+$so-sec-soc-blue:    #2f80ed;
+$so-sec-eu-blue:     #1f3a93;
+$so-sec-eu-gold:     #f6c90e;
+
+.so-sec-title {
+  margin: 0 0 0.3rem;
+  font-family: var(--so-font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: $so-home-ink;
+  @media (max-width: 575.98px) { font-size: 1.5rem; }
+}
+
+.so-mkt--security {
+  // ---------- Hero ----------
+  .so-mkt-hero { padding: 22px 0 18px; }
+  .so-mkt-hero__inner { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 16px; align-items: center; }
+  .so-mkt-hero__label {
+    gap: 0.45rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.84rem;
+    padding: 0.2rem 0.7rem 0.2rem 0.3rem;
+    border-radius: 6px;
+    background: $so-home-chip;
+    box-shadow: none;
+  }
+  .so-mkt-hero__label-icon { width: 22px; height: 22px; background: transparent; }
+  .so-mkt-hero__title { font-size: 2.45rem; line-height: 1.12; letter-spacing: -0.03em; margin-bottom: 0.7rem; }
+  .so-mkt-hero__line { display: block; white-space: nowrap; }
+  .so-mkt-hero__description { max-width: 470px; margin-bottom: 1.1rem; font-size: 0.98rem; line-height: 1.45; color: $so-home-ink; }
+  // Both CTAs on one row (reference).
+  .so-home-hero__ctas { flex-wrap: nowrap; gap: 0.8rem; margin-bottom: 0; }
+  .so-home-hero__ctas .so-home-btn--lg { flex-shrink: 0; gap: 0.55rem; min-width: 0; min-height: 44px; padding: 0 1.4rem; font-size: 0.9rem; }
+  // "Watch Security Overview": dark label, filled dark play disc.
+  .so-home-hero__ctas .so-home-btn--outline {
+    color: $so-home-ink;
+    border-color: rgba(116, 16, 251, 0.5);
+    &:hover { color: $so-home-ink; }
+    svg circle { fill: $so-home-ink; stroke: $so-home-ink; }
+    svg path { fill: #fff; stroke: #fff; stroke-width: 1; }
+  }
+
+  // ---------- Our Security Commitment: 3×2 horizontal cards (icon tile left) ----------
+  .so-mkt-analysis { padding-top: 22px; padding-bottom: 22px; }
+  .so-mkt-analysis .so-home-heading { font-size: 1.9rem; text-align: left; }
+  .so-mkt-analysis .so-home-subheading { margin: 0.2rem 0 1.2rem; font-size: 0.98rem; text-align: left; color: $so-home-ink; }
+  .so-mkt-analysis__grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .so-mkt-card {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    column-gap: 18px;
+    padding: 16px 14px 16px 16px;
+    border-color: $so-border-2;
+    border-radius: 12px;
+  }
+  .so-mkt-card__icon {
+    grid-row: 1 / span 2;
+    width: 64px;
+    height: 64px;
+    margin: 0;
+    border: 0;
+    border-radius: 12px;
+    background: $so-home-chip;
+    svg { width: 32px; height: 32px; stroke-width: 1.8; }
+  }
+  .so-mkt-card__title { margin: 2px 0 0.3rem; font-size: 1.02rem; letter-spacing: -0.01em; }
+  .so-mkt-card__description { font-size: 0.8rem; line-height: 1.45; color: $so-home-ink; }
+
+  // ---------- Final CTA ----------
+  .so-home-section--tight { padding: 4px 0 18px; }
+  .so-mkt-cta { gap: 1.2rem; padding: 14px 160px 14px 28px; border-radius: 12px; }
+  .so-mkt-cta__icon svg { width: 54px; height: 54px; }
+  .so-home-cta__title { font-size: 1.4rem; font-weight: 600; margin-bottom: 0.2rem; }
+  .so-home-cta__description { font-size: 0.88rem; }
+  .so-mkt-cta .so-home-btn--lg { min-width: 160px; min-height: 40px; padding: 0 1.2rem; font-size: 0.9rem; }
+  .so-mkt-cta__art { width: 110px; right: 24px; }
+
+  @media (max-width: 991.98px) {
+    .so-mkt-hero__inner { grid-template-columns: 1fr; gap: 24px; }
+    .so-mkt-analysis__grid { grid-template-columns: repeat(2, 1fr); }
+    .so-mkt-cta { padding-right: 28px; }
+  }
+  @media (max-width: 767.98px) {
+    .so-mkt-hero__title { font-size: 2rem; }
+    .so-mkt-cta { padding: 22px 20px; }
+  }
+  @media (max-width: 575.98px) {
+    .so-mkt-hero__line { white-space: normal; }
+    .so-home-hero__ctas { flex-wrap: wrap; }
+    .so-mkt-analysis__grid { grid-template-columns: 1fr; }
+    .so-mkt-analysis .so-home-heading { font-size: 1.6rem; }
+  }
+}
+
+// ---------- Hero illustration: laptop, shield, plant, five tiles on a dashed orbit ----------
+.so-sec-hero-art {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 5 / 3;
+  margin-left: auto;
+
+  &__glow {
+    position: absolute;
+    inset: 0 4%;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(138, 47, 248, 0.2), rgba(138, 47, 248, 0.06) 70%, transparent);
+  }
+  &__orbit {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    path { fill: none; stroke: rgba(116, 16, 251, 0.4); stroke-width: 1.4; stroke-dasharray: 5 6; vector-effect: non-scaling-stroke; }
+  }
+
+  &__tile {
+    position: absolute;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 14%;
+    aspect-ratio: 1;
+    border-radius: 22%;
+    background: #fff;
+    color: $so-home-accent;
+    box-shadow: 0 10px 24px rgba(34, 9, 79, 0.12);
+    transform: translate(-50%, -50%);
+    svg { width: 54%; height: 54%; }
+    // Database and verified shield are solid in the reference.
+    &.is-filled svg { fill: $so-home-accent; }
+    &.is-filled svg path:last-child { stroke: #fff; }
+
+    &--left         { left: 9%;  top: 50%; }
+    &--top-left     { left: 26%; top: 15%; }
+    &--top-right    { left: 76%; top: 14%; }
+    &--right        { left: 91%; top: 47%; }
+    &--bottom-right { left: 87%; top: 82%; }
+  }
+
+  &__laptop { position: absolute; z-index: 1; left: 22%; top: 30%; width: 48%; max-width: none; margin: 0; }
+  .so-pricing-laptop__screen { padding: 6px 6px 8px; border-radius: 12px 12px 4px 4px; }
+  .so-pricing-laptop__base { height: 9px; margin: 0 -18px; background: linear-gradient(180deg, #ece3fd 0%, #c6b1f5 100%); }
+  &__display {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 10;
+    border-radius: 6px;
+    background: radial-gradient(70% 80% at 45% 50%, #ffffff 0%, #f1eafe 70%, #e6dafc 100%);
+    img { width: 46%; height: auto; }
+  }
+
+  &__plant { position: absolute; z-index: 2; left: 7%; bottom: 2%; width: 14%; height: auto; }
+  &__shield {
+    position: absolute;
+    z-index: 3;
+    left: 50%;
+    top: 27%;
+    width: 29%;
+    height: auto;
+    filter: drop-shadow(0 16px 24px rgba(91, 15, 214, 0.3));
+  }
+
+  @media (max-width: 991.98px) { margin: 0 auto; }
+}
+
+// ---------- Compliance & Standards: one lavender panel ----------
+.so-sec-compliance {
+  padding: 4px 0 18px;
+
+  &__panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 2fr);
+    align-items: center;
+    padding: 22px 12px 22px 26px;
+    border-radius: 18px;
+    background: $so-sec-panel-bg;
+  }
+  &__intro { padding-right: 20px; .so-sec-title { font-size: 1.65rem; white-space: nowrap; } }
+  &__description { margin: 0.5rem 0 0; font-size: 0.9rem; line-height: 1.45; color: $so-home-ink; }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    li { border-left: 1px solid $so-sec-rule; }
+  }
+  &__item { display: flex; flex-direction: column; align-items: center; padding: 4px 8px; text-align: center; }
+  &__logo { display: grid; place-items: center; height: 66px; margin-bottom: 0.45rem; img { height: 64px; width: auto; } }
+  &__emblem { display: block; height: 64px; width: auto; }
+  &__emblem--shield { color: $so-home-accent; }
+  &__name { margin: 0; font-family: var(--so-font-display); font-size: 0.95rem; font-weight: 700; color: $so-home-ink; }
+  &__caption { margin: 0.1rem 0 0; font-size: 0.72rem; color: $so-home-ink; }
+
+  // Emblem paint
+  &__globe { fill: none; stroke: rgba(28, 63, 148, 0.35); stroke-width: 1.5; }
+  &__iso { fill: $so-sec-iso-blue; font: 900 30px var(--so-font-display); letter-spacing: -0.02em; }
+  &__soc-ring { fill: #e9f2fe; stroke: $so-sec-soc-blue; stroke-width: 3; }
+  &__soc-disc { fill: #fff; stroke: $so-sec-soc-blue; stroke-width: 1.5; }
+  &__soc-text { fill: #10285c; font: 800 12px var(--so-font-display); }
+  &__gdpr-disc { fill: $so-sec-eu-blue; }
+  &__gdpr-star { fill: $so-sec-eu-gold; }
+  &__gdpr-shackle { fill: none; stroke: $so-sec-eu-gold; stroke-width: 3; }
+  &__gdpr-lock { fill: $so-sec-eu-gold; }
+
+  @media (max-width: 991.98px) {
+    &__panel { grid-template-columns: 1fr; gap: 18px; padding: 22px; }
+    &__intro { padding-right: 0; .so-sec-title { white-space: normal; } }
+  }
+  @media (max-width: 575.98px) {
+    &__list { grid-template-columns: repeat(2, 1fr); row-gap: 16px; li:nth-child(odd) { border-left: 0; } }
+  }
+}
+
+// ---------- Data Privacy & Protection ----------
+.so-sec-privacy {
+  padding: 4px 0 10px;
+
+  &__inner { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); align-items: center; }
+  &__art { position: relative; }
+  &__folder { display: block; width: 100%; height: auto; }
+  &__plant { position: absolute; right: 2%; bottom: 0; width: 17%; height: auto; }
+  &__copy { margin-left: 32px; padding: 18px 0 18px 34px; border-left: 1px solid $so-sec-rule; }
+  &__copy .so-sec-title { margin-bottom: 0.8rem; }
+
+  @media (max-width: 991.98px) {
+    &__inner { grid-template-columns: 1fr; gap: 12px; }
+    &__art { max-width: 380px; margin: 0 auto; }
+    &__copy { margin-left: 0; padding: 0; border-left: 0; }
+  }
+}
+
+.so-sec-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  li { display: flex; align-items: flex-start; gap: 0.75rem; font-size: 0.92rem; line-height: 1.45; color: $so-home-ink; }
+  li + li { margin-top: 0.6rem; }
+
+  &__tick {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    margin-top: 1px;
+    border-radius: 50%;
+    background: $so-home-accent;
+    color: #fff;
+  }
+}
+
+// ---------- Uptime & Reliability ----------
+.so-sec-reliability {
+  padding: 8px 0 22px;
+
+  &__subtitle { margin: 0 0 1rem; font-size: 0.98rem; color: $so-home-ink; }
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    @media (max-width: 991.98px) { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 575.98px) { grid-template-columns: 1fr; }
+  }
+  &__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    padding: 14px 12px 18px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid $so-border-2;
+    border-radius: 12px;
+    box-shadow: $so-sec-card-shadow;
+  }
+  &__icon { display: grid; place-items: center; height: 44px; margin-bottom: 0.35rem; color: $so-home-accent; }
+  &__card--metric &__icon svg { fill: $so-home-accent; }
+  &__value { margin: 0 0 0.2rem; font-family: var(--so-font-display); font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; color: $so-home-ink; }
+  &__card--metric &__value { font-size: 1.55rem; }
+  &__label { max-width: 190px; margin: 0; font-size: 0.92rem; line-height: 1.35; color: $so-home-ink; }
+}

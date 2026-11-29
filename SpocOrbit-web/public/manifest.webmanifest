@@ -1,0 +1,13 @@
+{
+  "name": "SpocOrbit",
+  "short_name": "SpocOrbit",
+  "description": "SpocOrbit Platform web app by SPOCDEV Technologies",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#7410fb",
+  "icons": [
+    { "src": "/brand/spocorbit-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

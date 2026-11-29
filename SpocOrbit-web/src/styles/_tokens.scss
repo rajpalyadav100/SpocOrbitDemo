@@ -1,0 +1,56 @@
+// =============================================================
+// SpocOrbit Platform — clean admin design tokens
+// Flat, professional admin UI. Brand colours from the SpocOrbit logo (purple + deep indigo).
+// =============================================================
+
+// --- Brand ---
+$so-cyan:       #7410fb;
+$so-cyan-deep:  #5a0bcc;
+$so-navy:       #22094f;
+$so-navy-soft:  #3d2478;
+
+// --- Surfaces ---
+$so-bg:         #f7f4fc;   // app background
+$so-surface:    #ffffff;   // cards, sidebar, navbar
+$so-surface-2:  #f9f6fe;   // subtle fills (search field, hover)
+$so-border:     #e8e3f3;   // hairline borders
+$so-border-2:   #f0ecf8;
+
+// --- Text ---
+$so-text:       #251a3d;
+$so-text-muted: #675f82;
+
+// --- Semantic ---
+$so-danger:  #e03131;
+$so-success: #1fae72;
+$so-warning: #e6a417;
+
+// --- Radii ---
+$so-radius-sm: 8px;
+$so-radius:    12px;
+$so-radius-lg: 16px;
+
+// --- Shadows (soft, flat) ---
+$so-shadow-sm: 0 1px 2px rgba(34, 9, 79, 0.06), 0 1px 3px rgba(34, 9, 79, 0.08);
+$so-shadow-md: 0 4px 12px rgba(34, 9, 79, 0.08);
+$so-shadow-lg: 0 12px 30px rgba(34, 9, 79, 0.12);
+$so-focus:     0 0 0 3px rgba(116, 16, 251, 0.25);
+
+// --- Layout ---
+$so-sidebar-w: 244px;
+$so-navbar-h:  64px;
+
+// --- FE-HOME-001: public homepage (sampled from the approved reference) ---
+$so-home-accent:      #7410fb;  // headline accent words, primary buttons
+$so-home-ink:         #12082e;  // headings
+$so-home-body:        #3b3355;  // paragraph text
+$so-home-hero-bg:     #f4eefe;  // hero lavender wash
+$so-home-hero-bg-2:   #ece3fd;
+$so-home-tint:        #f8f5fe;  // steps / stats panels
+$so-home-chip:        #efe7fe;  // eyebrow chip, icon tiles, Popular chip
+$so-home-cta-from:    #5b0fd6;  // final CTA gradient
+$so-home-cta-to:      #8a2ff8;
+$so-home-footer-bg:   #1a0742;  // footer navy
+$so-home-tick:        #22b357;  // checklist ticks
+$so-home-gold:        #f5b301;  // rating stars
+$so-home-container:   1200px;

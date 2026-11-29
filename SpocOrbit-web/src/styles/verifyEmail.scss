@@ -1,0 +1,86 @@
+@use 'tokens' as *;
+
+// =============================================================
+// AUTH-002: public Verify Your Email page (/verify-email).
+// Builds on FE-AUTH-FP-001 (.so-forgot-hero, .so-forgot-card, .so-forgot__how, .so-forgot-help) and FE-AUTH-RP-001
+// (.so-reset-card__action, .so-reset-card--status). Only page-specific pieces live here.
+// Breakpoints: <992 tablet (stacked), <768 mobile.
+// =============================================================
+
+// Sampled from the approved reference.
+$so-verify-email-bg: #f1eafe;
+
+.so-verify-hero {
+  &__img { display: block; width: 100%; max-width: 560px; height: auto; }
+
+  @media (max-width: 991.98px) { &__img { max-width: 420px; } }
+  @media (max-width: 767.98px) { &__img { max-width: 320px; } }
+}
+
+// ---------- Check Your Inbox card (extends .so-forgot-card) ----------
+.so-verify-card {
+  padding: 24px 32px 32px;
+  text-align: center;
+
+  &__art { display: block; width: 156px; height: auto; margin: 0 auto 14px; }
+  &__title {
+    margin: 0 0 0.75rem;
+    font-family: var(--so-font-display);
+    font-size: 2.3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    color: $so-home-ink;
+  }
+  &__text { margin: 0 0 0.75rem; font-size: 1.15rem; line-height: 1.5; color: $so-home-ink; }
+  &__instructions { max-width: 24rem; margin: 18px auto 24px; }
+
+  // Registered email (read-only, never an input).
+  &__email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: $so-verify-email-bg;
+    font-size: 1.12rem;
+    color: $so-home-ink;
+  }
+  &__email-icon { flex-shrink: 0; color: $so-home-accent; }
+  &__email-value { min-width: 0; overflow-wrap: anywhere; }
+
+  &__open { font-size: 1.25rem; }
+  &__hint { margin: 0.6rem 0 0; font-size: 0.92rem; }
+
+  &__resend { margin: 26px 0 0; font-size: 1.05rem; color: $so-home-ink; }
+  &__resend-link {
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    font-weight: 700;
+    color: $so-home-accent;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    &:hover { color: $so-cyan-deep; }
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+    &:disabled { opacity: 0.6; cursor: not-allowed; text-decoration: none; }
+  }
+  &__sent { margin: 0.9rem 0 0; font-size: 0.98rem; color: $so-success; }
+
+  .so-alert { margin: 1rem 0 0; text-align: left; }
+  .so-auth__info--cooldown { margin-top: 0.9rem; text-align: left; }
+
+  @media (max-width: 767.98px) {
+    padding: 22px 18px 26px;
+    &__art { width: 124px; }
+    &__title { font-size: 1.75rem; }
+    &__text { font-size: 1rem; }
+    &__email { font-size: 1rem; padding: 10px 14px; }
+    &__open { font-size: 1.08rem; }
+    &__resend { font-size: 0.98rem; }
+  }
+}

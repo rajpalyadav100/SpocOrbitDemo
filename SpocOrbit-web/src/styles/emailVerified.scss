@@ -1,0 +1,234 @@
+@use 'tokens' as *;
+
+// =============================================================
+// AUTH-002: Email Verification Success page (/email-verified).
+// Builds on FE-AUTH-FP-001 (.so-forgot-hero__accent, .so-forgot-help) and the public styles (.so-home-btn, .so-mkt-cta).
+// Only page-specific pieces live here. Breakpoints: <992 tablet, <768 mobile (stacked), <576 small.
+// =============================================================
+
+// Sampled from the approved reference (30_SpocOrbit Account Verified Success Page.png).
+$so-verified-hero-bg:
+  radial-gradient(ellipse at 50% 12%, rgba(236, 226, 253, 0.85) 0, rgba(236, 226, 253, 0) 46%),
+  linear-gradient(180deg, #fcfaff 0%, #ffffff 100%);
+$so-verified-panel-border: #eee6fc;
+$so-verified-panel-shadow: 0 10px 30px rgba(76, 29, 149, 0.08);
+$so-verified-divider: #e2d3fc;
+$so-verified-tile-bg: #f1eafe;
+$so-verified-card-border: #ece3fd;
+$so-verified-card-shadow: 0 12px 32px rgba(76, 29, 149, 0.07);
+$so-verified-check: #22a447;
+$so-verified-btn-gradient: linear-gradient(90deg, #6a0cf0 0%, #7c1cfb 55%, #5d0bd6 100%);
+
+// ---------- Hero: illustration, heading, copy, details panel, dashboard button ----------
+.so-verified-hero {
+  padding: 28px 0 20px;
+  background: $so-verified-hero-bg;
+  text-align: center;
+
+  &__img { display: block; width: 100%; max-width: 752px; height: auto; margin: 0 auto; }
+
+  &__title {
+    margin: 6px 0 0.6rem;
+    font-family: var(--so-font-display);
+    font-size: clamp(2.1rem, 1.1rem + 3.6vw, 4.1rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    color: $so-home-ink;
+  }
+  &__description { margin: 0 auto 34px; font-size: 1.45rem; line-height: 1.4; color: $so-home-ink; }
+  &__line { display: block; }
+
+  &__cta {
+    min-width: 340px;
+    min-height: 58px;
+    margin-top: 26px;
+    border: 0;
+    border-radius: 12px;
+    background: $so-verified-btn-gradient;
+    font-size: 1.35rem;
+    font-weight: 700;
+    gap: 1.6rem;
+    box-shadow: 0 10px 24px rgba(116, 16, 251, 0.3);
+  }
+
+  &__state {
+    display: grid;
+    justify-items: center;
+    gap: 16px;
+    max-width: 34rem;
+    margin: 8px auto 0;
+    font-size: 1.1rem;
+    color: $so-home-body;
+    .so-alert { width: 100%; margin: 0; text-align: left; }
+  }
+
+  @media (max-width: 991.98px) {
+    &__img { max-width: 600px; }
+    &__description { font-size: 1.25rem; }
+  }
+  @media (max-width: 767.98px) {
+    padding: 20px 0 12px;
+    &__img { max-width: 420px; }
+    &__description { margin-bottom: 24px; font-size: 1.05rem; }
+    &__cta { width: 100%; min-width: 0; min-height: 54px; font-size: 1.15rem; gap: 1rem; }
+  }
+}
+
+// ---------- Verified Email | Account Status | Verified On ----------
+.so-verified-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 22px 8px;
+  border: 1px solid $so-verified-panel-border;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: $so-verified-panel-shadow;
+  text-align: left;
+
+  &__item {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: 'icon label' 'icon value';
+    align-items: center;
+    column-gap: 18px;
+    row-gap: 4px;
+    padding: 4px 36px;
+    & + & { border-left: 1px solid $so-verified-divider; }
+  }
+  &__term { display: contents; }
+  &__icon {
+    grid-area: icon;
+    display: grid;
+    place-items: center;
+    color: $so-home-accent;
+
+    &--tile { width: 60px; height: 60px; border-radius: 12px; background: $so-verified-tile-bg; }
+    &--plain { width: 60px; height: 60px; }
+    &--active { width: 42px; height: 42px; border-radius: 50%; background: $so-verified-check; color: #fff; }
+    &--warning { width: 42px; height: 42px; border-radius: 50%; background: #fff4dc; color: $so-warning; }
+  }
+  &__label {
+    grid-area: label;
+    align-self: end;
+    font-family: var(--so-font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: $so-home-ink;
+  }
+  &__value {
+    grid-area: value;
+    align-self: start;
+    margin: 0;
+    font-size: 1.08rem;
+    color: $so-home-ink;
+    &--email { overflow-wrap: anywhere; }
+  }
+
+  @media (max-width: 991.98px) {
+    &__item { padding: 4px 18px; column-gap: 12px; }
+    &__icon--tile, &__icon--plain { width: 48px; height: 48px; }
+    &__label { font-size: 1.05rem; }
+    &__value { font-size: 0.98rem; }
+  }
+  @media (max-width: 767.98px) {
+    grid-template-columns: 1fr;
+    padding: 6px 18px;
+    &__item {
+      padding: 16px 0;
+      & + & { border-left: 0; border-top: 1px solid $so-verified-divider; }
+    }
+  }
+}
+
+// ---------- What's Next? ----------
+.so-verified-next {
+  padding: 48px 0 26px;
+  text-align: center;
+
+  &__title {
+    margin: 0 0 0.4rem;
+    font-family: var(--so-font-display);
+    font-size: clamp(1.8rem, 1.2rem + 1.6vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: $so-home-ink;
+  }
+  &__description { margin: 0 0 30px; font-size: 1.2rem; color: $so-home-ink; }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  &__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 14px 24px 22px;
+    border: 1px solid $so-verified-card-border;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: $so-verified-card-shadow;
+  }
+  &__icon {
+    display: grid;
+    place-items: center;
+    width: 70px;
+    height: 70px;
+    margin-bottom: 14px;
+    border-radius: 14px;
+    background: $so-verified-tile-bg;
+    color: $so-home-accent;
+  }
+  &__card-title {
+    margin: 0 0 0.5rem;
+    font-family: var(--so-font-display);
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: $so-home-ink;
+  }
+  &__card-text { flex: 1 1 auto; max-width: 17rem; margin: 0 0 18px; font-size: 1.05rem; line-height: 1.45; color: $so-home-ink; }
+  &__btn {
+    min-width: 192px;
+    min-height: 40px;
+    gap: 1.2rem;
+    border-width: 2px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: $so-home-ink;
+  }
+
+  @media (max-width: 991.98px) {
+    &__grid { gap: 16px; }
+    &__card { padding: 14px 16px 20px; }
+    &__card-title { font-size: 1.2rem; }
+  }
+  @media (max-width: 767.98px) {
+    padding: 36px 0 18px;
+    &__description { font-size: 1.02rem; margin-bottom: 22px; }
+    &__grid { grid-template-columns: 1fr; }
+    &__btn { width: 100%; max-width: 320px; }
+  }
+}
+
+// ---------- Need Help Getting Started? (two actions) ----------
+.so-verified .so-forgot-help {
+  &__actions { display: flex; flex-wrap: wrap; gap: 16px; flex-shrink: 0; }
+  &__cta { min-height: 48px; border-radius: 10px; font-size: 1rem; }
+
+  @media (max-width: 991.98px) {
+    flex-wrap: wrap;
+    &__actions { width: 100%; }
+  }
+  @media (max-width: 575.98px) {
+    &__actions { flex-direction: column; }
+    &__actions .so-forgot-help__cta { width: 100%; }
+  }
+}

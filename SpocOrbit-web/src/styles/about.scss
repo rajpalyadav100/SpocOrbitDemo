@@ -1,0 +1,237 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-ABOUT-001: public About SpocOrbit page (/about).
+// Builds on the FE-HOME-001 / FE-MKT-* / FE-PRICE-001 public styles (.so-home-hero, .so-home-stats, .so-mkt-card,
+// .so-mkt-preview, .so-pricing-laptop, .so-mkt-cta). Only About-specific pieces live here.
+// Desktop sizes follow the approved reference scaled to the 1200px container.
+// Breakpoints: <1200 compact, <992 tablet, <768 mobile, <576 small.
+// =============================================================
+
+$so-about-frame-bg: linear-gradient(135deg, #efe5ff 0%, #d9c4fd 100%);  // pending-image slots
+$so-about-shape: linear-gradient(160deg, #ece0fe 0%, #dac6fd 100%);     // mission illustration backdrop
+
+// Compact vertical rhythm of the reference.
+.so-about .so-home-section { padding: 32px 0; }
+
+// ---------- Approved images (pending-asset slot keeps the layout) ----------
+.so-about-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  &--pending { width: 100%; background: $so-about-frame-bg; border-radius: 18px; }
+}
+
+// ---------- Hero ----------
+.so-about-hero {
+  padding: 24px 0 0;
+  overflow: hidden;
+
+  &__inner { grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr); gap: 24px; align-items: end; }
+  &__label { margin-bottom: 0.9rem; padding: 0.3rem 0.75rem; font-size: 0.8rem; }
+  &__title { font-size: 2.6rem; line-height: 1.14; margin-bottom: 1.2rem; }
+  &__line { display: block; }
+  &__description { font-size: 1.02rem; max-width: 470px; margin-bottom: 1.7rem; }
+  .so-home-hero__copy { align-self: center; padding-bottom: 32px; }
+  .so-home-hero__ctas .so-home-btn--lg { min-height: 50px; min-width: 196px; }
+
+  // The supplied image carries its own rounded lavender frame; keep its proportions and crop.
+  &__frame .so-about-img { width: 100%; }
+  &__frame .so-about-img--pending { border-radius: 120px 36px 0 0; }
+
+  @media (max-width: 1199.98px) { &__title { font-size: 2.35rem; } }
+  @media (max-width: 991.98px) {
+    &__inner { grid-template-columns: 1fr; }
+    .so-home-hero__copy { padding-bottom: 8px; }
+    &__visual { max-width: 640px; width: 100%; margin: 0 auto; }
+  }
+  @media (max-width: 767.98px) {
+    &__title { font-size: 2rem; }
+    &__line { display: inline; }
+  }
+}
+
+// ---------- Statistics: white row with vertical separators ----------
+.so-about .so-about-stats { padding: 18px 0 8px; }
+.so-about-stats {
+  .so-home-stats { background: #fff; box-shadow: none; border-radius: 0; padding: 18px 0; }
+  .so-home-stat + .so-home-stat { border-left: 1px solid $so-border; }
+  .so-home-stat__icon { line-height: 0; svg { width: 40px; height: 40px; stroke-width: 1.7; } path { fill: none; } }
+  .so-home-stat__value { font-size: 1.6rem; }
+  .so-home-stat__label { font-size: 0.95rem; color: $so-home-ink; }
+
+  @media (max-width: 991.98px) {
+    .so-home-stat:nth-child(odd) { border-left: 0; }
+  }
+  @media (max-width: 575.98px) {
+    .so-home-stats { padding: 12px 0; }
+    .so-home-stat + .so-home-stat { border-left: 0; }
+  }
+}
+
+// ---------- Mission & Vision ----------
+.so-about-mission {
+  scroll-margin-top: 88px; // clears the sticky public header when "Watch Our Story" scrolls here
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+    gap: 48px;
+    align-items: center;
+  }
+
+  &__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 44px; }
+  &__item { display: flex; align-items: flex-start; gap: 22px; }
+  &__icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 76px;
+    height: 76px;
+    border-radius: 16px;
+    background: $so-home-chip;
+    color: $so-home-accent;
+    box-shadow: 0 8px 20px rgba(116, 16, 251, 0.12);
+    svg { width: 38px; height: 38px; }
+  }
+  &__title { font-family: var(--so-font-display); font-size: 1.75rem; font-weight: 700; color: $so-home-ink; margin: 0 0 0.35rem; line-height: 1.2; }
+  &__description { font-size: 1.05rem; line-height: 1.5; color: $so-home-ink; margin: 0; }
+
+  @media (max-width: 991.98px) {
+    &__inner { grid-template-columns: 1fr; gap: 40px; }
+    &__visual { order: 2; }
+  }
+  @media (max-width: 767.98px) {
+    &__list { gap: 28px; }
+    &__icon { width: 56px; height: 56px; svg { width: 30px; height: 30px; } }
+    &__title { font-size: 1.35rem; }
+    &__description { font-size: 1rem; }
+  }
+}
+
+// Laptop "Website Health" illustration (decorative)
+.so-about-health {
+  position: relative;
+  padding: 40px 0 36px 0;
+
+  &__shape {
+    position: absolute;
+    inset: 0 0 4% 10%;
+    border-radius: 50% 40% 38% 56% / 58% 44% 52% 42%;
+    background: $so-about-shape;
+    opacity: 0.8;
+  }
+  &__laptop { position: relative; max-width: 540px; margin: 0 0 0 auto; padding-right: 28px; }
+  &__top { display: grid; grid-template-columns: auto 1fr; gap: 10px; margin-bottom: 10px; align-items: stretch; }
+  &__top .so-mkt-preview__card { display: flex; align-items: center; }
+  &__plant { position: absolute; left: 0; bottom: 18px; width: 96px; height: auto; }
+  &__leaf { fill: #4f8a5b; }
+  &__leaf--dark { fill: #2f6b3f; }
+  &__pot { fill: #f6f2fc; stroke: #ddd3f0; stroke-width: 1.5; }
+
+  .so-pricing-laptop__screen { background: #2a1458; }
+  .so-mkt-preview__frame { grid-template-columns: 116px 1fr; }
+  .so-mkt-preview__chart { width: 100%; height: auto; }
+  .so-pricing-laptop__base { margin: 0 -24px; }
+
+  @media (max-width: 991.98px) { &__laptop { margin: 0 auto; } }
+  @media (max-width: 575.98px) {
+    padding: 20px 0 12px;
+    &__plant { display: none; }
+    &__laptop { padding-right: 12px; padding-left: 12px; }
+    .so-mkt-preview__frame { grid-template-columns: 1fr; }
+    .so-mkt-preview__side { display: none; }
+  }
+}
+
+// ---------- Core values ----------
+.so-about-values {
+  .so-home-subheading { margin-bottom: 1.6rem; color: $so-home-ink; }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .so-mkt-card { text-align: center; padding: 22px 24px 26px; border-radius: 14px; }
+  .so-mkt-card__icon { margin: 0 auto 0.75rem; width: 54px; height: 54px; border-radius: 14px; svg { width: 30px; height: 30px; } }
+  .so-mkt-card__title { font-size: 1.3rem; }
+  .so-mkt-card__description { font-size: 0.98rem; color: $so-home-ink; }
+
+  @media (max-width: 991.98px) { &__grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 575.98px) { &__grid { grid-template-columns: 1fr; } }
+}
+
+// ---------- Team ----------
+.so-about-team {
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 0.34fr) minmax(0, 0.66fr);
+    gap: 48px;
+    align-items: center;
+  }
+  &__title {
+    font-family: var(--so-font-display);
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    color: $so-home-ink;
+    margin: 0 0 0.9rem;
+  }
+  &__line { display: block; }
+  &__description { font-size: 1.05rem; line-height: 1.5; color: $so-home-ink; margin: 0; }
+
+  // Each supplied portrait already carries its slanted lavender tile with transparent corners; neighbours overlap
+  // by the slant so the gaps match the reference.
+  &__portraits {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  &__tile { flex: 1 1 0; min-width: 0; }
+  &__tile + &__tile { margin-left: -4.4%; }
+  &__photo { width: 100%; }
+  &__photo.so-about-img--pending { width: 84%; margin: 0 auto; transform: skewX(-16deg); }
+
+  @media (max-width: 991.98px) {
+    &__inner { grid-template-columns: 1fr; gap: 32px; }
+    &__description { max-width: 600px; }
+  }
+  @media (max-width: 767.98px) {
+    &__title { font-size: 1.6rem; }
+    &__line { display: inline; }
+    &__portraits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    &__tile + &__tile { margin-left: 0; }
+  }
+}
+
+// ---------- Trusted by ----------
+.so-about-trusted {
+  &__title { font-size: 1.75rem; }
+  &__description { max-width: 600px; margin: 0.5rem auto 2.25rem; font-size: 1rem; color: $so-home-ink; }
+  &__logos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0 56px;
+
+    li { flex: 0 0 auto; display: flex; justify-content: center; }
+    .so-about-img { max-width: 160px; object-fit: contain; }
+    .so-about-img--pending { width: 130px; height: 32px; border-radius: 6px; opacity: 0.4; }
+  }
+
+  @media (max-width: 991.98px) { &__logos { justify-content: center; padding: 0; } }
+  @media (max-width: 767.98px) { &__title { font-size: 1.45rem; } }
+}
+
+// ---------- Final CTA: compact banner of the reference ----------
+.so-about .so-mkt-cta { padding-top: 22px; padding-bottom: 22px; }

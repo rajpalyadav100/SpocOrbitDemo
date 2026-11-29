@@ -1,0 +1,340 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-PRICE-001: public Pricing & Plans page (/pricing).
+// Builds on the FE-HOME-001 / FE-MKT-* public styles (.so-home-hero, .so-mkt-hero, .so-mkt-preview, .so-home-btn,
+// .so-home-heading, .so-mkt-cta). Only pricing-specific pieces live here.
+// Breakpoints: <1200 compact, <992 tablet, <768 mobile, <576 small.
+// =============================================================
+
+$so-pricing-card-shadow: 0 8px 24px rgba(34, 9, 79, 0.07);
+$so-pricing-popular-tint: #fbf8ff;
+$so-pricing-column-tint: #f8f3ff;
+$so-pricing-head-tint: #f1eafe;
+$so-pricing-laptop: #24124a;
+
+// ---------- Hero ----------
+.so-pricing-hero {
+  padding: 32px 0 48px;
+
+  &__label { font-size: 0.9rem; padding: 0.3rem 0.95rem 0.3rem 0.35rem; box-shadow: none; background: $so-home-chip; }
+  &__title { font-size: 2.6rem; }
+  &__trust {
+    font-size: 0.9rem;
+    color: $so-home-ink;
+    font-weight: 500;
+  }
+  &__tick { color: #fff; fill: $so-home-tick; flex-shrink: 0; }
+
+  @media (max-width: 1199.98px) { &__title { font-size: 2.3rem; } }
+  @media (max-width: 767.98px) { &__title { font-size: 1.95rem; } }
+}
+
+// Laptop around the shared dashboard frame.
+.so-pricing-laptop {
+  max-width: 560px;
+  margin-left: auto;
+
+  &__screen {
+    padding: 10px 10px 12px;
+    border-radius: 18px 18px 6px 6px;
+    background: $so-pricing-laptop;
+    box-shadow: 0 30px 60px rgba(34, 9, 79, 0.22);
+    .so-mkt-preview__frame { border-radius: 8px; box-shadow: none; border: 0; }
+  }
+  &__base {
+    height: 14px;
+    margin: 0 -28px;
+    border-radius: 0 0 18px 18px;
+    background: linear-gradient(180deg, #d9c8fb 0%, #a98bf0 100%);
+    box-shadow: 0 10px 18px rgba(116, 16, 251, 0.18);
+  }
+
+  @media (max-width: 991.98px) { margin: 0 auto; &__base { margin: 0 -12px; } }
+}
+
+.so-pricing-preview__chart-card { padding: 8px 10px 4px; margin-bottom: 10px; }
+.so-pricing-preview__stats .so-mkt-preview__stat-value small { font-size: 0.6em; font-weight: 600; }
+
+// ---------- Choose Your Plan ----------
+.so-pricing-plans {
+  padding-top: 40px;
+  &__subtitle { margin-bottom: 1.25rem; }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  @media (max-width: 991.98px) { &__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 575.98px) { &__grid { grid-template-columns: 1fr; } }
+}
+
+// Monthly / Yearly switch.
+.so-pricing-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 1.75rem;
+
+  &__group {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid $so-border;
+    box-shadow: $so-shadow-sm;
+  }
+  &__option {
+    min-width: 92px;
+    min-height: 34px;
+    padding: 0 1.2rem;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    font-family: var(--so-font-display);
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: $so-home-ink;
+    cursor: pointer;
+    &.is-active {
+      background: linear-gradient(180deg, #7a17fb 0%, #5d0bd6 100%);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(116, 16, 251, 0.28);
+    }
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+  }
+  &__badge {
+    margin: 0 4px 0 2px;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    background: $so-home-tick;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  // Decorative strokes either side of the switch.
+  &__spark {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 6px;
+    i { display: block; width: 14px; height: 2px; border-radius: 2px; background: $so-home-accent; }
+    &--left i:nth-child(1) { transform: rotate(25deg); }
+    &--left i:nth-child(3) { transform: rotate(-25deg); }
+    &--right i:nth-child(1) { transform: rotate(-25deg); }
+    &--right i:nth-child(3) { transform: rotate(25deg); }
+  }
+
+  &__note {
+    flex-basis: 100%;
+    margin: 0;
+    min-height: 1.2em;
+    text-align: center;
+    font-size: 0.85rem;
+    color: $so-home-body;
+    &:empty { min-height: 0; }
+  }
+
+  @media (max-width: 399.98px) { &__spark { display: none; } &__option { min-width: 0; padding: 0 0.9rem; } }
+}
+
+// Plan card.
+.so-pricing-plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 20px 20px;
+  background: #fff;
+  border: 1px solid $so-border;
+  border-radius: 14px;
+  box-shadow: $so-pricing-card-shadow;
+
+  &--popular {
+    border: 2px solid rgba(116, 16, 251, 0.55);
+    background: $so-pricing-popular-tint;
+    box-shadow: 0 12px 30px rgba(116, 16, 251, 0.16);
+  }
+
+  &__badge {
+    position: absolute;
+    top: -2px;
+    right: 14px;
+    padding: 0.28rem 0.65rem;
+    border-radius: 0 0 8px 8px;
+    background: linear-gradient(180deg, #7a17fb 0%, #5d0bd6 100%);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+
+  &__head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 1rem; }
+  &__icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+    background: $so-home-chip;
+    color: $so-home-accent;
+  }
+  &__name { font-family: var(--so-font-display); font-size: 1.15rem; font-weight: 700; color: $so-home-ink; margin: 0 0 0.2rem; }
+  &__description { margin: 0; font-size: 0.84rem; line-height: 1.4; color: $so-home-body; min-height: 2.8em; }
+
+  &__price { margin: 0 0 1rem; color: $so-home-ink; }
+  &__amount { font-family: var(--so-font-display); font-size: 2.15rem; font-weight: 700; letter-spacing: -0.02em; }
+  &__period { font-size: 1rem; color: $so-home-body; }
+
+  &__features {
+    list-style: none;
+    margin: 0 0 1.4rem;
+    padding: 0;
+    li { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.88rem; color: $so-home-ink; line-height: 1.35; }
+    li + li { margin-top: 0.6rem; }
+  }
+  &__tick { color: $so-home-accent; flex-shrink: 0; margin-top: 1px; }
+
+  &__cta { margin-top: auto; min-height: 42px; }
+}
+
+// ---------- Compare Plans & Features ----------
+.so-pricing-compare {
+  &__title { margin-bottom: 1.25rem; font-size: 1.6rem; }
+
+  &__scroll {
+    overflow-x: auto;
+    border: 1px solid $so-border;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: $so-pricing-card-shadow;
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+  }
+
+  &__table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 0.92rem;
+    color: $so-home-ink;
+
+    th, td { padding: 0.6rem 1rem; border-bottom: 1px solid $so-border-2; text-align: center; }
+    tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+
+    thead th {
+      background: $so-pricing-head-tint;
+      font-family: var(--so-font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.75rem 1rem;
+    }
+    thead th:first-child { text-align: left; padding-left: 1.4rem; }
+    thead th.is-popular {
+      background: linear-gradient(180deg, #8a2ff8 0%, #6a12e6 100%);
+      color: #fff;
+      border-radius: 10px 10px 0 0;
+    }
+
+    tbody th { text-align: left; font-weight: 500; padding-left: 1.4rem; }
+    td + td, th + td { border-left: 1px solid $so-border-2; }
+    td.is-popular { background: $so-pricing-column-tint; border-left: 1px solid rgba(116, 16, 251, 0.25); border-right: 1px solid rgba(116, 16, 251, 0.25); }
+    tbody tr:last-child td.is-popular { border-bottom: 1px solid rgba(116, 16, 251, 0.25); }
+
+    // Sticky feature column while scrolling horizontally.
+    th:first-child { position: sticky; left: 0; z-index: 1; background: #fff; }
+    thead th:first-child { background: $so-pricing-head-tint; }
+  }
+
+  &__feature { display: inline-flex; align-items: center; gap: 0.75rem; white-space: nowrap; }
+  &__icon { color: $so-home-accent; flex-shrink: 0; }
+  &__check { color: $so-home-tick; vertical-align: middle; }
+  &__dash { color: $so-text-muted; }
+
+  @media (max-width: 767.98px) {
+    &__title { font-size: 1.4rem; }
+    &__table { font-size: 0.85rem; th, td { padding: 0.55rem 0.75rem; } }
+  }
+}
+
+// ---------- FAQ ----------
+.so-pricing-faq {
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 48px;
+    align-items: start;
+  }
+
+  &__intro { display: flex; align-items: flex-start; gap: 20px; }
+  &__art { flex-shrink: 0; }
+  &__art-bubble { fill: $so-home-chip; }
+  &__art-back { fill: #ddccfd; }
+  &__art-dot { fill: $so-home-accent; }
+  &__art-mark { fill: $so-home-accent; font-family: var(--so-font-display); font-size: 42px; font-weight: 700; }
+
+  &__title {
+    font-family: var(--so-font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: $so-home-ink;
+    margin: 0.25rem 0 0.9rem;
+  }
+  &__description { color: $so-home-body; font-size: 0.95rem; margin: 0 0 1.3rem; }
+  &__all { min-height: 40px; }
+
+  &__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  &__item {
+    background: #fff;
+    border: 1px solid $so-border;
+    border-radius: 10px;
+    box-shadow: $so-shadow-sm;
+  }
+  &__question { margin: 0; font-size: inherit; }
+  &__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    padding: 0.85rem 1.25rem;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    font-family: var(--so-font-display);
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: $so-home-ink;
+    text-align: left;
+    cursor: pointer;
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+  }
+  &__sign { color: $so-home-ink; flex-shrink: 0; }
+  &__item.is-open &__sign { color: $so-home-accent; }
+  &__answer {
+    padding: 0 1.25rem 1rem;
+    p { margin: 0; color: $so-home-body; font-size: 0.9rem; line-height: 1.55; }
+  }
+
+  @media (max-width: 991.98px) { &__inner { grid-template-columns: 1fr; gap: 28px; } }
+  @media (max-width: 575.98px) {
+    &__intro { flex-direction: column; gap: 12px; }
+    &__title { font-size: 1.6rem; br { display: none; } }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .so-pricing-toggle__option { transition: none; }
+}

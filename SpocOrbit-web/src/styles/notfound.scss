@@ -1,0 +1,172 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-404-001: branded 404 / Page Not Found (application-wide `*` route, inside PublicLayout).
+// Reuses .so-home-btn and the final CTA (.so-home-cta / .so-mkt-cta / .so-mkt-cta--art); only 404-specific pieces live here.
+// Desktop sizes are measured from the 1024 px reference. Breakpoints: <1200 compact, <992 tablet, <768 mobile, <576 small.
+// =============================================================
+
+$so-404-page-bg:      #fcfbfe;  // sampled page wash (the cropped art is feathered into it)
+$so-404-card-border:  #ece4fb;
+$so-404-card-bg:      linear-gradient(180deg, #ffffff 0%, #faf7ff 100%);
+$so-404-card-shadow:  0 6px 18px rgba(34, 9, 79, 0.06);
+$so-404-arrow-border: #c9b2fb;
+$so-404-btn-border:   #8f4cfb;
+
+.so-404 {
+  background: $so-404-page-bg;
+
+  // ---------- Hero ----------
+  .so-404-hero {
+    padding: 8px 0 0;
+    text-align: center;
+
+    &__art {
+      display: block;
+      width: 100%;
+      max-width: 784px;
+      height: auto;
+      margin: 0 auto;
+    }
+    &__title {
+      margin: 14px 0 0;
+      font-family: var(--so-font-display);
+      font-size: 4.5rem;          // ~72px
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: $so-home-ink;
+    }
+    &__description {
+      margin: 18px auto 0;
+      max-width: 760px;
+      font-size: 1.4rem;          // ~22px
+      line-height: 1.4;
+      color: $so-home-ink;
+    }
+  }
+
+  // ---------- Quick navigation cards ----------
+  .so-404-nav { padding: 52px 0 0; }
+
+  .so-404-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 942px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+
+    > li { display: flex; }
+  }
+
+  .so-404-card {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    min-height: 222px;
+    padding: 18px 16px 18px;
+    border: 1px solid $so-404-card-border;
+    border-radius: 14px;
+    background: $so-404-card-bg;
+    box-shadow: $so-404-card-shadow;
+    color: $so-home-ink;
+    text-align: center;
+    text-decoration: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+
+    &:hover { border-color: $so-404-arrow-border; box-shadow: $so-shadow-md; transform: translateY(-2px); color: $so-home-ink; }
+    &:hover .so-404-card__arrow { background: $so-home-chip; }
+    &:focus-visible { outline: 3px solid $so-home-accent; outline-offset: 3px; }
+
+    &__icon { display: grid; place-items: center; height: 52px; color: $so-home-accent; }
+    &__title {
+      margin: 14px 0 0;
+      font-family: var(--so-font-display);
+      font-size: 1.4rem;          // ~22px
+      font-weight: 700;
+      line-height: 1.2;
+      color: $so-home-ink;
+    }
+    &__description {
+      margin: 10px 0 0;
+      max-width: 190px;
+      font-size: 1rem;
+      line-height: 1.45;
+      color: $so-home-body;
+    }
+    &__arrow {
+      display: inline-grid;
+      place-items: center;
+      width: 46px;
+      height: 32px;
+      margin-top: auto;
+      border: 1.5px solid $so-404-arrow-border;
+      border-radius: 16px;
+      background: #fff;
+      color: $so-home-accent;
+      transition: background-color 0.15s ease;
+    }
+  }
+
+  // ---------- Primary actions ----------
+  .so-404-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 45px;
+  }
+  .so-404-actions__btn {
+    min-width: 290px;
+    min-height: 62px;
+    padding: 0 1.75rem;
+    gap: 0.9rem;
+    border-radius: 10px;
+    font-size: 1.3rem;            // ~21px
+    font-weight: 700;
+
+    &:focus-visible { outline: 3px solid $so-home-accent; outline-offset: 3px; box-shadow: none; }
+  }
+  .so-home-btn--outline.so-404-actions__btn { min-width: 305px; border-color: $so-404-btn-border; color: $so-home-ink; svg { color: $so-home-accent; } }
+
+  // ---------- Final CTA (rocket, divider, copy, button, growth art) ----------
+  .so-home-section--tight { padding: 84px 0 36px; }
+  .so-mkt-cta { gap: 1.5rem; padding: 18px 160px 18px 40px; border-radius: 14px; }
+  .so-mkt-cta__icon { padding-right: 1.5rem; border-right: 1px solid rgba(255, 255, 255, 0.35); }
+  .so-home-cta__title { font-size: 1.75rem; margin-bottom: 0.2rem; }
+  .so-home-cta__description { font-size: 1rem; }
+  .so-mkt-cta .so-home-btn--lg { min-width: 188px; min-height: 46px; font-weight: 700; }
+
+  // ---------- Responsive ----------
+  @media (max-width: 1199.98px) {
+    .so-404-hero__title { font-size: 4rem; }
+  }
+  @media (max-width: 991.98px) {
+    .so-404-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 620px; }
+    .so-404-card { min-height: 200px; }
+    .so-mkt-cta { padding-right: 28px; }
+  }
+  @media (max-width: 767.98px) {
+    .so-404-hero__title { font-size: clamp(2.25rem, 9vw, 3.25rem); }
+    .so-404-hero__description { font-size: 1.1rem; }
+    .so-404-nav { padding-top: 36px; }
+    .so-404-actions { flex-direction: column; align-items: stretch; gap: 14px; margin-top: 32px; }
+    .so-404-actions__btn,
+    .so-home-btn--outline.so-404-actions__btn { min-width: 0; width: 100%; min-height: 54px; font-size: 1.1rem; }
+    .so-home-section--tight { padding-top: 48px; }
+    .so-mkt-cta { padding: 22px 20px; }
+    .so-mkt-cta__icon { padding-right: 0; border-right: 0; }
+  }
+  @media (max-width: 575.98px) {
+    .so-404-cards { grid-template-columns: 1fr; max-width: 360px; }
+    .so-404-card { min-height: 0; }
+    .so-404-card__arrow { margin-top: 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .so-404-card { transition: none; }
+    .so-404-card:hover { transform: none; }
+  }
+}

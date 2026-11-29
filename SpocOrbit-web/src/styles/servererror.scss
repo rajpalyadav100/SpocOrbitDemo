@@ -1,0 +1,202 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-500-001: branded 500 Server Error page (/server-error, and in place via the route error boundaries).
+// Builds on the FE-HOME-001 / FE-MKT-* public styles (.so-public-container, .so-home-btn, .so-mkt-cta).
+// Sizes are measured on the approved 1024px reference and scaled ×1.17 (1200px container), like FE-HELP-001.
+// Breakpoints: <992 tablet (2×2 cards), <768 mobile type scale, <576 small (1 column, stacked buttons).
+// =============================================================
+
+$so-500-card-border: #ece4fb;
+$so-500-card-bg: linear-gradient(180deg, #ffffff 0%, #fcfaff 100%);
+$so-500-card-shadow: 0 4px 16px rgba(34, 9, 79, 0.07);
+$so-500-card-shadow-hover: 0 10px 24px rgba(34, 9, 79, 0.11);
+$so-500-pill-border: #c9b0fb;
+
+@mixin so-500-focus { outline: none; box-shadow: $so-focus; }
+
+.so-500 { background: #fff; }
+
+// ---------- Hero: illustration, heading, messages ----------
+.so-500-hero {
+  padding: 40px 0 8px;
+  text-align: center;
+
+  &__art {
+    display: block;
+    width: 100%;
+    max-width: 880px;
+    height: auto;
+    margin: 0 auto;
+  }
+  &__title {
+    margin: 4px 0 0;
+    font-family: var(--so-font-display);
+    font-size: 4.6rem;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: $so-home-ink;
+  }
+  &__description {
+    margin: 22px 0 0;
+    font-family: var(--so-font-display);
+    font-size: 1.95rem;
+    font-weight: 500;
+    line-height: 1.3;
+    color: $so-home-ink;
+  }
+  &__support {
+    margin: 22px 0 0;
+    font-size: 1.4rem;
+    line-height: 1.5;
+    color: $so-home-body;
+  }
+
+  @media (max-width: 767.98px) {
+    padding-top: 24px;
+    &__title { font-size: 2.9rem; }
+    &__description { margin-top: 14px; font-size: 1.35rem; }
+    &__support { margin-top: 14px; font-size: 1.05rem; }
+    &__support br { display: none; }
+  }
+}
+
+// ---------- Quick navigation cards ----------
+.so-500-nav { padding: 56px 0 0; }
+
+.so-500-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @media (max-width: 991.98px) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 575.98px) { grid-template-columns: 1fr; gap: 16px; }
+}
+
+.so-500-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  min-height: 262px;
+  padding: 24px 20px 26px;
+  text-align: center;
+  background: $so-500-card-bg;
+  border: 1px solid $so-500-card-border;
+  border-radius: 14px;
+  box-shadow: $so-500-card-shadow;
+  transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+
+  &:hover { box-shadow: $so-500-card-shadow-hover; border-color: $so-500-pill-border; transform: translateY(-2px); }
+  &:focus-within { border-color: $so-home-accent; }
+
+  &__icon { display: grid; place-items: center; height: 60px; color: $so-home-accent; }
+  &__title {
+    margin: 12px 0 0;
+    font-family: var(--so-font-display);
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: $so-home-ink;
+  }
+  &__description {
+    margin: 8px 0 18px; // the pill below uses margin-top: auto to sit on the card's bottom edge
+    max-width: 230px;
+    font-size: 1.02rem;
+    line-height: 1.45;
+    color: $so-home-body;
+  }
+
+  // The arrow pill is the card's real control; its ::after stretches the hit area over the whole card.
+  &__arrow {
+    display: inline-grid;
+    place-items: center;
+    width: 56px;
+    height: 36px;
+    margin-top: auto;
+    padding: 0;
+    border: 1.5px solid $so-500-pill-border;
+    border-radius: 999px;
+    background: #fff;
+    color: $so-home-accent;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+
+    &::after { content: ''; position: absolute; inset: 0; border-radius: 14px; }
+    &:focus-visible { @include so-500-focus; }
+    &:disabled { cursor: progress; opacity: 0.7; }
+  }
+  &:hover &__arrow { background: $so-home-chip; border-color: $so-home-accent; }
+
+  @media (max-width: 575.98px) { min-height: 0; }
+}
+
+// ---------- Primary actions ----------
+.so-500-actions {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 56px;
+
+  &__btn {
+    min-width: 345px;
+    min-height: 76px;
+    border-width: 2px;
+    border-radius: 10px;
+    font-size: 1.45rem;
+    font-weight: 700;
+    gap: 0.85rem;
+
+    &.so-home-btn--outline { color: $so-home-ink; svg { color: $so-home-accent; } }
+    &:disabled { cursor: progress; opacity: 0.8; transform: none; }
+  }
+
+  &__status {
+    min-height: 1.5em;
+    margin: 16px 0 0;
+    text-align: center;
+    font-weight: 600;
+    color: $so-home-body;
+  }
+
+  @media (max-width: 767.98px) {
+    margin-top: 36px;
+    &__btn { min-width: 0; flex: 1 1 0; min-height: 60px; font-size: 1.15rem; }
+  }
+  @media (max-width: 575.98px) {
+    flex-direction: column;
+    gap: 14px;
+    &__btn { width: 100%; flex: none; }
+  }
+}
+
+.so-500-spin { animation: so-500-spin 0.9s linear infinite; }
+@keyframes so-500-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .so-500-spin { animation: none; } }
+
+// ---------- Final CTA: cloud-check icon + divider (rest is .so-mkt-cta) ----------
+.so-500--public .so-home-section--tight { padding: 48px 0 56px; }
+.so-500 .so-mkt-cta__icon { display: flex; align-items: center; gap: 26px; }
+.so-500-cta__divider {
+  display: block;
+  width: 1px;
+  height: 64px;
+  background: rgba(255, 255, 255, 0.55);
+  @media (max-width: 767.98px) { display: none; }
+}
+
+// ---------- In-app variant (inside AppShell): no marketing chrome, no CTA ----------
+.so-500--app {
+  background: transparent;
+  padding-bottom: 32px;
+  .so-500-hero { padding-top: 8px; }
+  .so-500-hero__art { max-width: 640px; }
+  .so-500-hero__title { font-size: 3.4rem; }
+  .so-500-nav { padding-top: 40px; }
+  @media (max-width: 767.98px) { .so-500-hero__title { font-size: 2.5rem; } }
+}

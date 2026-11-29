@@ -1,0 +1,269 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-MNT-001: branded maintenance page (/maintenance).
+// Builds on the FE-HOME-001 / FE-MKT-* public styles (.so-public-container, .so-home-btn, .so-home-cta.so-mkt-cta).
+// Sizes are measured on the approved 1024px reference and scaled ×1.17 (1200px container), like FE-500-001.
+// Breakpoints: <992 tablet (cards and columns stack), <768 mobile type scale, <576 small (stacked buttons).
+// =============================================================
+
+$so-mnt-card-border: #ece4fb;
+$so-mnt-card-bg: linear-gradient(180deg, #ffffff 0%, #fcfaff 100%);
+$so-mnt-card-shadow: 0 4px 16px rgba(34, 9, 79, 0.07);
+$so-mnt-panel-bg: #f8f4ff;
+$so-mnt-separator: #d9c9fb;
+$so-mnt-accent-gradient: linear-gradient(90deg, $so-home-cta-from 0%, $so-home-accent 45%, $so-home-cta-to 100%);
+
+.so-mnt { background: #fff; }
+
+// ---------- Hero: illustration, heading, description ----------
+.so-mnt-hero {
+  padding: 28px 0 0;
+  text-align: center;
+
+  &__art {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 0 auto;
+  }
+  &__title {
+    margin: 22px 0 0;
+    font-family: var(--so-font-display);
+    font-size: 4.7rem;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: $so-home-ink;
+  }
+  &__accent {
+    background: $so-mnt-accent-gradient;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: $so-home-accent; // fallback when background-clip: text is unsupported
+  }
+  &__description {
+    max-width: 880px;
+    margin: 26px auto 0;
+    font-size: 1.6rem;
+    font-weight: 500;
+    line-height: 1.45;
+    color: $so-home-ink;
+  }
+
+  @media (max-width: 991.98px) {
+    &__title { font-size: 3.6rem; }
+    &__description { font-size: 1.35rem; }
+  }
+  @media (max-width: 767.98px) {
+    padding-top: 16px;
+    &__title { margin-top: 14px; font-size: clamp(2rem, 8vw, 2.8rem); }
+    &__description { margin-top: 14px; font-size: 1.1rem; }
+  }
+}
+
+// ---------- Maintenance information cards ----------
+.so-mnt-info {
+  padding: 46px 0 0;
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 54px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  &__card {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    min-height: 112px;
+    padding: 18px 28px;
+    background: $so-mnt-card-bg;
+    border: 1px solid $so-mnt-card-border;
+    border-radius: 14px;
+    box-shadow: $so-mnt-card-shadow;
+  }
+  &__icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 72px;
+    height: 72px;
+    border-radius: 12px;
+    background: $so-home-chip;
+    color: $so-home-accent;
+  }
+  &__title {
+    margin: 0;
+    font-family: var(--so-font-display);
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: $so-home-ink;
+  }
+  &__value {
+    margin: 6px 0 0;
+    font-size: 1.35rem;
+    line-height: 1.35;
+    color: $so-home-ink;
+  }
+
+  @media (max-width: 991.98px) {
+    &__list { grid-template-columns: 1fr; gap: 18px; }
+  }
+  @media (max-width: 767.98px) {
+    padding-top: 32px;
+    &__card { gap: 16px; min-height: 0; padding: 16px 18px; }
+    &__icon { width: 56px; height: 56px; svg { width: 34px; height: 34px; } }
+    &__title { font-size: 1.15rem; }
+    &__value { font-size: 1.05rem; }
+  }
+}
+
+// ---------- What's Happening ----------
+.so-mnt-happening {
+  padding: 44px 0 0;
+
+  &__panel {
+    padding: 22px 36px 34px;
+    text-align: center;
+    background: $so-mnt-panel-bg;
+    border: 1px solid $so-mnt-card-border;
+    border-radius: 20px;
+  }
+  &__title {
+    margin: 0;
+    font-family: var(--so-font-display);
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    color: $so-home-ink;
+  }
+  &__description {
+    margin: 10px 0 0;
+    font-size: 1.25rem;
+    color: $so-home-ink;
+  }
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 26px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  &__item {
+    position: relative;
+    padding: 0 22px;
+
+    // Vertical separators between columns (the reference's lines sit lower than the icons).
+    & + &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 64px;
+      bottom: 0;
+      width: 1px;
+      background: $so-mnt-separator;
+    }
+  }
+  &__icon { display: grid; place-items: center; height: 60px; color: $so-home-accent; }
+  &__item-title {
+    margin: 12px 0 0;
+    font-family: var(--so-font-display);
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: $so-home-ink;
+  }
+  &__item-text {
+    max-width: 260px;
+    margin: 6px auto 0;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    color: $so-home-body;
+  }
+
+  @media (max-width: 991.98px) {
+    &__list { grid-template-columns: 1fr; }
+    &__item {
+      padding: 22px 0;
+      & + &::before { top: 0; left: 15%; right: 15%; bottom: auto; width: auto; height: 1px; }
+    }
+  }
+  @media (max-width: 767.98px) {
+    padding-top: 32px;
+    &__panel { padding: 20px 16px 8px; }
+    &__title { font-size: 1.6rem; }
+    &__description { font-size: 1.05rem; }
+    &__item-title { font-size: 1.25rem; }
+    &__item-text { font-size: 1.02rem; }
+  }
+}
+
+// ---------- Primary actions ----------
+.so-mnt-actions {
+  padding: 35px 0 0;
+
+  &__row { display: flex; justify-content: center; gap: 54px; }
+  &__btn {
+    min-width: 445px;
+    min-height: 70px;
+    border-width: 2px;
+    border-radius: 10px;
+    font-size: 1.4rem;
+    font-weight: 700;
+    gap: 0.9rem;
+
+    &.so-home-btn--outline { color: $so-home-ink; svg { color: $so-home-accent; } }
+    &:disabled { cursor: progress; opacity: 0.8; transform: none; }
+  }
+  &__status {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    min-height: 1.5em;
+    margin-top: 16px;
+    text-align: center;
+  }
+  &__message { margin: 0; font-weight: 600; color: $so-home-body; }
+
+  @media (max-width: 991.98px) {
+    &__row { gap: 24px; }
+    &__btn { min-width: 0; flex: 1 1 0; }
+  }
+  @media (max-width: 767.98px) {
+    padding-top: 28px;
+    &__btn { min-height: 58px; font-size: 1.1rem; }
+  }
+  @media (max-width: 575.98px) {
+    &__row { flex-direction: column; gap: 14px; }
+    &__btn { width: 100%; flex: none; }
+  }
+}
+
+.so-mnt-spin { animation: so-mnt-spin 0.9s linear infinite; }
+@keyframes so-mnt-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .so-mnt-spin { animation: none; } }
+
+// ---------- Final CTA: chart icon + divider (rest is .so-mkt-cta) ----------
+.so-mnt .so-home-section--tight { padding: 42px 0 56px; }
+.so-mnt .so-mkt-cta { min-height: 112px; }
+.so-mnt .so-mkt-cta__icon { display: flex; align-items: center; gap: 26px; }
+.so-mnt-cta__divider {
+  display: block;
+  width: 1px;
+  height: 64px;
+  background: rgba(255, 255, 255, 0.55);
+  @media (max-width: 767.98px) { display: none; }
+}
+
+// ---------- Notify Me dialog ----------
+.so-mnt-dialog {
+  .so-mnt-dialog__intro { margin: 0.5rem 0 1rem; color: $so-home-body; }
+  .so-dialog__foot .so-home-btn { flex: 1 1 auto; }
+}

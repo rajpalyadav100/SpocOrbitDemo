@@ -1,0 +1,540 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-LEGAL-001: public Privacy Policy page (/privacy-policy).
+// Reuses the marketing hero (.so-mkt-hero) and final CTA (.so-mkt-cta); only the policy-specific pieces live here.
+// Desktop sizes are measured from the 1024 px reference. Breakpoints: <1200 compact, <992 single column + chip strip,
+// <768 mobile, <576 small.
+// =============================================================
+
+$so-policy-card-shadow: 0 6px 18px rgba(34, 9, 79, 0.06);
+$so-policy-header-h:    76px;   // sticky PublicHeader
+$so-policy-offset:      96px;   // header + gap; matches SECTION_SCROLL_OFFSET in useActiveSection.ts
+$so-policy-rule:        rgba(116, 16, 251, 0.18);
+
+.so-policy {
+  // ---------- Hero ----------
+  .so-policy-hero {
+    padding: 20px 0 6px;
+    // Reference: near-white on the left, deepening to lavender behind the illustration.
+    background:
+      radial-gradient(45% 90% at 78% 55%, rgba(138, 47, 248, 0.14), transparent 70%),
+      linear-gradient(90deg, #f8f5ff 0%, #f1eafe 50%, #e9defd 100%);
+  }
+  .so-mkt-hero__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: end; }
+  .so-mkt-hero__label {
+    gap: 0.4rem;
+    margin-bottom: 0.9rem;
+    padding: 0.2rem 0.7rem 0.2rem 0.3rem;
+    border-radius: 6px;
+    background: $so-home-chip;
+    box-shadow: none;
+    font-size: 0.9rem;
+  }
+  .so-mkt-hero__label-icon { width: 22px; height: 22px; background: transparent; color: $so-home-accent; }
+  .so-mkt-hero__title { font-size: 2.6rem; line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 0.8rem; }
+  .so-mkt-hero__description { max-width: 420px; margin-bottom: 1.1rem; font-size: 0.98rem; line-height: 1.45; color: $so-home-ink; }
+  .so-home-hero__copy { padding-bottom: 24px; }
+
+  // ---------- Final CTA ----------
+  .so-home-section--tight { padding: 8px 0 18px; }
+  .so-mkt-cta { gap: 1.2rem; padding: 14px 130px 14px 28px; border-radius: 12px; }
+  .so-home-cta__copy { min-width: 0; }
+  .so-mkt-cta__icon svg { width: 54px; height: 54px; }
+  .so-home-cta__title { font-size: 1.4rem; font-weight: 600; margin-bottom: 0.2rem; }
+  .so-home-cta__description { font-size: 0.88rem; }
+  .so-mkt-cta .so-home-btn--lg { min-width: 160px; min-height: 40px; padding: 0 1.2rem; font-size: 0.9rem; }
+  .so-mkt-cta__art { width: 100px; right: 18px; }
+
+  @media (max-width: 991.98px) {
+    .so-mkt-hero__inner { grid-template-columns: 1fr; gap: 20px; align-items: center; }
+    .so-home-hero__copy { padding-bottom: 0; }
+    .so-policy-hero { padding-bottom: 24px; }
+    .so-mkt-cta { padding-right: 28px; }
+  }
+  @media (max-width: 767.98px) {
+    .so-mkt-hero__title { font-size: 2.1rem; }
+    .so-mkt-cta { padding: 22px 20px; }
+  }
+}
+
+.so-policy-hero {
+  &__updated {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0;
+    font-size: 0.92rem;
+    color: $so-home-ink;
+  }
+  &__updated-icon { color: $so-home-accent; flex-shrink: 0; }
+  &__visual { display: flex; justify-content: flex-end; }
+
+  @media (max-width: 991.98px) { &__visual { justify-content: center; } }
+}
+
+// ---------- Hero illustration: one inline SVG traced from the reference (PrivacyHeroIllustration) ----------
+// Reference: ~45% of the content width, bottom-aligned with the hero so the shield sits on its lower edge.
+.so-policy-art {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin-left: auto;
+  overflow: visible;
+
+  @media (max-width: 991.98px) { margin: 0 auto; }
+}
+
+// ---------- Two-column body ----------
+.so-policy__layout {
+  display: grid;
+  grid-template-columns: clamp(243px, 25.5%, 300px) minmax(0, 1fr); // reference: aside ≈ 25.5% of the content width
+  gap: 22px;
+  align-items: start;
+  padding-top: 22px;
+  padding-bottom: 20px;
+  @media (max-width: 991.98px) { grid-template-columns: minmax(0, 1fr); gap: 14px; padding-top: 16px; }
+}
+
+.so-policy__aside {
+  position: sticky;
+  top: $so-policy-offset;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  // Below 992px the aside dissolves into the grid (nav, Privacy Queries, content — DOM order), so the chip strip
+  // sticks for the whole policy body, not just the aside.
+  @media (max-width: 991.98px) { position: static; display: contents; }
+}
+
+.so-policy__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+// ---------- On This Page ----------
+.so-policy-nav {
+  overflow: hidden;
+  background: #faf8ff;
+  border: 1px solid $so-border-2;
+  border-radius: 12px;
+  box-shadow: $so-policy-card-shadow;
+
+  // Reference: the title sits in a darker lavender band above the list.
+  &__title {
+    margin: 0;
+    padding: 14px 18px 12px;
+    background: #efe8fd;
+    border-bottom: 1px solid $so-border;
+    font-family: var(--so-font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: $so-home-ink;
+  }
+  &__list { list-style: none; margin: 0; padding: 10px; display: flex; flex-direction: column; gap: 2px; }
+  &__link {
+    display: flex;
+    gap: 0.35rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    line-height: 1.3;
+    white-space: nowrap;
+    color: $so-home-ink;
+    text-decoration: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+
+    &:hover { background: $so-home-chip; color: $so-home-ink; }
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+    &.is-active {
+      background: linear-gradient(180deg, #7a17fb 0%, #5d0bd6 100%);
+      color: #fff;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(116, 16, 251, 0.28);
+    }
+  }
+  &__num { flex-shrink: 0; }
+
+  // Chip strip: sticky under the header, horizontally scrollable, title kept for screen readers only.
+  @media (max-width: 991.98px) {
+    position: sticky;
+    top: $so-policy-header-h;
+    z-index: 5;
+    margin: 0 -24px; // full-bleed across the .so-public-container gutter (24px; 16px below 768px)
+    padding: 8px 24px;
+    border-radius: 0;
+    border-width: 1px 0;
+
+    &__title {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+    &__list {
+      flex-direction: row;
+      gap: 8px;
+      padding: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+      &::-webkit-scrollbar { display: none; }
+    }
+    &__link {
+      white-space: nowrap;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid $so-border;
+    }
+  }
+  @media (max-width: 767.98px) { top: 68px; margin: 0 -16px; padding: 8px 16px; } // PublicHeader min-height on mobile
+}
+
+// ---------- Privacy Queries? ----------
+.so-policy-queries {
+  padding: 16px 18px 18px;
+  background: #fff;
+  border: 1px solid $so-border-2;
+  border-radius: 12px;
+  box-shadow: $so-policy-card-shadow;
+
+  &__title {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 0 0.8rem;
+    font-family: var(--so-font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: $so-home-ink;
+    white-space: nowrap;
+  }
+  &__icon { color: $so-home-accent; flex-shrink: 0; }
+  &__text { margin: 0 0 1rem; font-size: 0.84rem; line-height: 1.45; color: $so-home-ink; }
+  &__email {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 42px;
+    padding: 0 0.8rem;
+    border: 1.5px solid $so-home-accent;
+    border-radius: 8px;
+    font-family: var(--so-font-display);
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: $so-home-ink;
+    text-decoration: none;
+    white-space: nowrap;
+    svg { color: $so-home-accent; flex-shrink: 0; }
+    &:hover { background: $so-home-chip; color: $so-home-ink; }
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+  }
+}
+
+// ---------- Policy cards ----------
+.so-policy-card {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr);
+  column-gap: 20px;
+  align-items: start;
+  padding: 8px 16px 9px 10px;
+  background: #fff;
+  border: 1px solid $so-border-2;
+  border-radius: 10px;
+  box-shadow: $so-policy-card-shadow;
+  scroll-margin-top: $so-policy-offset;
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    background: $so-home-chip;
+    color: $so-home-accent;
+    svg { width: 32px; height: 32px; stroke-width: 1.8; }
+  }
+  &__body { padding-top: 2px; min-width: 0; }
+  &__title {
+    margin: 0 0 0.1rem;
+    font-family: var(--so-font-display);
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: $so-home-ink;
+    &:focus { outline: none; }
+    &:focus-visible { box-shadow: $so-focus; border-radius: 4px; }
+  }
+  &__text { margin: 0; font-size: 0.8rem; line-height: 1.3; color: $so-home-ink; }
+  &__list {
+    list-style: none;
+    margin: 0.1rem 0 0;
+    padding: 0 0 0 6px;
+    li { display: flex; align-items: flex-start; gap: 0.7rem; font-size: 0.8rem; line-height: 1.3; color: $so-home-ink; }
+    li + li { margin-top: 0.05rem; }
+  }
+  &__tick {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 15px;
+    height: 15px;
+    margin-top: 2px;
+    border-radius: 50%;
+    background: $so-home-accent;
+    color: #fff;
+  }
+
+  // Leaves room for the sticky chip strip.
+  @media (max-width: 991.98px) { scroll-margin-top: 152px; }
+  @media (max-width: 575.98px) {
+    grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: 12px;
+    padding: 12px;
+    &__icon { width: 48px; height: 48px; svg { width: 26px; height: 26px; } }
+  }
+}
+
+// ---------- Contact row (section 11) ----------
+.so-policy-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  row-gap: 0.4rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+
+  &__item {
+    padding: 0 10px;
+    &:first-child { padding-left: 0; }
+    & + & { border-left: 1px solid $so-policy-rule; }
+  }
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.72rem;
+    font-weight: 500;
+    white-space: nowrap;
+    svg { width: 18px; height: 18px; }
+    color: $so-home-ink;
+    text-decoration: none;
+    &:hover { color: $so-home-accent; }
+    &:focus-visible { outline: none; box-shadow: $so-focus; border-radius: 4px; }
+  }
+  &__icon { color: $so-home-accent; flex-shrink: 0; }
+
+  @media (max-width: 767.98px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+    &__item { padding: 0; & + & { border-left: 0; } }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .so-policy-nav__link { transition: none; }
+}
+
+// =============================================================
+// FE-LEGAL-002: public Terms & Conditions page (/terms). Same layout as the Privacy Policy page (all .so-policy*
+// classes above); only the differences measured from the 1024 px Terms reference live here.
+// =============================================================
+
+// In-text references (§1 / §7 "Privacy Policy", §4 "Pricing page"): the reference shows them as body text, so they keep
+// the text colour and only reveal themselves on hover / keyboard focus.
+.so-policy-card__link {
+  color: inherit;
+  text-decoration: none;
+  &:hover { color: $so-home-accent; text-decoration: underline; text-underline-offset: 2px; }
+  &:focus-visible { outline: none; box-shadow: $so-focus; border-radius: 3px; }
+}
+
+.so-terms {
+  // 13 items in the same card height as the reference (≈ 31 px per row).
+  @media (min-width: 992px) {
+    .so-policy-nav__link { padding-top: 0.4rem; padding-bottom: 0.4rem; }
+  }
+
+  // "Questions About / These Terms?" wraps to two lines beside a larger headset icon.
+  .so-policy-queries__title {
+    align-items: flex-start;
+    gap: 0.7rem;
+    line-height: 1.15;
+    white-space: normal;
+  }
+  .so-policy-queries__icon { width: 36px; height: 36px; margin-top: 2px; }
+}
+
+// =============================================================
+// FE-LEGAL-003: public Cookie Policy page (/cookie-policy). Same layout as the Privacy / Terms pages (all .so-policy*
+// classes above); only the differences measured from the 1024 px Cookie Policy reference live here, plus the shared
+// cookie preference center (consent/CookiePreferenceCenter).
+// =============================================================
+
+// §3 bullets: bold lead label ("Essential Cookies:").
+.so-policy-card__lead { font-weight: 700; color: $so-home-ink; }
+// §5 closing paragraph below the provider cards.
+.so-policy-card__after { margin-top: 0.55rem; }
+
+// ---------- §5 provider cards: four across, logo + name, white cards with hairline border ----------
+.so-cookie-providers {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  list-style: none;
+  margin: 0.55rem 0 0;
+  padding: 0;
+
+  &__card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 50px;
+    padding: 6px 10px;
+    background: #fff;
+    border: 1px solid $so-border;
+    border-radius: 8px;
+    box-shadow: $so-policy-card-shadow;
+  }
+  &__logo { flex-shrink: 0; width: 28px; height: 28px; object-fit: contain; }
+  &__name {
+    font-family: var(--so-font-display);
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.15;
+    color: $so-home-ink;
+  }
+
+  @media (max-width: 767.98px) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.so-cookie {
+  // "Your Choices": larger cookie icon beside the title; Manage Cookies is a button with the outlined card styling.
+  .so-policy-queries__icon { width: 36px; height: 36px; }
+  .so-cookie-choices__btn {
+    width: 100%;
+    background: #fff;
+    cursor: pointer;
+  }
+}
+
+// ---------- Cookie preference center (Dialog) ----------
+.so-cookie-center {
+  max-width: 34rem;
+
+  &__intro { margin: 0.4rem 0 0.9rem; font-size: 0.88rem; color: $so-text-muted; }
+  &__list { list-style: none; margin: 0; padding: 0; }
+  &__row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 0;
+    & + & { border-top: 1px solid $so-border; }
+  }
+  &__name { display: block; font-weight: 600; color: $so-home-ink; cursor: pointer; }
+  &__desc { margin: 0.15rem 0 0; font-size: 0.8rem; line-height: 1.35; color: $so-text-muted; }
+  &__control { display: flex; align-items: center; gap: 0.6rem; }
+  &__always { font-size: 0.75rem; font-weight: 600; color: $so-home-accent; white-space: nowrap; }
+
+  // Switch drawn on the native checkbox (keeps keyboard and screen-reader behaviour).
+  &__switch {
+    appearance: none;
+    position: relative;
+    flex-shrink: 0;
+    width: 40px;
+    height: 22px;
+    margin: 0;
+    border-radius: 999px;
+    background: $so-border;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    &::after {
+      content: '';
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 1px 3px rgba(18, 8, 46, 0.25);
+      transition: transform 0.15s ease;
+    }
+    &:checked { background: $so-home-accent; }
+    &:checked::after { transform: translateX(18px); }
+    &:disabled { cursor: not-allowed; opacity: 0.6; }
+    &:focus-visible { outline: none; box-shadow: $so-focus; }
+  }
+
+  &__foot { justify-content: flex-end; }
+
+  @media (max-width: 575.98px) {
+    &__foot .btn { flex: 1 1 100%; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .so-cookie-center__switch, .so-cookie-center__switch::after { transition: none; }
+}
+
+// =============================================================
+// FE-LEGAL-004: public Refund Policy page (/refund-policy). Same layout as the Privacy / Terms / Cookie pages (all
+// .so-policy* classes above); only the differences measured from the 1024 px Refund Policy reference live here.
+// =============================================================
+
+// ---------- §3 numbered steps: filled purple circles with white numerals ----------
+.so-policy-steps {
+  list-style: none;
+  margin: 0.15rem 0 0;
+  padding: 0 0 0 6px;
+
+  &__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    font-size: 0.8rem;
+    line-height: 1.3;
+    color: $so-home-ink;
+    & + & { margin-top: 0.3rem; }
+    strong { font-weight: 700; }
+  }
+  &__num {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin-top: 1px;
+    border-radius: 50%;
+    background: $so-home-accent;
+    color: #fff;
+    font-size: 0.66rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+  // The mailbox reads as bold body text, as in the reference; it reveals itself on hover / keyboard focus.
+  &__link {
+    color: inherit;
+    text-decoration: none;
+    &:hover { color: $so-home-accent; text-decoration: underline; text-underline-offset: 2px; }
+    &:focus-visible { outline: none; box-shadow: $so-focus; border-radius: 3px; }
+  }
+}
+
+.so-refund {
+  // Larger headset icon beside "Need Help?", as in the reference.
+  .so-policy-queries__icon { width: 36px; height: 36px; }
+}

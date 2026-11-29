@@ -1,0 +1,311 @@
+@use 'tokens' as *;
+
+// =============================================================
+// FE-SITEMAP-001: public Sitemap page (/sitemap).
+// Builds on the FE-HOME-001 / FE-MKT-* public styles (.so-home-hero__*, .so-home-btn, .so-home-cta, .so-mkt-cta).
+// Only Sitemap-specific pieces live here. Breakpoints: <1200 compact, <992 tablet, <768 mobile, <576 small.
+// =============================================================
+
+$so-sitemap-card-border: #ece4fb;
+$so-sitemap-card-shadow: 0 6px 20px rgba(34, 9, 79, 0.07);
+// Sampled from the reference: lavender hero wash, Quick Links tint, Can't Find panel.
+$so-sitemap-hero-bg: linear-gradient(90deg, #fbf8fe 0%, #f4edfe 50%, #e9dcfd 100%);
+$so-sitemap-quick-bg: #f6f1fe;
+$so-sitemap-panel-bg: linear-gradient(135deg, #f7f2ff 0%, #efe5fe 100%);
+$so-sitemap-btn-border: #e1d3fb;
+
+@mixin so-sitemap-focus { outline: none; box-shadow: $so-focus; }
+
+.so-sitemap-section { padding: 18px 0; }
+
+// ---------- Hero ----------
+.so-sitemap-hero {
+  position: relative;
+  overflow: hidden;
+  background: $so-sitemap-hero-bg;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 46%) minmax(0, 54%);
+    align-items: center;
+    min-height: 262px;
+  }
+  &__copy { padding: 22px 0 26px; }
+  &__label {
+    margin-bottom: 0.9rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 8px;
+    background: $so-home-chip;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: $so-home-ink;
+    svg { color: $so-home-accent; }
+  }
+  &__title { font-size: 2.85rem; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 0.8rem; color: $so-home-ink; }
+  &__description { font-size: 1.08rem; line-height: 1.5; max-width: 400px; margin: 0; color: $so-home-ink; }
+
+  // The art carries its own lavender backdrop; its left edge fades into the hero wash (as the Help hero does).
+  &__visual {
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 10%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 10%);
+  }
+  &__img { display: block; width: 100%; max-width: 614px; height: auto; }
+  &__visual .so-about-img--pending { width: 100%; max-width: 614px; background: transparent; }
+
+  @media (max-width: 1199.98px) { &__title { font-size: 2.4rem; } }
+  @media (max-width: 991.98px) {
+    &__inner { grid-template-columns: 1fr; min-height: 0; }
+    &__copy { padding: 28px 0 4px; }
+    &__visual {
+      justify-content: center;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 10%, #000 90%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0, #000 10%, #000 90%, transparent 100%);
+    }
+    &__img { max-width: 520px; }
+  }
+  @media (max-width: 767.98px) {
+    &__title { font-size: 2rem; }
+    &__description { font-size: 1rem; }
+  }
+}
+
+// ---------- Search ----------
+.so-sitemap-search-wrap { padding-top: 24px; padding-bottom: 14px; }
+.so-sitemap-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 900px;
+  height: 58px;
+  margin: 0 auto;
+  padding: 6px 7px 6px 56px;
+  border: 1px solid $so-sitemap-card-border;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(34, 9, 79, 0.08);
+  &:focus-within { border-color: #cdb6fb; box-shadow: $so-focus; }
+
+  &__icon { position: absolute; left: 20px; color: $so-home-accent; pointer-events: none; }
+  &__input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: 0;
+    background: transparent;
+    color: $so-home-ink;
+    font-size: 1rem;
+    &::placeholder { color: #4c4566; opacity: 1; }
+    &:focus { outline: none; }
+    &::-webkit-search-cancel-button { cursor: pointer; }
+  }
+  &__btn {
+    flex-shrink: 0;
+    height: 100%;
+    padding: 0 2.1rem;
+    border: 0;
+    border-radius: 9px;
+    background: linear-gradient(180deg, #7a17fb 0%, #5d0bd6 100%);
+    color: #fff;
+    font-family: var(--so-font-display);
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    &:hover { box-shadow: 0 6px 14px rgba(116, 16, 251, 0.3); }
+    &:focus-visible { outline: 2px solid #fff; outline-offset: -4px; box-shadow: $so-focus; }
+  }
+
+  @media (max-width: 575.98px) {
+    height: 52px;
+    padding-left: 44px;
+    &__icon { left: 14px; }
+    &__input { font-size: 0.9rem; }
+    &__btn { padding: 0 1rem; }
+  }
+}
+
+// ---------- Results bar / empty state ----------
+.so-sitemap-results {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  &__count { margin: 0; font-weight: 600; color: $so-home-ink; }
+}
+.so-sitemap-empty { border: 1px solid $so-sitemap-card-border; border-radius: 14px; background: #fff; }
+
+// ---------- Category cards ----------
+.so-sitemap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  @media (max-width: 991.98px) { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  @media (max-width: 575.98px) { grid-template-columns: 1fr; }
+}
+.so-sitemap-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 245px;
+  padding: 18px 24px 22px;
+  border: 1px solid $so-sitemap-card-border;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fff 0%, #fdfbff 100%);
+  box-shadow: $so-sitemap-card-shadow;
+
+  &__head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+  &__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: $so-home-chip;
+    color: $so-home-accent;
+  }
+  &__title { font-family: var(--so-font-display); font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; margin: 0; color: $so-home-ink; }
+
+  &__links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 18px;
+  }
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    color: $so-home-ink;
+    font-size: 1.12rem;
+    line-height: 1.35;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+    &:hover { color: $so-home-accent; }
+    &:focus-visible { @include so-sitemap-focus; }
+    &[aria-current='page'] { color: $so-home-accent; font-weight: 600; }
+    &:disabled, &.is-unavailable { cursor: default; color: $so-home-ink; }
+  }
+  &__chevron { flex-shrink: 0; color: $so-home-ink; }
+  &__soon {
+    margin-left: 0.4rem;
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+    background: $so-home-chip;
+    color: $so-home-accent;
+    font-size: 0.72rem;
+    font-weight: 600;
+  }
+  &__note { display: block; margin: 0.2rem 0 0 1.85rem; font-size: 0.78rem; color: $so-home-body; }
+
+  @media (max-width: 767.98px) {
+    min-height: 0;
+    &__title { font-size: 1.25rem; }
+    &__link { font-size: 1.02rem; }
+  }
+}
+
+// ---------- Quick Links ----------
+.so-sitemap-quick {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 20px 22px;
+  border-radius: 14px;
+  background: $so-sitemap-quick-bg;
+
+  &__intro { display: flex; align-items: center; gap: 0.9rem; flex-shrink: 0; }
+  &__icon { color: $so-home-accent; display: inline-flex; }
+  &__title { font-family: var(--so-font-display); font-size: 1.5rem; font-weight: 800; margin: 0 0 0.15rem; color: $so-home-ink; }
+  &__description { margin: 0; font-size: 0.92rem; color: $so-home-ink; }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 18px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    li { display: flex; flex-direction: column; align-items: center; }
+  }
+  &__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    height: 46px;
+    padding: 0 1.2rem;
+    border: 1px solid $so-sitemap-btn-border;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(34, 9, 79, 0.06);
+    color: $so-home-ink;
+    font-family: var(--so-font-display);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    svg { color: $so-home-accent; }
+    &:hover { color: $so-home-ink; border-color: #cdb6fb; box-shadow: 0 8px 18px rgba(34, 9, 79, 0.1); }
+    &:focus-visible { @include so-sitemap-focus; }
+    &:disabled { cursor: not-allowed; opacity: 1; }
+  }
+  &__note { max-width: 200px; margin-top: 0.3rem; font-size: 0.72rem; color: $so-home-body; text-align: center; }
+
+  @media (max-width: 1199.98px) {
+    flex-direction: column;
+    align-items: flex-start;
+    &__actions { justify-content: flex-start; }
+  }
+  @media (max-width: 575.98px) {
+    &__actions { width: 100%; flex-direction: column; li { align-items: stretch; } }
+    &__btn { justify-content: center; width: 100%; }
+    &__note { max-width: none; }
+  }
+}
+
+// ---------- Can't Find a Page? ----------
+.so-sitemap-cantfind {
+  display: grid;
+  grid-template-columns: minmax(0, 45%) minmax(0, 55%);
+  align-items: center;
+  gap: 24px;
+  min-height: 218px;
+  padding: 20px 40px;
+  border-radius: 16px;
+  background: $so-sitemap-panel-bg;
+
+  &__visual { display: flex; justify-content: center; }
+  &__img { display: block; width: 100%; max-width: 420px; height: auto; border-radius: 12px; }
+  &__visual .so-about-img--pending { width: 100%; max-width: 420px; background: transparent; }
+  &__title { font-family: var(--so-font-display); font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 0.6rem; color: $so-home-ink; }
+  &__description { max-width: 420px; margin: 0 0 1.3rem; font-size: 1.05rem; line-height: 1.5; color: $so-home-ink; }
+  &__actions { display: flex; flex-wrap: wrap; gap: 18px; }
+
+  @media (max-width: 991.98px) {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    &__img { max-width: 340px; }
+  }
+  @media (max-width: 575.98px) {
+    &__title { font-size: 1.6rem; }
+    &__actions { flex-direction: column; .so-home-btn { justify-content: center; } }
+  }
+}

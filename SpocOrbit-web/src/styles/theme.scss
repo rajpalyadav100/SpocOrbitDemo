@@ -1,0 +1,118 @@
+// =============================================================
+// Global theme: Bootstrap overrides + flat component styles
+// =============================================================
+@use 'tokens' as *;
+
+// Map brand palette onto Bootstrap before importing it.
+$primary:   $so-cyan-deep;
+$secondary: $so-navy;
+$danger:    $so-danger;
+$success:   $so-success;
+$warning:   $so-warning;
+$body-bg:   $so-bg;
+$body-color: $so-text;
+$border-color: $so-border;
+$border-radius:    $so-radius-sm;
+$border-radius-lg: $so-radius;
+$font-family-sans-serif: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+@import 'bootstrap/scss/bootstrap';
+
+:root {
+  --so-font-display: 'Poppins', 'Inter', system-ui, sans-serif;
+  --so-font-body: 'Inter', system-ui, sans-serif;
+  --so-cyan: #{$so-cyan};
+  --so-cyan-deep: #{$so-cyan-deep};
+  --so-navy: #{$so-navy};
+}
+
+body {
+  background: $so-bg;
+  color: $so-text;
+  font-family: var(--so-font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, .so-display {
+  font-family: var(--so-font-display);
+  color: $so-navy;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+// ---------- Cards (flat) ----------
+.so-card {
+  background: $so-surface;
+  border: 1px solid $so-border;
+  border-radius: $so-radius;
+  box-shadow: $so-shadow-sm;
+  padding: 1.5rem;
+}
+.so-card-sm { @extend .so-card; padding: 1.15rem 1.25rem; }
+
+// ---------- Buttons ----------
+.btn.so-btn {
+  border-radius: $so-radius-sm;
+  font-weight: 600;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid $so-border;
+  background: $so-surface;
+  color: $so-navy;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+
+  &:hover { background: $so-surface-2; color: $so-cyan-deep; border-color: darken($so-border, 6%); }
+  &:focus-visible { outline: none; box-shadow: $so-focus; }
+  &:disabled { opacity: 0.55; }
+}
+
+.btn.so-btn-primary {
+  border: 1px solid transparent;
+  background: $so-cyan-deep;
+  color: #fff;
+  &:hover { background: darken($so-cyan-deep, 5%); color: #fff; }
+  &:focus-visible { outline: none; box-shadow: $so-focus; }
+}
+
+.btn.so-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+  color: $so-text-muted;
+  &:hover { background: $so-surface-2; color: $so-danger; }
+}
+
+// ---------- Inputs ----------
+.so-field {
+  width: 100%;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid $so-border;
+  border-radius: $so-radius-sm;
+  background: $so-surface;
+  color: $so-text;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  &::placeholder { color: $so-text-muted; }
+  &:focus { outline: none; border-color: $so-cyan; box-shadow: $so-focus; }
+}
+.so-label { color: $so-navy; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.35rem; }
+
+// ---------- Pills / badges ----------
+.so-pill {
+  display: inline-block;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: $so-cyan-deep;
+  background: rgba($so-cyan, 0.12);
+}
+
+.so-link { color: $so-cyan-deep; font-weight: 600; text-decoration: none; &:hover { text-decoration: underline; } }
+.so-text-muted { color: $so-text-muted; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
